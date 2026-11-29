@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "23:05",
+ "actualizado": "23:22",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -10,11 +10,11 @@
  "cuadro": [
   [
    "España: escrutado",
-   "94,7 % de las mesas"
+   "96,8 % de las mesas"
   ],
   [
    "España: votos",
-   "PP 32,5 % · PSOE 28,9 % · Vox 16,0 % · Frente Amplio 5,1 %"
+   "PP 32,5 % · PSOE 28,9 % · Vox 16,1 % · Frente Amplio 5,1 %"
   ],
   [
    "España: escaños",
@@ -26,11 +26,11 @@
   ],
   [
    "Majadahonda: escrutado",
-   "92,0 %"
+   "95,4 %"
   ],
   [
    "Majadahonda: votos",
-   "PP 56,2 % (en 2023: 56,5 %) · Vox 17,3 % (en 2023: 16,1 %) · PSOE 14,7 % (en 2023: 17,3 %) · Frente Amplio 6,9 % (nuevo)"
+   "PP 56,0 % (en 2023: 56,5 %) · Vox 17,2 % (en 2023: 16,1 %) · PSOE 14,9 % (en 2023: 17,3 %) · Frente Amplio 7,0 % (nuevo)"
   ],
   [
    "Majadahonda: participación",
@@ -128,6 +128,11 @@
    "hora": "23:05",
    "titulo": "Con el 95 % escrutado, PP y Vox suman 185 escaños",
    "texto": "Con el 94,7 % escrutado en España, PP 32,5 % y 133 escaños, PSOE 28,9 % y 115, Vox 16 % y 52, Frente Amplio 5,1 % y 10, y ERC 11. PP y Vox sumarían 185, nueve por encima de la mayoría absoluta. En Majadahonda, con el 92 % escrutado, el PP sube al 56,2 % (casi lo mismo que en 2023, 56,5 %), Vox se queda con el 17,3 % y el PSOE con el 14,7 %, dos puntos y medio menos que hace tres años; Frente Amplio, el 6,9 %. Pozuelo ya está al 100 %: PP 59,6 %, Vox 17,7 %, PSOE 12,6 %. En Majadahonda faltan apenas unas mesas: si el resultado no cambia, el PP lleva tres años sin moverse del sitio y la única novedad es quién le acompaña en la foto del podio."
+  },
+  {
+   "hora": "23:22",
+   "titulo": "Recta final: España al 97 %, Majadahonda al 95 %",
+   "texto": "Con el 96,8 % escrutado en España, el reparto apenas se mueve: PP 133, PSOE 115, Vox 52 y Frente Amplio 10; PP y Vox suman 185. En Majadahonda, con el 95,4 % escrutado, PP 56 %, Vox 17,2 %, PSOE 14,9 % y Frente Amplio 7,1 %, con una participación del 86,9 % de los residentes. En el noroeste, Pozuelo y Villanueva de la Cañada ya están al 100 % y Las Rozas al 99 %. Las últimas mesas son siempre las más lentas: igual que el último invitado en irse de una boda, tardan pero ya no cambian nada."
   }
  ],
  "noroeste_cab": [
@@ -142,12 +147,12 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "92,0 %",
+   "95,4 %",
    "PP",
-   "56,2",
-   "14,7",
-   "17,3",
-   "6,9"
+   "56,0",
+   "14,9",
+   "17,2",
+   "7,0"
   ],
   [
    "Las Rozas",
@@ -169,30 +174,30 @@
   ],
   [
    "Boadilla del Monte",
-   "93,0 %",
+   "97,2 %",
    "PP",
-   "57,4",
-   "11,4",
-   "20,1",
-   "6,2"
+   "57,1",
+   "11,6",
+   "20,0",
+   "6,3"
   ],
   [
    "Torrelodones",
-   "90,3 %",
+   "96,8 %",
    "PP",
-   "51,8",
-   "14,2",
-   "18,8",
-   "9,7"
+   "52,1",
+   "13,9",
+   "19,0",
+   "9,4"
   ],
   [
    "Galapagar",
-   "72,2 %",
+   "88,9 %",
    "PP",
-   "39,8",
-   "22,5",
+   "39,1",
+   "23,4",
    "18,9",
-   "12,4"
+   "12,3"
   ],
   [
    "Villanueva de la Cañada",
@@ -205,15 +210,15 @@
   ],
   [
    "Villanueva del Pardillo",
-   "50,0 %",
+   "72,2 %",
    "PP",
-   "49,7",
-   "16,6",
-   "19,3",
-   "8,2"
+   "50,3",
+   "15,9",
+   "19,6",
+   "8,1"
   ]
  ],
  "imagen_nueva": "noticias/imagenes/2026-11-29-majadahonda-resultados.jpg",
- "imagen_nueva_alt": "Gráfico de barras con el voto al Congreso en Majadahonda en 2026 frente a 2023: PP 56,2 % (56,5 %), Vox 17,3 % (16,1 %), PSOE 14,7 % (17,3 %) y Frente Amplio 6,9 %",
- "imagen_nueva_pie": "Fuente: Ministerio del Interior. Resultados provisionales con el 92 % escrutado."
+ "imagen_nueva_alt": "Gráfico de barras con el voto al Congreso en Majadahonda en 2026 frente a 2023: PP 56 % (56,5 %), Vox 17,2 % (16,1 %), PSOE 14,9 % (17,3 %) y Frente Amplio 7,1 %",
+ "imagen_nueva_pie": "Fuente: Ministerio del Interior. Resultados provisionales con el 95 % escrutado."
 }
