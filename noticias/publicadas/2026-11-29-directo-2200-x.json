@@ -1,0 +1,5 @@
+{
+ "fecha": "2026-11-29-directo-2200",
+ "enlace": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/",
+ "x_error": "X respondió 403 en https://api.x.com/2/tweets: {\"detail\":\"This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+}
