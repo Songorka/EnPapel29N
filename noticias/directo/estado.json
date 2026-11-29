@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "9:15",
+ "actualizado": "14:10",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -13,15 +13,23 @@
    "56.106 (53.391 residentes en el municipio)"
   ],
   [
-   "Colegios abiertos",
-   "De 9:00 a 20:00"
+   "Participación a las 14:00",
+   "<strong>49,80 %</strong> (en 2023: 42,62 %)"
   ],
   [
-   "Participación en 2023",
-   "80,1 % de los residentes"
+   "Provincia de Madrid, 14:00",
+   "46,91 % (en 2023: 40,82 %)"
+  ],
+  [
+   "España, 14:00",
+   "45,54 % (en 2023: 40,48 %)"
+  ],
+  [
+   "Colegios abiertos",
+   "De 9:00 a 20:00"
   ]
  ],
- "cuadro_pie": "Fuentes: INE y Ministerio del Interior.",
+ "cuadro_pie": "Fuente: Ministerio del Interior. Datos del primer avance aún sin completar: se actualizan a medida que llegan las mesas.",
  "entradas": [
   {
    "hora": "8:00",
@@ -37,6 +45,67 @@
    "hora": "9:20",
    "titulo": "La agenda de los candidatos",
    "texto": "Pedro Sánchez tiene previsto votar en el colegio Nuestra Señora del Buen Consejo, en Moncloa-Aravaca, entre las 9:00 y las 9:30; Alberto Núñez Feijóo, a las 10:30 en el Ramiro de Maeztu; Ada Colau, a las 11:00 en Barcelona, y Santiago Abascal, a las 11:30 en Hortaleza. Muy cerca de aquí, Irene Montero votará en el CEIP La Navata de Galapagar. Todos ellos posarán con el sobre en la mano con la misma sonrisa con la que, esta noche, dirán que han ganado."
+  },
+  {
+   "hora": "14:10",
+   "titulo": "Majadahonda vota más que en 2023 a mediodía",
+   "texto": "Primer avance de participación: a las 14:00 había votado en Majadahonda el 49,80 % de los electores residentes, siete puntos más que a la misma hora en las generales de 2023 (42,62 %). Es la cifra más alta del noroeste junto a Torrelodones (49,81 %), y está por encima de la provincia de Madrid (46,91 %) y de España (45,54 %, cinco puntos más que en 2023). Los datos son todavía provisionales: en Majadahonda faltan por contabilizar cerca de la mitad de las mesas, así que pueden moverse. Una precisión: en 2023 se votó el 23 de julio, con media España en la playa, así que la comparación juega con ventaja. Aun así, ya hay cuatro partidos preparando el titular de que la alta participación les favorece."
   }
+ ],
+ "noroeste_cab": [
+  "Municipio",
+  "Participación 14:00",
+  "En 2023",
+  "Diferencia"
+ ],
+ "noroeste": [
+  [
+   "<strong>Majadahonda</strong>",
+   "49,80 %",
+   "42,62 %",
+   "+7,18 pts"
+  ],
+  [
+   "Las Rozas",
+   "47,94 %",
+   "41,31 %",
+   "+6,63 pts"
+  ],
+  [
+   "Pozuelo de Alarcón",
+   "46,54 %",
+   "43,56 %",
+   "+2,98 pts"
+  ],
+  [
+   "Boadilla del Monte",
+   "47,34 %",
+   "41,83 %",
+   "+5,51 pts"
+  ],
+  [
+   "Torrelodones",
+   "49,81 %",
+   "42,21 %",
+   "+7,60 pts"
+  ],
+  [
+   "Galapagar",
+   "47,86 %",
+   "41,07 %",
+   "+6,79 pts"
+  ],
+  [
+   "Villanueva de la Cañada",
+   "47,96 %",
+   "41,02 %",
+   "+6,94 pts"
+  ],
+  [
+   "Villanueva del Pardillo",
+   "42,46 %",
+   "39,68 %",
+   "+2,78 pts"
+  ]
  ]
 }
