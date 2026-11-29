@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "14:10",
+ "actualizado": "14:35",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -14,22 +14,22 @@
   ],
   [
    "Participación a las 14:00",
-   "<strong>49,80 %</strong> (en 2023: 42,62 %)"
+   "<strong>50,48 %</strong> (en 2023: 42,62 %)"
   ],
   [
    "Provincia de Madrid, 14:00",
-   "46,91 % (en 2023: 40,82 %)"
+   "47,19 % (en 2023: 40,82 %)"
   ],
   [
    "España, 14:00",
-   "45,54 % (en 2023: 40,48 %)"
+   "45,75 % (en 2023: 40,48 %)"
   ],
   [
    "Colegios abiertos",
    "De 9:00 a 20:00"
   ]
  ],
- "cuadro_pie": "Fuente: Ministerio del Interior. Datos del primer avance aún sin completar: se actualizan a medida que llegan las mesas.",
+ "cuadro_pie": "Fuente: Ministerio del Interior.",
  "entradas": [
   {
    "hora": "8:00",
@@ -50,6 +50,11 @@
    "hora": "14:10",
    "titulo": "Majadahonda vota más que en 2023 a mediodía",
    "texto": "Primer avance de participación: a las 14:00 había votado en Majadahonda el 49,80 % de los electores residentes, siete puntos más que a la misma hora en las generales de 2023 (42,62 %). Es la cifra más alta del noroeste junto a Torrelodones (49,81 %), y está por encima de la provincia de Madrid (46,91 %) y de España (45,54 %, cinco puntos más que en 2023). Los datos son todavía provisionales: en Majadahonda faltan por contabilizar cerca de la mitad de las mesas, así que pueden moverse. Una precisión: en 2023 se votó el 23 de julio, con media España en la playa, así que la comparación juega con ventaja. Aun así, ya hay cuatro partidos preparando el titular de que la alta participación les favorece."
+  },
+  {
+   "hora": "14:35",
+   "titulo": "Con todas las mesas: Majadahonda pasa del 50 %",
+   "texto": "Ya están contabilizadas todas las mesas del primer avance. A las 14:00 había votado en Majadahonda el 50,48 % de los electores residentes, casi ocho puntos más que en 2023, y es el municipio del noroeste con más participación, por delante de Torrelodones (49,18 %) y Las Rozas (48,81 %). En la provincia de Madrid, el 47,19 %, y en España, el 45,75 %. Más de la mitad de los majariegos ya ha cumplido; la otra mitad, con toda probabilidad, sigue en el aperitivo."
   }
  ],
  "noroeste_cab": [
@@ -61,51 +66,51 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "49,80 %",
+   "50,48 %",
    "42,62 %",
-   "+7,18 pts"
+   "+7,86 pts"
   ],
   [
    "Las Rozas",
-   "47,94 %",
+   "48,81 %",
    "41,31 %",
-   "+6,63 pts"
+   "+7,50 pts"
   ],
   [
    "Pozuelo de Alarcón",
-   "46,54 %",
+   "48,59 %",
    "43,56 %",
-   "+2,98 pts"
+   "+5,03 pts"
   ],
   [
    "Boadilla del Monte",
-   "47,34 %",
+   "48,28 %",
    "41,83 %",
-   "+5,51 pts"
+   "+6,45 pts"
   ],
   [
    "Torrelodones",
-   "49,81 %",
+   "49,18 %",
    "42,21 %",
-   "+7,60 pts"
+   "+6,97 pts"
   ],
   [
    "Galapagar",
-   "47,86 %",
+   "47,44 %",
    "41,07 %",
-   "+6,79 pts"
+   "+6,37 pts"
   ],
   [
    "Villanueva de la Cañada",
-   "47,96 %",
+   "48,51 %",
    "41,02 %",
-   "+6,94 pts"
+   "+7,49 pts"
   ],
   [
    "Villanueva del Pardillo",
-   "42,46 %",
+   "42,49 %",
    "39,68 %",
-   "+2,78 pts"
+   "+2,81 pts"
   ]
  ]
 }
