@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "18:40",
+ "actualizado": "20:05",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -29,8 +29,8 @@
    "68,15 % (en 2023: 53,13 %)"
   ],
   [
-   "Colegios abiertos",
-   "Hasta las 20:00"
+   "Colegios",
+   "Cerrados en la península a las 20:00; en Canarias, a las 21:00"
   ]
  ],
  "cuadro_pie": "Fuente: Ministerio del Interior.",
@@ -74,6 +74,11 @@
    "hora": "18:40",
    "titulo": "Majadahonda gana a Pozuelo por una centésima",
    "texto": "Con todas las mesas del segundo avance ya contabilizadas, Majadahonda cierra las 18:00 con un 76,85 % de participación, la más alta del noroeste… por una centésima: Pozuelo de Alarcón se queda en el 76,84 %. Les siguen Boadilla (76,61 %) y Las Rozas (76,06 %). En la provincia de Madrid, el 72,69 %, y en España, el 68,15 %. Es la primera victoria clara de la noche, y no la reclama ningún partido."
+  },
+  {
+   "hora": "20:05",
+   "titulo": "Cierran los colegios: empieza el recuento",
+   "texto": "Son las ocho y los colegios electorales de la península han cerrado. Quienes estaban ya dentro pueden votar todavía, y después cada mesa abre las urnas y cuenta las papeletas a la vista de quien quiera mirar. En Canarias se vota una hora más, hasta las 21:00 peninsulares, y hasta entonces no se puede publicar ningún sondeo. La última foto oficial es la de las 18:00: en Majadahonda había votado ya el 76,85 % de los residentes, y en España, el 68,15 %. La participación final llegará con el escrutinio. A partir de las 21:00 le contamos los sondeos a pie de urna y los primeros datos oficiales. Mientras tanto, en las sedes de los partidos ya se enfría el cava y se calienta el argumentario: los dos sirven tanto para celebrar como para consolarse."
   }
  ],
  "noroeste_cab": [
