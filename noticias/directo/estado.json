@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "17:05",
+ "actualizado": "18:10",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -13,23 +13,27 @@
    "56.106 (53.391 residentes en el municipio)"
   ],
   [
+   "Participación a las 18:00",
+   "<strong>76,71 %</strong> (en 2023: 58,00 %)"
+  ],
+  [
    "Participación a las 14:00",
-   "<strong>50,48 %</strong> (en 2023: 42,62 %)"
+   "50,48 % (en 2023: 42,62 %)"
   ],
   [
-   "Provincia de Madrid, 14:00",
-   "47,19 % (en 2023: 40,82 %)"
+   "Provincia de Madrid, 18:00",
+   "72,62 % (en 2023: 53,69 %)"
   ],
   [
-   "España, 14:00",
-   "45,75 % (en 2023: 40,48 %)"
+   "España, 18:00",
+   "68,02 % (en 2023: 53,13 %)"
   ],
   [
    "Colegios abiertos",
-   "De 9:00 a 20:00"
+   "Hasta las 20:00"
   ]
  ],
- "cuadro_pie": "Fuente: Ministerio del Interior.",
+ "cuadro_pie": "Fuente: Ministerio del Interior. El avance de las 18:00 aún no incluye todas las mesas: se actualiza a medida que llegan.",
  "entradas": [
   {
    "hora": "8:00",
@@ -60,62 +64,67 @@
    "hora": "17:05",
    "titulo": "Lo que busca España: el fútbol gana a las urnas",
    "texto": "¿Qué busca la gente en Google en plena jornada electoral? Según Google Trends, en las últimas horas lo más buscado en España es el Deportivo–Barcelona, con más de 200.000 búsquedas, diez veces más que «cómo van las votaciones en España» (20.000). Miles de personas buscan también «encuesta a pie de urna», «sondeo elecciones generales» y «cierre colegios electorales». Para los impacientes: los sondeos no se pueden publicar hasta las 21:00, cuando cierran los colegios de Canarias. Hasta entonces, la única encuesta legal en España es el marcador de Riazor."
+  },
+  {
+   "hora": "18:10",
+   "titulo": "Tres de cada cuatro majariegos ya han votado",
+   "texto": "Segundo avance de participación: a las 18:00 había votado en Majadahonda el 76,71 % de los electores residentes, casi 19 puntos más que a la misma hora en 2023 (58 %). Boadilla (77,38 %), Pozuelo (76,52 %) y Las Rozas (76,27 %) van en cifras parecidas. En la provincia de Madrid, el 72,62 %, y en España, el 68,02 %, 15 puntos más que en 2023. Recuerde que entonces se votó en pleno julio y que aún faltan mesas por contabilizar (en Majadahonda, cerca del 40 %). Con estas cifras, a las ocho de esta tarde habrá más gente en los colegios que en el Deportivo–Barça, que ya es decir."
   }
  ],
  "noroeste_cab": [
   "Municipio",
-  "Participación 14:00",
+  "Participación 18:00",
   "En 2023",
   "Diferencia"
  ],
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "50,48 %",
-   "42,62 %",
-   "+7,86 pts"
+   "76,71 %",
+   "58,00 %",
+   "+18,71 pts"
   ],
   [
    "Las Rozas",
-   "48,81 %",
-   "41,31 %",
-   "+7,50 pts"
+   "76,27 %",
+   "56,91 %",
+   "+19,36 pts"
   ],
   [
    "Pozuelo de Alarcón",
-   "48,59 %",
-   "43,56 %",
-   "+5,03 pts"
+   "76,52 %",
+   "59,23 %",
+   "+17,29 pts"
   ],
   [
    "Boadilla del Monte",
-   "48,28 %",
-   "41,83 %",
-   "+6,45 pts"
+   "77,38 %",
+   "57,67 %",
+   "+19,71 pts"
   ],
   [
    "Torrelodones",
-   "49,18 %",
-   "42,21 %",
-   "+6,97 pts"
+   "75,69 %",
+   "57,87 %",
+   "+17,82 pts"
   ],
   [
    "Galapagar",
-   "47,44 %",
-   "41,07 %",
-   "+6,37 pts"
+   "73,79 %",
+   "56,26 %",
+   "+17,53 pts"
   ],
   [
    "Villanueva de la Cañada",
-   "48,51 %",
-   "41,02 %",
-   "+7,49 pts"
+   "74,33 %",
+   "56,72 %",
+   "+17,61 pts"
   ],
   [
    "Villanueva del Pardillo",
-   "42,49 %",
-   "39,68 %",
-   "+2,81 pts"
+   "72,88 %",
+   "56,91 %",
+   "+15,97 pts"
   ]
  ]
 }
