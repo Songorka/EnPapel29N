@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "23:22",
+ "actualizado": "23:38",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -10,7 +10,7 @@
  "cuadro": [
   [
    "España: escrutado",
-   "96,8 % de las mesas"
+   "98,3 % de las mesas"
   ],
   [
    "España: votos",
@@ -26,11 +26,11 @@
   ],
   [
    "Majadahonda: escrutado",
-   "95,4 %"
+   "98,8 %"
   ],
   [
    "Majadahonda: votos",
-   "PP 56,0 % (en 2023: 56,5 %) · Vox 17,2 % (en 2023: 16,1 %) · PSOE 14,9 % (en 2023: 17,3 %) · Frente Amplio 7,0 % (nuevo)"
+   "PP 55,9 % (en 2023: 56,5 %) · Vox 17,2 % (en 2023: 16,1 %) · PSOE 15,0 % (en 2023: 17,3 %) · Frente Amplio 7,0 % (nuevo)"
   ],
   [
    "Majadahonda: participación",
@@ -133,6 +133,11 @@
    "hora": "23:22",
    "titulo": "Recta final: España al 97 %, Majadahonda al 95 %",
    "texto": "Con el 96,8 % escrutado en España, el reparto apenas se mueve: PP 133, PSOE 115, Vox 52 y Frente Amplio 10; PP y Vox suman 185. En Majadahonda, con el 95,4 % escrutado, PP 56 %, Vox 17,2 %, PSOE 14,9 % y Frente Amplio 7,1 %, con una participación del 86,9 % de los residentes. En el noroeste, Pozuelo y Villanueva de la Cañada ya están al 100 % y Las Rozas al 99 %. Las últimas mesas son siempre las más lentas: igual que el último invitado en irse de una boda, tardan pero ya no cambian nada."
+  },
+  {
+   "hora": "23:38",
+   "titulo": "Majadahonda, al 99 %: falta una mesa para el final",
+   "texto": "Con el 98,9 % escrutado en Majadahonda, el resultado está prácticamente cerrado: PP 55,9 %, Vox 17,2 %, PSOE 15 % y Frente Amplio 7,1 %. En España, al 98,3 %, el reparto se mantiene: PP 133, PSOE 115, Vox 52. Galapagar y Torrelodones ya han terminado: en Galapagar, PP 39,5 %, PSOE 22,8 % y Vox 19 %, y en Torrelodones, PP 52,4 %, Vox 19 % y PSOE 13,8 %. A estas horas solo quedan despiertos los interventores, los periodistas y quien todavía cree que la última mesa le va a dar la vuelta."
   }
  ],
  "noroeste_cab": [
@@ -147,10 +152,10 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "95,4 %",
+   "98,8 %",
    "PP",
-   "56,0",
-   "14,9",
+   "55,9",
+   "15,0",
    "17,2",
    "7,0"
   ],
@@ -183,20 +188,20 @@
   ],
   [
    "Torrelodones",
-   "96,8 %",
+   "100,0 %",
    "PP",
-   "52,1",
-   "13,9",
+   "52,4",
+   "13,8",
    "19,0",
-   "9,4"
+   "9,2"
   ],
   [
    "Galapagar",
-   "88,9 %",
+   "100,0 %",
    "PP",
-   "39,1",
-   "23,4",
-   "18,9",
+   "39,5",
+   "22,8",
+   "19,0",
    "12,3"
   ],
   [
@@ -210,15 +215,15 @@
   ],
   [
    "Villanueva del Pardillo",
-   "72,2 %",
+   "94,4 %",
    "PP",
-   "50,3",
-   "15,9",
-   "19,6",
-   "8,1"
+   "49,9",
+   "16,4",
+   "19,7",
+   "8,0"
   ]
  ],
  "imagen_nueva": "noticias/imagenes/2026-11-29-majadahonda-resultados.jpg",
- "imagen_nueva_alt": "Gráfico de barras con el voto al Congreso en Majadahonda en 2026 frente a 2023: PP 56 % (56,5 %), Vox 17,2 % (16,1 %), PSOE 14,9 % (17,3 %) y Frente Amplio 7,1 %",
- "imagen_nueva_pie": "Fuente: Ministerio del Interior. Resultados provisionales con el 95 % escrutado."
+ "imagen_nueva_alt": "Gráfico de barras con el voto al Congreso en Majadahonda en 2026 frente a 2023: PP 55,9 % (56,5 %), Vox 17,2 % (16,1 %), PSOE 15 % (17,3 %) y Frente Amplio 7,1 %",
+ "imagen_nueva_pie": "Fuente: Ministerio del Interior. Resultados provisionales con el 99 % escrutado."
 }
