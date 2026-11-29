@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "18:10",
+ "actualizado": "18:40",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -14,7 +14,7 @@
   ],
   [
    "Participación a las 18:00",
-   "<strong>76,71 %</strong> (en 2023: 58,00 %)"
+   "<strong>76,85 %</strong> (en 2023: 58,00 %)"
   ],
   [
    "Participación a las 14:00",
@@ -22,18 +22,18 @@
   ],
   [
    "Provincia de Madrid, 18:00",
-   "72,62 % (en 2023: 53,69 %)"
+   "72,69 % (en 2023: 53,69 %)"
   ],
   [
    "España, 18:00",
-   "68,02 % (en 2023: 53,13 %)"
+   "68,15 % (en 2023: 53,13 %)"
   ],
   [
    "Colegios abiertos",
    "Hasta las 20:00"
   ]
  ],
- "cuadro_pie": "Fuente: Ministerio del Interior. El avance de las 18:00 aún no incluye todas las mesas: se actualiza a medida que llegan.",
+ "cuadro_pie": "Fuente: Ministerio del Interior.",
  "entradas": [
   {
    "hora": "8:00",
@@ -69,6 +69,11 @@
    "hora": "18:10",
    "titulo": "Tres de cada cuatro majariegos ya han votado",
    "texto": "Segundo avance de participación: a las 18:00 había votado en Majadahonda el 76,71 % de los electores residentes, casi 19 puntos más que a la misma hora en 2023 (58 %). Boadilla (77,38 %), Pozuelo (76,52 %) y Las Rozas (76,27 %) van en cifras parecidas. En la provincia de Madrid, el 72,62 %, y en España, el 68,02 %, 15 puntos más que en 2023. Recuerde que entonces se votó en pleno julio y que aún faltan mesas por contabilizar (en Majadahonda, cerca del 40 %). Con estas cifras, a las ocho de esta tarde habrá más gente en los colegios que en el Deportivo–Barça, que ya es decir."
+  },
+  {
+   "hora": "18:40",
+   "titulo": "Majadahonda gana a Pozuelo por una centésima",
+   "texto": "Con todas las mesas del segundo avance ya contabilizadas, Majadahonda cierra las 18:00 con un 76,85 % de participación, la más alta del noroeste… por una centésima: Pozuelo de Alarcón se queda en el 76,84 %. Les siguen Boadilla (76,61 %) y Las Rozas (76,06 %). En la provincia de Madrid, el 72,69 %, y en España, el 68,15 %. Es la primera victoria clara de la noche, y no la reclama ningún partido."
   }
  ],
  "noroeste_cab": [
@@ -80,27 +85,27 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "76,71 %",
+   "76,85 %",
    "58,00 %",
-   "+18,71 pts"
+   "+18,85 pts"
   ],
   [
    "Las Rozas",
-   "76,27 %",
+   "76,06 %",
    "56,91 %",
-   "+19,36 pts"
+   "+19,15 pts"
   ],
   [
    "Pozuelo de Alarcón",
-   "76,52 %",
+   "76,84 %",
    "59,23 %",
-   "+17,29 pts"
+   "+17,61 pts"
   ],
   [
    "Boadilla del Monte",
-   "77,38 %",
+   "76,61 %",
    "57,67 %",
-   "+19,71 pts"
+   "+18,94 pts"
   ],
   [
    "Torrelodones",
@@ -110,15 +115,15 @@
   ],
   [
    "Galapagar",
-   "73,79 %",
+   "73,51 %",
    "56,26 %",
-   "+17,53 pts"
+   "+17,25 pts"
   ],
   [
    "Villanueva de la Cañada",
-   "74,33 %",
+   "74,18 %",
    "56,72 %",
-   "+17,61 pts"
+   "+17,46 pts"
   ],
   [
    "Villanueva del Pardillo",
