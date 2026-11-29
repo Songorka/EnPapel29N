@@ -15,7 +15,7 @@ def tabla(cab, filas, pie=''):
             f'<thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>{cap}</figure>\n<!-- /wp:table -->')
 out = []
 out.append('<!-- wp:paragraph {"style":{"color":{"background":"#11512a","text":"#ffffff"},"spacing":{"padding":{"top":"10px","bottom":"10px","left":"16px","right":"16px"}}}} -->\n'
-           f'<p class="has-text-color has-background" style="color:#ffffff;background-color:#11512a;padding:10px 16px">🔴 <strong>EN DIRECTO</strong> · Última actualización: {E["actualizado"]}. Esta página se actualiza a lo largo de la jornada; recárguela para ver lo último.</p>\n<!-- /wp:paragraph -->')
+           f'<p class="has-text-color has-background" style="color:#ffffff;background-color:#11512a;padding:10px 16px">{('✅ <strong>DIRECTO FINALIZADO</strong> · Última actualización: ' + E['actualizado'] + '. Resultados provisionales del Ministerio del Interior.') if E.get('cerrado') else ('🔴 <strong>EN DIRECTO</strong> · Última actualización: ' + E['actualizado'] + '. Esta página se actualiza a lo largo de la jornada; recárguela para ver lo último.')}</p>\n<!-- /wp:paragraph -->')
 if E.get('cuadro'):
     out.append(bloque_h2(E.get('cuadro_titulo', 'Los datos clave')))
     out.append(tabla(['', 'Dato'], E['cuadro'], E.get('cuadro_pie', 'Fuente: Ministerio del Interior.')))
