@@ -1,39 +1,35 @@
 {
  "post_id": 14180,
- "actualizado": "21:08",
+ "actualizado": "21:15",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
  "imagen_alt": "Una urna transparente y sobres de votación sobre una mesa en un aula preparada como colegio electoral, al amanecer",
  "imagen_pie": "Imagen ilustrativa generada con IA.",
- "cuadro_titulo": "Majadahonda, de un vistazo",
+ "cuadro_titulo": "Los datos clave",
  "cuadro": [
   [
-   "Electores",
-   "56.106 (53.391 residentes en el municipio)"
+   "España: escrutado",
+   "11,1 % de las mesas"
   ],
   [
-   "Participación a las 18:00",
-   "<strong>76,85 %</strong> (en 2023: 58,00 %)"
+   "España: primeros datos",
+   "PSOE 30,6 % · PP 29,8 % · Vox 13,4 %"
   ],
   [
-   "Participación a las 14:00",
-   "50,48 % (en 2023: 42,62 %)"
+   "Majadahonda: escrutado",
+   "Aún sin datos"
   ],
   [
-   "Provincia de Madrid, 18:00",
-   "72,69 % (en 2023: 53,69 %)"
+   "Participación Majadahonda (18:00)",
+   "76,85 % (en 2023: 58,00 %)"
   ],
   [
-   "España, 18:00",
-   "68,15 % (en 2023: 53,13 %)"
-  ],
-  [
-   "Colegios",
-   "Cerrados en la península a las 20:00; en Canarias, a las 21:00"
+   "Electores Majadahonda",
+   "56.106"
   ]
  ],
- "cuadro_pie": "Fuente: Ministerio del Interior.",
+ "cuadro_pie": "Fuente: Ministerio del Interior. Resultados provisionales; con poco escrutado pueden cambiar mucho.",
  "entradas": [
   {
    "hora": "8:00",
@@ -84,6 +80,11 @@
    "hora": "21:08",
    "titulo": "SONDEO (no son resultados): Sigma Dos da ganador al PP y una mayoría en el aire",
    "texto": "<strong>Atención: esto es un sondeo a pie de urna, no un resultado.</strong> El de Sigma Dos para RTVE y las televisiones autonómicas (FORTA) da la victoria al PP, con entre 129 y 134 escaños; el PSOE obtendría entre 119 y 124, y Vox, entre 44 y 48. PP y Vox sumarían entre 173 y 182 diputados, con la mayoría absoluta (176) justo en medio de la horquilla. Les seguirían Frente Amplio (10-11), ERC (9-10), EH Bildu (7-8), Junts y Adelante Andalucía (4-5), PNV (2-3), BNG (2) y Coalición Canaria (1). Otro sondeo, el seguimiento de SW Demoscopia para La Séptima, dice casi lo contrario: el PSOE primero (132-138) y el PP segundo (121-127). Para quien tenga memoria: en 2023 todas las encuestas se quedaron cortas con el PSOE. Así que, de momento, tenemos dos ganadores, una mayoría que entra y no entra, y el escrutinio a punto de poner orden. Los primeros datos oficiales, en unos minutos."
+  },
+  {
+   "hora": "21:15",
+   "titulo": "Primeros resultados oficiales: el PSOE abre por delante en votos con el 11 % escrutado",
+   "texto": "Ya hay datos oficiales del Ministerio del Interior. Con el 11,1 % de las mesas escrutadas en España, el PSOE va primero en votos (30,6 %), seguido muy de cerca por el PP (29,8 %) y Vox (13,4 %). Pero cuidado: estos primeros datos llegan sobre todo de mesas pequeñas y de algunas comunidades que cuentan más deprisa, como el País Vasco (por eso EH Bildu aparece con casi un 8 %), así que el reparto de escaños de ahora no sirve de mucho. En la provincia de Madrid, con menos del 1 % escrutado, el PP va primero (39,6 %). En Majadahonda aún no hay ninguna mesa contada. A estas alturas de la noche, el único dato fiable es que los dos grandes ya tienen redactados el discurso de la victoria y el de «hay que esperar al final del escrutinio»."
   }
  ],
  "noroeste_cab": [
