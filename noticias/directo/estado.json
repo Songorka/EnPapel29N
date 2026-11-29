@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "21:43",
+ "actualizado": "22:00",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -10,31 +10,31 @@
  "cuadro": [
   [
    "España: escrutado",
-   "41,8 % de las mesas"
+   "61,1 % de las mesas"
   ],
   [
    "España: votos",
-   "PP 31,3 % · PSOE 29,9 % · Vox 15,2 % · Frente Amplio 4,2 %"
+   "PP 31,8 % · PSOE 29,6 % · Vox 15,6 % · Frente Amplio 4,6 %"
   ],
   [
    "España: escaños",
-   "PP 133 · PSOE 119 · Vox 49 · Frente Amplio 10 · EH Bildu 7 · ERC 11 · PNV 3 · Adelante Andalucía 4 · Junts 5 · Compromís 3 · BNG 2"
+   "PP 133 · PSOE 118 · Vox 50 · Frente Amplio 10 · ERC 11 · EH Bildu 7 · Adelante Andalucía 4 · Junts 5 · Compromís 3 · PNV 3 · BNG 2"
   ],
   [
    "PP + Vox",
-   "182 escaños (mayoría absoluta: 176)"
+   "183 escaños (mayoría absoluta: 176)"
   ],
   [
    "Majadahonda: escrutado",
-   "2,3 %"
+   "16,1 %"
   ],
   [
    "Majadahonda: votos",
-   "PP 51,2 % (en 2023: 56,5 %) · PSOE 20,2 % (en 2023: 17,3 %) · Vox 14,0 % (en 2023: 16,1 %) · Frente Amplio 8,5 % (nuevo)"
+   "PP 54,8 % (en 2023: 56,5 %) · PSOE 17,5 % (en 2023: 17,3 %) · Vox 15,9 % (en 2023: 16,1 %) · Frente Amplio 7,1 % (nuevo)"
   ],
   [
    "Majadahonda: participación",
-   "84,9 % (en 2023: 80,1 %)"
+   "85,1 % (en 2023: 80,1 %)"
   ]
  ],
  "cuadro_pie": "Fuente: Ministerio del Interior. Resultados provisionales del Congreso; no incluyen el voto exterior, que se suma en el escrutinio general.",
@@ -103,6 +103,11 @@
    "hora": "21:43",
    "titulo": "Con el 42 % escrutado, PP y Vox superan la mayoría absoluta",
    "texto": "Con el 41,8 % de las mesas escrutadas en España, el PP amplía su ventaja: 31,3 % de los votos frente al 30 % del PSOE, y Vox sube al 15,2 %. En escaños, PP 133, PSOE 119 y Vox 49: juntos sumarían 182, seis por encima de la mayoría absoluta (176). Frente Amplio tendría 10 y ERC, 11. Y llegan los primeros votos de Majadahonda: con apenas el 2,3 % escrutado, el PP va primero (51,2 %), seguido del PSOE (20,2 %), Vox (14 %) y Frente Amplio (8,5 %); es muy pronto para sacar conclusiones. La participación en el municipio, con esas mesas, roza el 85 %. Faltan más de la mitad de las mesas de España, así que conviene no descorchar nada todavía: en 2023, a estas horas, también había quien hacía cuentas con mayorías que luego no salieron."
+  },
+  {
+   "hora": "22:00",
+   "titulo": "Con el 61 % escrutado, PP y Vox se afianzan en 183 escaños",
+   "texto": "Con el 61,1 % de las mesas escrutadas en España, el PP sigue primero (31,8 %), dos puntos por delante del PSOE (29,6 %), y Vox sube al 15,6 %. En escaños, PP 133, PSOE 118 y Vox 50: PP y Vox sumarían 183, siete por encima de la mayoría absoluta. En Majadahonda, con el 16 % escrutado, el PP saca el 54,8 % (56,5 % en 2023), el PSOE el 17,5 % y Vox el 15,9 %, prácticamente calcados a hace tres años, y Frente Amplio, el 7,1 %. La participación, con esas mesas, ronda el 85 %. Majadahonda vota casi exactamente igual que en 2023: es el municipio más fiel del noroeste, y ningún partido lo va a poner en su discurso."
   }
  ],
  "noroeste_cab": [
@@ -117,66 +122,66 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "2,3 %",
+   "16,1 %",
    "PP",
-   "51,2",
-   "20,2",
-   "14,0",
-   "8,5"
+   "54,8",
+   "17,5",
+   "15,9",
+   "7,1"
   ],
   [
    "Las Rozas",
-   "7,9 %",
+   "28,1 %",
    "PP",
-   "54,2",
-   "14,6",
-   "18,2",
+   "54,3",
+   "13,9",
+   "19,0",
    "7,6"
   ],
   [
    "Pozuelo de Alarcón",
-   "21,0 %",
+   "44,0 %",
    "PP",
-   "57,4",
-   "14,1",
-   "17,9",
-   "6,5"
+   "59,4",
+   "12,8",
+   "17,7",
+   "5,7"
   ],
   [
    "Boadilla del Monte",
-   "25,4 %",
+   "42,2 %",
    "PP",
-   "58,3",
-   "11,1",
-   "20,1",
-   "5,4"
+   "58,0",
+   "11,0",
+   "20,4",
+   "5,5"
   ],
   [
    "Torrelodones",
-   "12,9 %",
+   "19,4 %",
    "PP",
-   "49,8",
-   "15,8",
-   "18,6",
+   "50,1",
+   "16,0",
+   "18,4",
    "10,4"
   ],
   [
    "Galapagar",
-   "0 %",
-   "—",
-   "—",
-   "—",
-   "—",
-   "—"
+   "5,5 %",
+   "PP",
+   "38,0",
+   "26,1",
+   "19,2",
+   "11,3"
   ],
   [
    "Villanueva de la Cañada",
-   "33,3 %",
+   "50,0 %",
    "PP",
-   "53,5",
-   "13,9",
-   "21,1",
-   "6,2"
+   "52,0",
+   "14,4",
+   "21,3",
+   "6,6"
   ],
   [
    "Villanueva del Pardillo",
