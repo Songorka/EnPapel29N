@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "22:15",
+ "actualizado": "22:30",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -10,15 +10,15 @@
  "cuadro": [
   [
    "España: escrutado",
-   "73,9 % de las mesas"
+   "83,2 % de las mesas"
   ],
   [
    "España: votos",
-   "PP 32,1 % · PSOE 29,3 % · Vox 15,8 % · Frente Amplio 4,8 %"
+   "PP 32,3 % · PSOE 29,1 % · Vox 15,9 % · Frente Amplio 5,0 %"
   ],
   [
    "España: escaños",
-   "PP 134 · PSOE 117 · Vox 50 · Frente Amplio 10 · ERC 11 · EH Bildu 7 · Adelante Andalucía 4 · Junts 5 · Compromís 3 · PNV 3 · BNG 2"
+   "PP 133 · PSOE 117 · Vox 51 · Frente Amplio 10 · ERC 11 · EH Bildu 7 · Adelante Andalucía 4 · Junts 5 · Compromís 3 · PNV 3 · BNG 2"
   ],
   [
    "PP + Vox",
@@ -26,15 +26,15 @@
   ],
   [
    "Majadahonda: escrutado",
-   "39,1 %"
+   "62,1 %"
   ],
   [
    "Majadahonda: votos",
-   "PP 54,0 % (en 2023: 56,5 %) · Vox 17,1 % (en 2023: 16,1 %) · PSOE 16,8 % (en 2023: 17,3 %) · Frente Amplio 7,1 % (nuevo)"
+   "PP 55,6 % (en 2023: 56,5 %) · Vox 17,1 % (en 2023: 16,1 %) · PSOE 15,6 % (en 2023: 17,3 %) · Frente Amplio 7,0 % (nuevo)"
   ],
   [
    "Majadahonda: participación",
-   "85,8 % (en 2023: 80,1 %)"
+   "86,2 % (en 2023: 80,1 %)"
   ]
  ],
  "cuadro_pie": "Fuente: Ministerio del Interior. Resultados provisionales del Congreso; no incluyen el voto exterior, que se suma en el escrutinio general.",
@@ -113,6 +113,11 @@
    "hora": "22:15",
    "titulo": "En Majadahonda, Vox adelanta al PSOE por la segunda plaza",
    "texto": "Con el 73,9 % escrutado en España, el PP mantiene la ventaja (32,1 %) sobre el PSOE (29,3 %), y Vox llega al 15,8 %. PP 134 escaños, PSOE 117 y Vox 50: PP y Vox sumarían 184. En Majadahonda, con el 39 % de las mesas, el PP sigue muy por delante (54,1 %), pero la pelea está en el segundo puesto: Vox (17,05 %) ha adelantado al PSOE (16,77 %) por menos de tres décimas, cuando en 2023 el orden era el contrario. Frente Amplio, el 7,1 %. La participación, con esas mesas, se acerca al 86 %. Se juega la medalla de plata majariega por unas decenas de votos: más emoción que en el Deportivo–Barça."
+  },
+  {
+   "hora": "22:30",
+   "titulo": "Majadahonda pasa del 60 % escrutado: PP 55,6 %, Vox segundo",
+   "texto": "Con el 62 % de las mesas escrutadas en Majadahonda, el PP gana con claridad (55,6 %, frente al 56,5 % de 2023). Vox consolida el segundo puesto (17,1 %, un punto más que en 2023) y el PSOE baja al tercero (15,6 %, casi dos puntos menos); Frente Amplio, el 7 %. La participación, con esas mesas, supera el 86 %. En España, con el 83,2 % escrutado, PP 32,3 %, PSOE 29,1 % y Vox 15,9 %; en escaños, PP 133, PSOE 117 y Vox 51, de modo que PP y Vox sumarían 184. Hemos cambiado la foto de la urna por el gráfico de resultados de Majadahonda: la urna ya ha cumplido, y ahora le toca trabajar a la ley D'Hondt."
   }
  ],
  "noroeste_cab": [
@@ -127,75 +132,78 @@
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "39,1 %",
+   "62,1 %",
    "PP",
-   "54,0",
-   "16,8",
+   "55,6",
+   "15,6",
    "17,1",
-   "7,1"
+   "7,0"
   ],
   [
    "Las Rozas",
-   "57,9 %",
+   "72,8 %",
    "PP",
-   "55,2",
-   "13,5",
+   "54,9",
+   "13,8",
    "18,7",
    "7,3"
   ],
   [
    "Pozuelo de Alarcón",
-   "65,0 %",
+   "84,0 %",
    "PP",
-   "58,5",
-   "13,5",
-   "17,8",
+   "58,9",
+   "13,2",
+   "17,6",
    "5,8"
   ],
   [
    "Boadilla del Monte",
-   "57,7 %",
+   "73,2 %",
    "PP",
-   "57,0",
-   "11,7",
-   "19,9",
-   "6,3"
+   "56,4",
+   "12,0",
+   "20,0",
+   "6,4"
   ],
   [
    "Torrelodones",
-   "32,2 %",
+   "67,7 %",
    "PP",
-   "51,8",
-   "14,8",
+   "52,2",
+   "14,2",
    "18,2",
-   "9,8"
+   "9,7"
   ],
   [
    "Galapagar",
-   "16,7 %",
+   "25,0 %",
    "PP",
-   "45,3",
-   "18,6",
-   "21,2",
-   "9,4"
+   "45,6",
+   "18,3",
+   "19,5",
+   "10,7"
   ],
   [
    "Villanueva de la Cañada",
-   "79,2 %",
+   "87,5 %",
    "PP",
-   "51,0",
-   "15,0",
-   "21,3",
-   "6,9"
+   "52,2",
+   "14,3",
+   "21,1",
+   "6,7"
   ],
   [
    "Villanueva del Pardillo",
-   "0 %",
-   "—",
-   "—",
-   "—",
-   "—",
-   "—"
+   "5,5 %",
+   "PP",
+   "47,7",
+   "17,4",
+   "18,3",
+   "9,5"
   ]
- ]
+ ],
+ "imagen_nueva": "noticias/imagenes/2026-11-29-majadahonda-resultados.jpg",
+ "imagen_nueva_alt": "Gráfico de barras con el voto al Congreso en Majadahonda en 2026 frente a 2023: PP 55,6 % (56,5 %), Vox 17,1 % (16,1 %), PSOE 15,6 % (17,3 %) y Frente Amplio 7 %",
+ "imagen_nueva_pie": "Fuente: Ministerio del Interior. Resultados provisionales con el 62 % escrutado."
 }
