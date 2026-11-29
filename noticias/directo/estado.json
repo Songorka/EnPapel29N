@@ -1,6 +1,6 @@
 {
  "post_id": 14180,
- "actualizado": "21:15",
+ "actualizado": "21:28",
  "titulo": "Elecciones del 29N en directo: así vota Majadahonda",
  "extracto": "Sigue en directo la jornada electoral del 29N en Majadahonda y el noroeste: apertura de colegios, participación, resultados y reparto de escaños.",
  "imagen": "noticias/imagenes/2026-11-29-directo-urna.jpg",
@@ -10,26 +10,26 @@
  "cuadro": [
   [
    "España: escrutado",
-   "11,1 % de las mesas"
+   "22,8 % de las mesas"
   ],
   [
-   "España: primeros datos",
-   "PSOE 30,6 % · PP 29,8 % · Vox 13,4 %"
+   "España: votos",
+   "PP 30,5 % · PSOE 30,3 % · Vox 14,4 % · EH Bildu 5,5 %"
   ],
   [
-   "Majadahonda: escrutado",
-   "Aún sin datos"
+   "España: escaños",
+   "PP 128 · PSOE 113 · Vox 47 · EH Bildu 7 · Frente Amplio 11 · PNV 3 · ERC 10 · Adelante Andalucía 4 · Compromís 3 · Junts 5 · BNG 2"
   ],
   [
-   "Participación Majadahonda (18:00)",
-   "76,85 % (en 2023: 58,00 %)"
+   "PP + Vox",
+   "175 escaños (mayoría absoluta: 176)"
   ],
   [
-   "Electores Majadahonda",
-   "56.106"
+   "Majadahonda",
+   "Aún sin mesas escrutadas"
   ]
  ],
- "cuadro_pie": "Fuente: Ministerio del Interior. Resultados provisionales; con poco escrutado pueden cambiar mucho.",
+ "cuadro_pie": "Fuente: Ministerio del Interior. Resultados provisionales del Congreso; no incluyen el voto exterior, que se suma en el escrutinio general.",
  "entradas": [
   {
    "hora": "8:00",
@@ -85,62 +85,94 @@
    "hora": "21:15",
    "titulo": "Primeros resultados oficiales: el PSOE abre por delante en votos con el 11 % escrutado",
    "texto": "Ya hay datos oficiales del Ministerio del Interior. Con el 11,1 % de las mesas escrutadas en España, el PSOE va primero en votos (30,6 %), seguido muy de cerca por el PP (29,8 %) y Vox (13,4 %). Pero cuidado: estos primeros datos llegan sobre todo de mesas pequeñas y de algunas comunidades que cuentan más deprisa, como el País Vasco (por eso EH Bildu aparece con casi un 8 %), así que el reparto de escaños de ahora no sirve de mucho. En la provincia de Madrid, con menos del 1 % escrutado, el PP va primero (39,6 %). En Majadahonda aún no hay ninguna mesa contada. A estas alturas de la noche, el único dato fiable es que los dos grandes ya tienen redactados el discurso de la victoria y el de «hay que esperar al final del escrutinio»."
+  },
+  {
+   "hora": "21:28",
+   "titulo": "El PP adelanta al PSOE por la mínima con el 23 % escrutado",
+   "texto": "Con el 22,8 % de las mesas escrutadas en España, el PP ya va primero en votos (30,5 %), dos décimas por delante del PSOE (30,3 %), y Vox sube al 14,4 %. En escaños, el PP tendría ahora 128, el PSOE 113 y Vox 47: PP y Vox sumarían 175, a un solo escaño de la mayoría absoluta. Ojo, que a estas horas un escaño va y viene con cada mesa. En el noroeste ya hay primeros datos en Pozuelo, Boadilla, Torrelodones y Villanueva de la Cañada, todos con el PP muy por delante; Majadahonda sigue sin mesas escrutadas. A un escaño de la mayoría: la distancia exacta que separa esta noche el champán del «hay que ser prudentes»."
   }
  ],
  "noroeste_cab": [
   "Municipio",
-  "Participación 18:00",
-  "En 2023",
-  "Diferencia"
+  "Escrutado",
+  "Más votado",
+  "PP %",
+  "PSOE %",
+  "Vox %",
+  "FA %"
  ],
  "noroeste": [
   [
    "<strong>Majadahonda</strong>",
-   "76,85 %",
-   "58,00 %",
-   "+18,85 pts"
+   "0 %",
+   "—",
+   "—",
+   "—",
+   "—",
+   "—"
   ],
   [
    "Las Rozas",
-   "76,06 %",
-   "56,91 %",
-   "+19,15 pts"
+   "0 %",
+   "—",
+   "—",
+   "—",
+   "—",
+   "—"
   ],
   [
    "Pozuelo de Alarcón",
-   "76,84 %",
-   "59,23 %",
-   "+17,61 pts"
+   "8,0 %",
+   "PP",
+   "58,0",
+   "13,4",
+   "17,8",
+   "6,4"
   ],
   [
    "Boadilla del Monte",
-   "76,61 %",
-   "57,67 %",
-   "+18,94 pts"
+   "5,6 %",
+   "PP",
+   "63,2",
+   "8,7",
+   "20,0",
+   "4,0"
   ],
   [
    "Torrelodones",
-   "75,69 %",
-   "57,87 %",
-   "+17,82 pts"
+   "6,5 %",
+   "PP",
+   "49,8",
+   "17,7",
+   "16,0",
+   "11,2"
   ],
   [
    "Galapagar",
-   "73,51 %",
-   "56,26 %",
-   "+17,25 pts"
+   "0 %",
+   "—",
+   "—",
+   "—",
+   "—",
+   "—"
   ],
   [
    "Villanueva de la Cañada",
-   "74,18 %",
-   "56,72 %",
-   "+17,46 pts"
+   "12,5 %",
+   "PP",
+   "51,6",
+   "16,0",
+   "20,1",
+   "6,8"
   ],
   [
    "Villanueva del Pardillo",
-   "72,88 %",
-   "56,91 %",
-   "+15,97 pts"
+   "0 %",
+   "—",
+   "—",
+   "—",
+   "—",
+   "—"
   ]
  ]
 }
