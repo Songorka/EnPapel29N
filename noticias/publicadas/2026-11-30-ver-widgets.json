@@ -1,0 +1,537 @@
+{
+ "widgets?context=edit&per_page=100": "ERROR 500 en GET widgets?context=edit&per_page=100: {\"code\":\"internal_server_error\",\"message\":\"<p>Ha habido un error cr\\u00edtico en esta web.<\\/p><p><a href=\\\"https:\\/\\/wordpress.org\\/documentation\\/article\\/faq-troubleshooting\\/\\\">Aprende m\\u00e1s sobre el diagn\\u00f3stico de WordPress.<\\/a><\\/p>\",\"data\":{\"status\":500,\"error\":{\"type\":1,\"message\":\"Uncaught Error: Call to a member function get_options() on null in \\/var\\/www\\/vhosts\\/enpapel.es\\/httpdocs\\/wp-content\\/themes\\/jnews\\/class\\/Widget",
+ "sidebars?context=edit": [
+  {
+   "id": "wp_inactive_widgets",
+   "name": "Widgets inactivos",
+   "description": "",
+   "class": "",
+   "before_widget": "",
+   "after_widget": "",
+   "before_title": "",
+   "after_title": "",
+   "status": "inactive",
+   "widgets": [
+    "block-2",
+    "block-3",
+    "block-4",
+    "block-5",
+    "block-6"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/wp_inactive_widgets",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=wp_inactive_widgets"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "bsa_shortcode_widget-3",
+    "weather_atlas-2",
+    "jnews_tab_post-2"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/home",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=home"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "home-loop",
+   "name": "Home - Loop",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "jnews_social_counter-3",
+    "jnews_module_element_ads-3"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/home-loop",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=home-loop"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "home-3-loop",
+   "name": "Home 3 - Loop",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "jnews_social_counter-2",
+    "jnews_module_block_21-1"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/home-3-loop",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=home-3-loop"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "home-3",
+   "name": "Home 3",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "jnews_popular-2",
+    "jnews_module_element_ads-2",
+    "jnews_tab_post-3"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/home-3",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=home-3"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "tiempo",
+   "name": "Tiempo",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "weather_atlas-4"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/tiempo",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=tiempo"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "default-sidebar",
+   "name": "Default Sidebar",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_block_heading jeg_block_heading_6\"><h3 class=\"jeg_block_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "bsa_shortcode_widget-5",
+    "bsa_shortcode_widget-6",
+    "weather_atlas-3",
+    "jnews_social_counter-1",
+    "jnews_tab_post-1",
+    "jnews_module_block_19-1"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/default-sidebar",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=default-sidebar"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "footer-widget-1",
+   "name": "Footer Widget 1",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"footer_widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_footer_heading jeg_footer_heading_1\"><h3 class=\"jeg_footer_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "jnews_about-1",
+    "jnews_social-1",
+    "custom_html-3"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/footer-widget-1",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=footer-widget-1"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "footer-widget-2",
+   "name": "Footer Widget 2",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"footer_widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_footer_heading jeg_footer_heading_1\"><h3 class=\"jeg_footer_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "custom_html-2"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/footer-widget-2",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=footer-widget-2"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "footer-widget-3",
+   "name": "Footer Widget 3",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"footer_widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_footer_heading jeg_footer_heading_1\"><h3 class=\"jeg_footer_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [
+    "jnews_recent_news-1"
+   ],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/footer-widget-3",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=footer-widget-3"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "footer-widget-4",
+   "name": "Footer Widget 4",
+   "description": "",
+   "class": "",
+   "before_widget": "<div class=\"footer_widget %2$s\" id=\"%1$s\">",
+   "after_widget": "</div>",
+   "before_title": "<div class=\"jeg_footer_heading jeg_footer_heading_1\"><h3 class=\"jeg_footer_title\"><span>",
+   "after_title": "</span></h3></div>",
+   "status": "active",
+   "widgets": [],
+   "_links": {
+    "collection": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars"
+     }
+    ],
+    "self": [
+     {
+      "href": "https://enpapel.es/wp-json/wp/v2/sidebars/footer-widget-4",
+      "targetHints": {
+       "allow": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+       ]
+      }
+     }
+    ],
+    "wp:widget": [
+     {
+      "embeddable": true,
+      "href": "https://enpapel.es/wp-json/wp/v2/widgets?sidebar=footer-widget-4"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  }
+ ]
+}
