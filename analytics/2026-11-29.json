@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-11-29",
+ "generado": "2026-11-30T05:47+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 454,
+   "sessions": 487,
+   "screenPageViews": 534
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 789,
+   "sessions": 833,
+   "screenPageViews": 905
+  },
+  "media_7_dias": {
+   "activeUsers": 338,
+   "sessions": 361,
+   "screenPageViews": 395
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 271,
+   "screenPageViews": 320
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 517,
+   "screenPageViews": 622
+  },
+  "pagina_encuestas": {
+   "activeUsers": 6,
+   "screenPageViews": 6
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuestas 2023: cuánto fallaron antes del 23J - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/",
+    "screenPageViews": 223.0,
+    "activeUsers": 195.0
+   },
+   {
+    "pageTitle": "Encuesta Ipsos: el PSOE, a medio punto del PP - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-ipsos-psoe-medio-punto-pp-29n/",
+    "screenPageViews": 55.0,
+    "activeUsers": 49.0
+   },
+   {
+    "pageTitle": "Jornada de reflexión: anécdotas de los candidatos - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/jornada-de-reflexion-anecdotas-candidatos/",
+    "screenPageViews": 8.0,
+    "activeUsers": 7.0
+   },
+   {
+    "pageTitle": "Elecciones 29N archivos - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/",
+    "screenPageViews": 6.0,
+    "activeUsers": 4.0
+   },
+   {
+    "pageTitle": "Encuesta GAD3: PP y Vox suman 198 escaños a 48 días del 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-gad3-sigma-dos-pp-vox-29n/",
+    "screenPageViews": 4.0,
+    "activeUsers": 4.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "google",
+    "activeUsers": 210.0
+   },
+   {
+    "sessionSource": "huffingtonpost.es",
+    "activeUsers": 45.0
+   },
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 12.0
+   },
+   {
+    "sessionSource": "chatgpt.com",
+    "activeUsers": 1.0
+   },
+   {
+    "sessionSource": "gemini.google.com",
+    "activeUsers": 1.0
+   },
+   {
+    "sessionSource": "ig",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8397,
+   "screenPageViews": 10716
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Encuestas 2023: cuánto fallaron antes del 23J - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/",
+   "screenPageViews": 223.0
+  },
+  {
+   "pageTitle": "Encuesta Ipsos: el PSOE, a medio punto del PP - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/elecciones-29n/encuesta-ipsos-psoe-medio-punto-pp-29n/",
+   "screenPageViews": 55.0
+  },
+  {
+   "pageTitle": "Elecciones 29N en Majadahonda: resultados en directo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/directo-elecciones-29n-majadahonda-resultados/",
+   "screenPageViews": 54.0
+  },
+  {
+   "pageTitle": "P vs NP: cientos de IA intentan resolverlo en directo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/p-vs-np-inteligencia-artificial-consecuencias/",
+   "screenPageViews": 25.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 19.0
+  },
+  {
+   "pageTitle": "Jornada de reflexión: anécdotas de los candidatos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/elecciones-29n/jornada-de-reflexion-anecdotas-candidatos/",
+   "screenPageViews": 8.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 288.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 132.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 50.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 13.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 3.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 298.0
+  },
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 153.0
+  },
+  {
+   "deviceCategory": "tablet",
+   "activeUsers": 3.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 14,
+  "activeUsers": 12
+ }
+}
