@@ -1,0 +1,107 @@
+{
+ "settings": {
+  "title": "Enpapel - Tu periódico en Majadahonda",
+  "description": "Tu periódico en Majadahonda",
+  "url": "https://enpapel.es",
+  "email": "dweb@yombeetec.com",
+  "timezone": "Europe/Madrid",
+  "date_format": "j \\d\\e F \\d\\e Y",
+  "time_format": "H:i",
+  "start_of_week": 1,
+  "language": "es_ES",
+  "use_smilies": true,
+  "default_category": 1,
+  "default_post_format": "0",
+  "posts_per_page": 10,
+  "show_on_front": "page",
+  "page_on_front": 118,
+  "page_for_posts": 0,
+  "default_ping_status": "closed",
+  "default_comment_status": "open",
+  "site_logo": null,
+  "site_icon": 164
+ },
+ "pages?search=inicio&_fields=id,title,link": [],
+ "pages?per_page=50&_fields=id,title,link,modified": [
+  {
+   "id": 13270,
+   "modified": "2026-10-10T18:54:22",
+   "link": "https://enpapel.es/encuestas-29n/",
+   "title": {
+    "rendered": "Encuestas 29N"
+   }
+  },
+  {
+   "id": 13073,
+   "modified": "2026-10-25T18:17:11",
+   "link": "https://enpapel.es/el-instituto-de-emprendimiento-avanzado-se-cita-con-la-pintura-en-torrelodone/",
+   "title": {
+    "rendered": "El Instituto de Emprendimiento Avanzado se cita con la pintura en Torrelodone"
+   }
+  },
+  {
+   "id": 3097,
+   "modified": "2026-10-25T18:17:13",
+   "link": "https://enpapel.es/nueva-edicion-impresa/",
+   "title": {
+    "rendered": "Nueva edición Impresa"
+   }
+  },
+  {
+   "id": 663,
+   "modified": "2026-10-25T18:17:16",
+   "link": "https://enpapel.es/ediciones-impresas/",
+   "title": {
+    "rendered": "Ediciones Impresas"
+   }
+  },
+  {
+   "id": 651,
+   "modified": "2026-10-25T18:17:19",
+   "link": "https://enpapel.es/politica-de-cookies/",
+   "title": {
+    "rendered": "Política de cookies"
+   }
+  },
+  {
+   "id": 570,
+   "modified": "2022-03-08T14:15:03",
+   "link": "https://enpapel.es/anunciantes/",
+   "title": {
+    "rendered": "Formulario para anunciantes"
+   }
+  },
+  {
+   "id": 538,
+   "modified": "2026-10-25T18:17:21",
+   "link": "https://enpapel.es/formulario-de-contacto/",
+   "title": {
+    "rendered": "Formulario de Contacto"
+   }
+  },
+  {
+   "id": 508,
+   "modified": "2026-10-25T18:17:23",
+   "link": "https://enpapel.es/aviso-legal-para-el-sitio-web/",
+   "title": {
+    "rendered": "AVISO LEGAL PARA EL SITIO WEB"
+   }
+  },
+  {
+   "id": 3,
+   "modified": "2026-10-25T18:17:25",
+   "link": "https://enpapel.es/politica-privacidad/",
+   "title": {
+    "rendered": "POLÍTICA DE PRIVACIDAD"
+   }
+  },
+  {
+   "id": 118,
+   "modified": "2026-10-10T21:37:56",
+   "link": "https://enpapel.es/",
+   "title": {
+    "rendered": "En Papel &#8211; Tu periódico en Majadahonda"
+   }
+  }
+ ]
+}
