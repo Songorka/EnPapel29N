@@ -1,0 +1,28 @@
+{
+ "fecha": "Lunes 30 de noviembre · Resultados del 29N",
+ "eyebrow": "LO QUE DEJARON LAS URNAS",
+ "entrada": 0.9, "pausa": 0.35, "salida": 1.4, "t_url": 4.5,
+ "escenas": [
+  {"tipo": "gancho", "pose": "sorpresa", "poses": ["sorpresa", "presenta", "brazos"], "clips": [
+    {"audio": "r00.wav", "texto": "Ganó el PP. Y con Vox suma 184 escaños, ocho por encima de la mayoría absoluta."},
+    {"audio": "r01.wav", "texto": "Esto es lo que dejaron las urnas el 29N."}]},
+  {"tipo": "espana", "pose": "senala", "poses": ["senala", "explica", "senala", "sorpresa"], "clips": [
+    {"audio": "r02.wav", "texto": "El PP gana con 132 escaños, cuatro menos que en 2023."},
+    {"audio": "r03.wav", "texto": "El PSOE baja de 122 a 116."},
+    {"audio": "r04.wav", "texto": "Y Vox es el que más crece: de 33 a 52 diputados."}]},
+  {"tipo": "encuestas", "pose": "piensa", "poses": ["piensa", "pulgar", "encoge", "ojo"], "clips": [
+    {"audio": "r05.wav", "texto": "¿Y las encuestas? Con el PP, bien: le daban un 30,9 % y sacó un 32,5."},
+    {"audio": "r06.wav", "texto": "Con el PSOE, casi: 28,1 frente a 28,9."},
+    {"audio": "r07.wav", "texto": "Pero se pasaron con Vox: le daban casi un 19 % y 64 escaños. Se quedó en el 16 y en 52."}]},
+  {"tipo": "maja", "pose": "presenta", "poses": ["presenta", "senala", "explica", "pulgar"], "clips": [
+    {"audio": "r08.wav", "texto": "En Majadahonda, el PP repite casi igual que en 2023: un 55,9 % de los votos."},
+    {"audio": "r09.wav", "texto": "Vox adelanta al PSOE y es segundo, con el 17,2. El PSOE baja al 14,9."},
+    {"audio": "r10.wav", "texto": "Y votó el 86,8 % de los vecinos: casi siete puntos más que en 2023."}]},
+  {"tipo": "noroeste", "pose": "explica", "poses": ["explica", "senala", "ojo"], "clips": [
+    {"audio": "r11.wav", "texto": "En el noroeste, el PP gana en los ocho municipios, y Vox es segundo en siete. Solo en Galapagar aguanta el PSOE en la segunda plaza."}]},
+  {"tipo": "viene", "pose": "piensa", "poses": ["piensa", "explica", "senala"], "clips": [
+    {"audio": "r12.wav", "texto": "¿Y ahora qué? El miércoles se suma el voto exterior. Luego se constituyen las Cortes y llega la investidura."}]},
+  {"tipo": "cierre", "pose": "encoge", "poses": ["encoge", "brazos", "adios"], "clips": [
+    {"audio": "r13.wav", "texto": "Resumen del 29N: las encuestas acertaron a medias, todos los partidos dicen que han ganado y Majadahonda votó como siempre. Todos los resultados, en enpapel.es."}]}
+ ]
+}
