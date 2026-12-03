@@ -1,0 +1,157 @@
+{
+ "fecha": "2026-12-02",
+ "generado": "2026-12-03T04:51+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 300,
+   "sessions": 302,
+   "screenPageViews": 311
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 399,
+   "sessions": 411,
+   "screenPageViews": 415
+  },
+  "media_7_dias": {
+   "activeUsers": 245,
+   "sessions": 256,
+   "screenPageViews": 282
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 8,
+   "screenPageViews": 8
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 51,
+   "screenPageViews": 60
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta 40dB: el PSOE recorta y se queda a 2 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-40db-psoe-recorta-pp-29n/",
+    "screenPageViews": 2.0,
+    "activeUsers": 2.0
+   },
+   {
+    "pageTitle": "Resultados del 29N, explicados por Papiro en vídeo - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/papiro-resultados-elecciones-29n-majadahonda/",
+    "screenPageViews": 2.0,
+    "activeUsers": 2.0
+   },
+   {
+    "pageTitle": "Encuesta 40dB: el PSOE se queda a 0,7 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-40db-psoe-siete-decimas-pp-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   },
+   {
+    "pageTitle": "Encuesta 40dB: el PSOE, a dos puntos del PP en el 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-40db-psoe-dos-puntos-pp-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   },
+   {
+    "pageTitle": "Encuesta Ipsos: el PSOE, a medio punto del PP - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-ipsos-psoe-medio-punto-pp-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 4.0
+   },
+   {
+    "sessionSource": "t.co",
+    "activeUsers": 2.0
+   },
+   {
+    "sessionSource": "google",
+    "activeUsers": 1.0
+   },
+   {
+    "sessionSource": "huffingtonpost.es",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8435,
+   "screenPageViews": 10764
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Elfo travieso: origen, reglas e ideas de la tradición navideña - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/",
+   "screenPageViews": 15.0
+  },
+  {
+   "pageTitle": "Muere ‘Uraclio’, el único lince asentado en la Comunidad de - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/muere-uraclio-el-unico-lince-asentado-en-la-comunidad-de-madrid-ahogado-en-una-balsa-de-un-campo-de-golf-de-villalbilla/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "Alfredo Timermans entra con fuerza en las quinielas para relevar a Álvarez Ustarroz - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/alfredo-timermans-entra-con-fuerza-en-las-quinielas-para-relevar-a-alvarez-ustarroz/",
+   "screenPageViews": 12.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "La franquicia de gimnasios, el modelo que mueve cientos de m - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/la-franquicia-de-gimnasios-el-modelo-que-mueve-cientos-de-millones-en-ee-uu-y-que-habra-que-seguir-de-cerca-en-espana/",
+   "screenPageViews": 9.0
+  },
+  {
+   "pageTitle": "Lucía la Bronce, ganadora del Desplante 2026, baila en el XX - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/lucia-la-bronce-ganadora-del-desplante-2026-baila-en-el-xxvi-festival-flamenco-de-majadahonda/",
+   "screenPageViews": 5.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 249.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 45.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 5.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 3.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 2.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 262.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 38.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 5,
+  "activeUsers": 5
+ }
+}
