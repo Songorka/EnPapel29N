@@ -1,0 +1,1 @@
+{"fecha":"2026-12-03-ver-recientes","rest_get":["posts?per_page=15&status=publish,draft&context=edit&_fields=id,date,status,title,featured_media,link,categories","media?per_page=20&_fields=id,source_url,post"]}
