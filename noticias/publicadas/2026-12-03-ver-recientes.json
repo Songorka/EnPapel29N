@@ -1,0 +1,334 @@
+{
+ "posts?per_page=15&status=publish,draft&context=edit&_fields=id,date,status,title,featured_media,link,categories": [
+  {
+   "id": 14264,
+   "date": "2026-12-03T08:09:09",
+   "status": "draft",
+   "link": "https://enpapel.es/?p=14264",
+   "title": {
+    "raw": "Las Rozas arranca el Adviento con un gran calendario de seis metros en La Marazuela",
+    "rendered": "Las Rozas arranca el Adviento con un gran calendario de seis metros en La Marazuela"
+   },
+   "featured_media": 14263,
+   "categories": [
+    58,
+    50
+   ]
+  },
+  {
+   "id": 14261,
+   "date": "2026-12-03T08:05:55",
+   "status": "draft",
+   "link": "https://enpapel.es/?p=14261",
+   "title": {
+    "raw": "El Rayo Majadahonda recibe al Mallorca en la Copa del Rey con la ilusión de «darle una alegría a la afición»",
+    "rendered": "El Rayo Majadahonda recibe al Mallorca en la Copa del Rey con la ilusión de «darle una alegría a la afición»"
+   },
+   "featured_media": 14260,
+   "categories": [
+    45,
+    58
+   ]
+  },
+  {
+   "id": 14257,
+   "date": "2026-12-02T21:01:18",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/muere-uraclio-el-unico-lince-asentado-en-la-comunidad-de-madrid-ahogado-en-una-balsa-de-un-campo-de-golf-de-villalbilla/",
+   "title": {
+    "raw": "Muere ‘Uraclio’, el único lince asentado en la Comunidad de Madrid, ahogado en una balsa de un campo de golf de Villalbilla",
+    "rendered": "Muere ‘Uraclio’, el único lince asentado en la Comunidad de Madrid, ahogado en una balsa de un campo de golf de Villalbilla"
+   },
+   "featured_media": 14259,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14254,
+   "date": "2026-12-02T21:01:08",
+   "status": "publish",
+   "link": "https://enpapel.es/zona-noroeste/pozuelo-acoge-los-iv-premios-de-la-discapacidad-de-la-comunidad-de-madrid-en-el-auditorio-de-esic/",
+   "title": {
+    "raw": "Pozuelo acoge los IV Premios de la Discapacidad de la Comunidad de Madrid en el auditorio de ESIC",
+    "rendered": "Pozuelo acoge los IV Premios de la Discapacidad de la Comunidad de Madrid en el auditorio de ESIC"
+   },
+   "featured_media": 14253,
+   "categories": [
+    58,
+    50
+   ]
+  },
+  {
+   "id": 14247,
+   "date": "2026-12-01T22:27:59",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/",
+   "title": {
+    "raw": "El elfo travieso: de chivato de Papá Noel en Georgia a gamberro oficial de los diciembres españoles",
+    "rendered": "El elfo travieso: de chivato de Papá Noel en Georgia a gamberro oficial de los diciembres españoles"
+   },
+   "featured_media": 14250,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14234,
+   "date": "2026-12-01T18:42:39",
+   "status": "publish",
+   "link": "https://enpapel.es/majadahonda/el-coro-gospel-every-praise-actua-en-la-casa-de-la-cultura-de-majadahonda-dentro-de-la-semana-de-la-discapacidad/",
+   "title": {
+    "raw": "El coro góspel ‘Every Praise’ actúa en la Casa de la Cultura de Majadahonda dentro de la Semana de la Discapacidad",
+    "rendered": "El coro góspel ‘Every Praise’ actúa en la Casa de la Cultura de Majadahonda dentro de la Semana de la Discapacidad"
+   },
+   "featured_media": 14245,
+   "categories": [
+    45,
+    58
+   ]
+  },
+  {
+   "id": 14231,
+   "date": "2026-12-01T18:42:32",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/la-comunidad-de-madrid-despliega-mas-de-6-400-efectivos-y-700-vehiculos-en-su-plan-de-inclemencias-invernales-con-la-sierra-oeste-en-el-punto-de-mira/",
+   "title": {
+    "raw": "La Comunidad de Madrid despliega más de 6.400 efectivos y 700 vehículos en su Plan de Inclemencias Invernales, con la Sierra Oeste en el punto de mira",
+    "rendered": "La Comunidad de Madrid despliega más de 6.400 efectivos y 700 vehículos en su Plan de Inclemencias Invernales, con la Sierra Oeste en el punto de mira"
+   },
+   "featured_media": 14243,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14228,
+   "date": "2026-12-01T18:42:26",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/la-franquicia-de-gimnasios-el-modelo-que-mueve-cientos-de-millones-en-ee-uu-y-que-habra-que-seguir-de-cerca-en-espana/",
+   "title": {
+    "raw": "La franquicia de gimnasios, el modelo que mueve cientos de millones en EE. UU. y que habrá que seguir de cerca en España",
+    "rendered": "La franquicia de gimnasios, el modelo que mueve cientos de millones en EE. UU. y que habrá que seguir de cerca en España"
+   },
+   "featured_media": 14227,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14220,
+   "date": "2026-12-01T18:42:25",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/italia-conquista-en-bolonia-su-cuarta-copa-davis-consecutiva-y-espana-vuelve-a-quedarse-a-las-puertas/",
+   "title": {
+    "raw": "Italia conquista en Bolonia su cuarta Copa Davis consecutiva y España vuelve a quedarse a las puertas",
+    "rendered": "Italia conquista en Bolonia su cuarta Copa Davis consecutiva y España vuelve a quedarse a las puertas"
+   },
+   "featured_media": 14219,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14217,
+   "date": "2026-12-01T18:42:23",
+   "status": "publish",
+   "link": "https://enpapel.es/majadahonda/espana-gira-a-la-derecha-el-pp-podra-gobernar-con-vox-y-majadahonda-vota-con-una-participacion-del-86/",
+   "title": {
+    "raw": "España gira a la derecha: el PP podrá gobernar con Vox y Majadahonda vota con una participación del 86%",
+    "rendered": "España gira a la derecha: el PP podrá gobernar con Vox y Majadahonda vota con una participación del 86%"
+   },
+   "featured_media": 14216,
+   "categories": [
+    45,
+    58
+   ]
+  },
+  {
+   "id": 14189,
+   "date": "2026-12-01T18:42:21",
+   "status": "publish",
+   "link": "https://enpapel.es/majadahonda/lucia-la-bronce-ganadora-del-desplante-2026-baila-en-el-xxvi-festival-flamenco-de-majadahonda/",
+   "title": {
+    "raw": "Lucía la Bronce, ganadora del Desplante 2026, baila en el XXVI Festival Flamenco de Majadahonda",
+    "rendered": "Lucía la Bronce, ganadora del Desplante 2026, baila en el XXVI Festival Flamenco de Majadahonda"
+   },
+   "featured_media": 14240,
+   "categories": [
+    45,
+    58
+   ]
+  },
+  {
+   "id": 14184,
+   "date": "2026-12-01T18:42:14",
+   "status": "publish",
+   "link": "https://enpapel.es/tendencias/mueren-dos-vigilantes-de-medicos-sin-fronteras-en-un-ataque-israeli-junto-a-una-clinica-de-gaza/",
+   "title": {
+    "raw": "Mueren dos vigilantes de Médicos Sin Fronteras en un ataque israelí junto a una clínica de Gaza",
+    "rendered": "Mueren dos vigilantes de Médicos Sin Fronteras en un ataque israelí junto a una clínica de Gaza"
+   },
+   "featured_media": 14238,
+   "categories": [
+    58,
+    7057
+   ]
+  },
+  {
+   "id": 14160,
+   "date": "2026-12-01T18:42:06",
+   "status": "publish",
+   "link": "https://enpapel.es/zona-noroeste/el-centro-de-salud-cerro-de-los-gamos-ya-atiende-en-pozuelo-a-casi-18-000-vecinos-de-la-zona-norte/",
+   "title": {
+    "raw": "El Centro de Salud Cerro de los Gamos ya atiende en Pozuelo a casi 18.000 vecinos de la zona norte",
+    "rendered": "El Centro de Salud Cerro de los Gamos ya atiende en Pozuelo a casi 18.000 vecinos de la zona norte"
+   },
+   "featured_media": 14236,
+   "categories": [
+    58,
+    50
+   ]
+  },
+  {
+   "id": 14224,
+   "date": "2026-11-30T08:36:09",
+   "status": "publish",
+   "link": "https://enpapel.es/elecciones-29n/papiro-resultados-elecciones-29n-majadahonda/",
+   "title": {
+    "raw": "Papiro analiza el 29N: gana el PP, Vox se dispara y Majadahonda vota como siempre",
+    "rendered": "Papiro analiza el 29N: gana el PP, Vox se dispara y Majadahonda vota como siempre"
+   },
+   "featured_media": 14222,
+   "categories": [
+    7041,
+    45,
+    58
+   ]
+  },
+  {
+   "id": 14180,
+   "date": "2026-11-29T08:01:56",
+   "status": "publish",
+   "link": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/",
+   "title": {
+    "raw": "Elecciones 29N en Majadahonda: el PP gana con el 55,9 % y Vox adelanta al PSOE",
+    "rendered": "Elecciones 29N en Majadahonda: el PP gana con el 55,9 % y Vox adelanta al PSOE"
+   },
+   "featured_media": 14214,
+   "categories": [
+    7041,
+    45,
+    58,
+    50
+   ]
+  }
+ ],
+ "media?per_page=20&_fields=id,source_url,post": [
+  {
+   "id": 14263,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-03-tendencias-reserva94.png"
+  },
+  {
+   "id": 14260,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-03-tendencias.png"
+  },
+  {
+   "id": 14259,
+   "post": 14257,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-02-lince.jpg"
+  },
+  {
+   "id": 14256,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-02-tendencias-reserva90.png"
+  },
+  {
+   "id": 14253,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-02-tendencias.png"
+  },
+  {
+   "id": 14251,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/elfo-travieso-portal-2026-12-01.mp4"
+  },
+  {
+   "id": 14250,
+   "post": 14247,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-elfo-portada.jpg"
+  },
+  {
+   "id": 14249,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-elfo-portal.jpg"
+  },
+  {
+   "id": 14246,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-elfo-travesura.jpg"
+  },
+  {
+   "id": 14245,
+   "post": 14234,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-gospel.jpg"
+  },
+  {
+   "id": 14243,
+   "post": 14231,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-quitanieves.jpg"
+  },
+  {
+   "id": 14240,
+   "post": 14189,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-flamenco.jpg"
+  },
+  {
+   "id": 14238,
+   "post": 14184,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-gaza-msf.jpg"
+  },
+  {
+   "id": 14236,
+   "post": 14160,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-consulta-pozuelo.jpg"
+  },
+  {
+   "id": 14233,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-tendencias-reserva88.png"
+  },
+  {
+   "id": 14230,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-tendencias-scaled.png"
+  },
+  {
+   "id": 14227,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-01-lo-que-viene.png"
+  },
+  {
+   "id": 14223,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/11/papiro-resultados-29n-30-noviembre.mp4"
+  },
+  {
+   "id": 14222,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/11/papiro-resultados-29n.jpg"
+  },
+  {
+   "id": 14219,
+   "post": null,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/11/2026-11-30-tendencias-reserva85-scaled.png"
+  }
+ ]
+}
