@@ -1,0 +1,117 @@
+{
+ "fecha": "2026-12-03",
+ "generado": "2026-12-04T05:52+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 117,
+   "sessions": 124,
+   "screenPageViews": 125
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 163,
+   "sessions": 180,
+   "screenPageViews": 193
+  },
+  "media_7_dias": {
+   "activeUsers": 238,
+   "sessions": 248,
+   "screenPageViews": 272
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 74,
+   "screenPageViews": 89
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta SocioMétrica: PP y Vox suman 203 escaños - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-sociometrica-pp-vox-203-escanos-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8437,
+   "screenPageViews": 10765
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Las Rozas arranca el Adviento con un gran calendario de seis - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/las-rozas-arranca-el-adviento-con-un-gran-calendario-de-seis-metros-en-la-marazuela/",
+   "screenPageViews": 18.0
+  },
+  {
+   "pageTitle": "El Rayo Majadahonda recibe al Mallorca en la Copa del Rey co - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/rayo-majadahonda-elimina-mallorca-penaltis-copa-del-rey/",
+   "screenPageViews": 12.0
+  },
+  {
+   "pageTitle": "Alfredo Timermans entra con fuerza en las quinielas para relevar a Álvarez Ustarroz - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/alfredo-timermans-entra-con-fuerza-en-las-quinielas-para-relevar-a-alvarez-ustarroz/",
+   "screenPageViews": 9.0
+  },
+  {
+   "pageTitle": "Elfo travieso: origen, reglas e ideas de la tradición navideña - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "La Asamblea de Madrid aprueba la ley del suelo ‘LÍDER’ con l - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/la-asamblea-de-madrid-aprueba-la-ley-del-suelo-lider-con-los-votos-de-pp-y-vox-y-las-criticas-de-la-oposicion-y-los-colectivos-vecinales/",
+   "screenPageViews": 4.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 75.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 46.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 86.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 31.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 2,
+  "activeUsers": 2
+ }
+}
