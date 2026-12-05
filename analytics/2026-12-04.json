@@ -1,9 +1,9 @@
 {
  "fecha": "2026-12-04",
- "generado": "2026-12-05T05:47+00:00",
+ "generado": "2026-12-05T14:14+00:00",
  "web": {
   "ayer": {
-   "activeUsers": 98,
+   "activeUsers": 97,
    "sessions": 100,
    "screenPageViews": 103
   },
@@ -13,7 +13,7 @@
    "screenPageViews": 195
   },
   "media_7_dias": {
-   "activeUsers": 228,
+   "activeUsers": 227,
    "sessions": 237,
    "screenPageViews": 259
   }
@@ -103,7 +103,7 @@
  "dispositivos": [
   {
    "deviceCategory": "desktop",
-   "activeUsers": 89.0
+   "activeUsers": 88.0
   },
   {
    "deviceCategory": "mobile",
