@@ -3,194 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>El Adviento de Enpapel · Majadahonda 2026</title>
-<meta name="description" content="El periódico de Adviento de Majadahonda: 24 ediciones, 24 planes del 1 al 24 de diciembre de 2026, cada uno con una curiosidad navideña. Por Enpapel.">
+<title>Calendario de Adviento · Majadahonda 2026 · Enpapel</title>
+<meta name="description" content="Calendario de Adviento de Majadahonda: 24 puertas, 24 planes del 1 al 24 de diciembre de 2026, cada uno con una curiosidad navideña. Por Enpapel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f7f3ea; --paper-2:#efe9db; --ink:#1b1a17; --ink-2:#4a4740; --ink-3:#8a857a;
-  --rule:#1b1a17; --hair:#cfc7b5; --green:#11512a; --red:#a3201b; --gold:#a87c25;
-  --serif:'Source Serif 4',Georgia,'Times New Roman',serif; --display:'Playfair Display',Georgia,serif; --sans:Inter,system-ui,sans-serif;
+  --red:#8e1b1f; --red-2:#6d1216; --green:#123d2a; --green-2:#1d5c3e; --gold:#e3b75a; --gold-2:#b8862b;
+  --cream:#fbf5e6; --ink:#1c1a17; --ink-2:#4d4840; --ink-3:#8a8478;
+  --script:'Berkshire Swash',Georgia,serif; --display:'Playfair Display',Georgia,serif; --sans:Inter,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.5;-webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(rgba(120,100,60,.05) 1px,transparent 1px);background-size:4px 4px}
-.page{max-width:1020px;margin:0 auto;padding:22px 16px 34px}
-.sans{font-family:var(--sans)}
+body{background:var(--red);color:var(--cream);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.06) 0 2px,transparent 3px),
+    radial-gradient(circle at 70% 60%,rgba(255,255,255,.05) 0 2px,transparent 3px),
+    linear-gradient(180deg,var(--red) 0%,var(--red-2) 100%);
+  background-size:38px 38px,52px 52px,100% 100%}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 16px 30px}
 
-/* Cabecera */
-.ears{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-family:var(--sans);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
-.ear{max-width:200px;line-height:1.35}
-.ear b{color:var(--red)}
-.mast{text-align:center;margin:6px 0 0}
-.mast .pre{font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-2)}
-.mast h1{font-family:var(--display);font-weight:900;font-size:clamp(40px,8.6vw,88px);line-height:.95;margin:4px 0 2px;letter-spacing:-.01em}
-.mast h1 i{font-style:italic;font-weight:700;font-size:.5em;vertical-align:.28em;margin:0 .12em;color:var(--green)}
-.dateline{border-top:3px double var(--rule);border-bottom:1px solid var(--rule);margin-top:10px;padding:6px 2px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;font-family:var(--sans);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
-.dateline b{color:var(--red)}
-.dateline .bar{flex:1 1 120px;min-width:120px;align-self:center;height:5px;border:1px solid var(--rule);position:relative}
-.dateline .bar i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+header{text-align:center;margin-bottom:16px}
+.pre{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{font-family:var(--script);font-weight:400;font-size:clamp(36px,7.5vw,72px);line-height:1;margin:6px 0 4px;color:var(--cream);text-shadow:0 2px 0 rgba(0,0,0,.25)}
+h1 small{display:block;font-family:var(--display);font-weight:900;font-size:.42em;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:6px;text-shadow:none}
+.sub{color:#f2dccc;max-width:58ch;margin:8px auto 0;font-size:14.5px}
+.count{display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:rgba(0,0,0,.18);border:1px solid rgba(227,183,90,.5);border-radius:999px;padding:6px 14px 6px 8px;font-size:13.5px}
+.count b{background:var(--gold);color:var(--red-2);font-family:var(--display);font-weight:900;border-radius:999px;min-width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;font-size:17px;padding:0 6px}
 
-/* Rejilla de portada */
-.front{display:grid;grid-template-columns:2fr 1fr;gap:0;margin-top:16px}
-.lead{padding-right:20px;border-right:1px solid var(--hair)}
-.side{padding-left:20px}
-@media (max-width:760px){.front{grid-template-columns:1fr}.lead{padding-right:0;border-right:0;border-bottom:1px solid var(--hair);padding-bottom:16px}.side{padding-left:0;padding-top:12px}}
+/* Tablero */
+.frame{background:linear-gradient(135deg,#f3d58b,#b8862b 40%,#f0d083 60%,#a87a22);padding:10px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.board{position:relative;border-radius:10px;overflow:hidden;padding:12px;background-color:#0d2036;background-repeat:no-repeat}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:92px;grid-auto-flow:row;gap:10px}
+@media (max-width:760px){.grid{grid-template-columns:repeat(4,1fr);grid-auto-rows:84px;gap:8px;grid-auto-flow:dense}}
+@media (max-width:420px){.grid{grid-auto-rows:74px;gap:7px}}
+.w2{grid-column:span 2}.h2{grid-row:span 2}
 
-.kick{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
-.kick.g{color:var(--green)}
-.story{cursor:pointer;display:block;text-decoration:none;color:inherit;background:none;border:0;padding:0;text-align:left;font:inherit;width:100%}
-.story:focus-visible{outline:2px solid var(--green);outline-offset:4px}
-.story:hover .hl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.lead .hl{font-family:var(--display);font-weight:900;font-size:clamp(28px,4.6vw,46px);line-height:1.04;margin:6px 0 10px}
-.lead .sub{font-size:18px;line-height:1.45;color:var(--ink-2);margin:0 0 12px;font-style:italic}
-.photo{position:relative;aspect-ratio:16/8;border:1px solid var(--rule);margin:4px 0 6px;overflow:hidden;background:var(--paper-2);
-  background-image:radial-gradient(var(--ink) 1.1px,transparent 1.3px);background-size:7px 7px;display:flex;align-items:center;justify-content:center}
-.photo::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,var(--paper-2) 30%,rgba(239,233,219,.25) 72%)}
-.photo .em{position:relative;font-size:clamp(56px,10vw,96px);filter:grayscale(.15)}
-.photo .num{position:absolute;left:12px;bottom:8px;font-family:var(--display);font-weight:900;font-size:clamp(40px,7vw,64px);line-height:1;color:var(--ink)}
-.cap{font-family:var(--sans);font-size:11.5px;color:var(--ink-3);margin-bottom:12px}
-.lead .body{columns:2;column-gap:20px;column-rule:1px solid var(--hair);font-size:16px}
-@media (max-width:560px){.lead .body{columns:1}}
-.lead .body p{margin:0 0 10px}
-.drop::first-letter{font-family:var(--display);font-weight:900;float:left;font-size:3.4em;line-height:.82;padding:6px 6px 0 0}
-.facts{border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 0;margin:6px 0 10px;font-family:var(--sans);font-size:13px;break-inside:avoid}
-.facts div{display:flex;gap:8px;margin:2px 0}
-.facts b{min-width:58px;text-transform:uppercase;font-size:10.5px;letter-spacing:.1em;padding-top:2px}
-.breve{background:var(--paper-2);border:1px solid var(--hair);border-top:3px solid var(--gold);padding:10px 12px;font-size:15px;break-inside:avoid}
-.breve .kick{color:var(--gold);display:block;margin-bottom:4px}
-.more{font-family:var(--sans);font-size:12.5px;font-weight:700;color:var(--green);margin-top:10px;display:inline-block}
+.door{position:relative;border:0;padding:0;margin:0;background:none;cursor:pointer;perspective:420px;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;border-radius:6px}
+.door:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.inside{position:absolute;inset:0;border-radius:6px;background:var(--cream);color:var(--ink);box-shadow:inset 0 0 0 2px rgba(0,0,0,.12),inset 0 6px 14px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 8px;gap:3px;overflow:hidden}
+.inside .em{font-size:clamp(22px,3.4vw,32px);line-height:1}
+.inside .tt{font-size:11.5px;font-weight:700;line-height:1.2;color:var(--red-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.inside .dn{position:absolute;top:4px;left:7px;font-family:var(--display);font-weight:900;font-size:13px;color:var(--gold-2)}
+.h2 .inside .em,.w2.h2 .inside .em{font-size:clamp(30px,5vw,44px)}
+.h2 .inside .tt,.w2 .inside .tt{font-size:12.5px}
+.leaf{position:absolute;inset:0;border-radius:6px;transform-origin:left center;transition:transform .9s cubic-bezier(.25,.8,.25,1);transform-style:preserve-3d;z-index:1}
+.leaf .fr,.leaf .bk{position:absolute;inset:0;border-radius:6px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf .fr{background-repeat:no-repeat;box-shadow:0 0 0 1px rgba(255,255,255,.25),0 2px 6px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.leaf .fr::before{content:"";position:absolute;inset:4px;border:1.5px dashed rgba(255,255,255,.55);border-radius:4px;pointer-events:none}
+.leaf .fr .n{position:relative;font-family:var(--display);font-weight:900;font-size:clamp(26px,4.4vw,40px);color:var(--gold);text-shadow:0 2px 0 rgba(0,0,0,.45),0 0 12px rgba(0,0,0,.35);line-height:1;background:rgba(10,20,35,.38);border-radius:999px;min-width:1.6em;height:1.6em;display:flex;align-items:center;justify-content:center;padding:0 .2em}
+.h2 .leaf .fr .n{font-size:clamp(34px,6vw,54px)}
+.leaf .bk{transform:rotateY(180deg);background:linear-gradient(90deg,#d9cfb8,#efe6d1);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.door.open .leaf{transform:rotateY(-100deg)}
+.door.today .leaf .fr{box-shadow:0 0 0 2px var(--gold),0 0 18px rgba(227,183,90,.8)}
+.door.today .leaf .fr::after{content:"HOY";position:absolute;bottom:5px;left:50%;transform:translateX(-50%);font-size:9.5px;font-weight:800;letter-spacing:.14em;color:#1b1407;background:var(--gold);border-radius:999px;padding:1px 7px}
+.door.today:not(.open) .leaf{animation:wiggle 3.2s ease-in-out infinite}
+.door:not(.open):hover .leaf{transform:rotateY(-14deg)}
+.door.open{z-index:1}
+.door:not(.open){z-index:2}
+@keyframes wiggle{0%,86%,100%{transform:rotateY(0)}90%{transform:rotateY(-10deg)}94%{transform:rotateY(-4deg)}}
+@media (prefers-reduced-motion:reduce){.leaf{transition:none}.door.today:not(.open) .leaf{animation:none}.door:not(.open):hover .leaf{transform:none}}
 
-.side h3{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--rule);padding-bottom:4px;margin:0 0 10px}
-.mini{padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid var(--hair)}
-.mini:last-child{border-bottom:0}
-.mini .hl{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.15;margin:3px 0 5px}
-.mini .tx{font-size:14px;color:var(--ink-2);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:14px;font-size:12.5px;color:#f2dccc}
+footer{margin-top:18px;text-align:center;font-size:12px;color:#e9c9b7}
+footer a{color:var(--gold)}
 
-/* Secciones inferiores */
-.section{margin-top:22px}
-.section > h2{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:6px 0;margin:0 0 14px;display:flex;justify-content:space-between}
-.section > h2 span{color:var(--ink-3);font-weight:500;letter-spacing:.06em;text-transform:none}
-.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-.cols > *{padding:0 14px 14px;border-left:1px solid var(--hair)}
-.cols > *:nth-child(4n+1){border-left:0;padding-left:0}
-@media (max-width:760px){.cols{grid-template-columns:repeat(2,1fr)}.cols > *{border-left:1px solid var(--hair)!important;padding-left:12px!important}.cols > *:nth-child(2n+1){border-left:0!important;padding-left:0!important}}
-.cols .hl{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.18;margin:3px 0 4px}
-.cols .tx{font-size:13.5px;color:var(--ink-2);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-
-/* Noticias tapadas */
-.cols6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-@media (max-width:760px){.cols6{grid-template-columns:repeat(3,1fr);gap:8px}}
-.cols6 > *{border:1px dashed var(--hair);padding:8px 9px 9px}
-.cols6 .hl{font-family:var(--display);font-weight:700;font-size:14px;line-height:1.2;margin:2px 0 0}
-.cols6 .peek{display:none}
-.cols6 .kick{font-size:9.5px;letter-spacing:.1em}
-.cols6 .redact{height:7px;margin:5px 0}
-.sealed{position:relative;cursor:pointer;background:none;border:0;font:inherit;color:inherit;text-align:left;width:100%}
-.sealed:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.sealed .kick{color:var(--ink-3)}
-.sealed .num{font-family:var(--display);font-weight:900;font-size:34px;line-height:1;color:#b9b2a2;margin:2px 0 6px}
-.redact{display:block;height:10px;background:#cfc8b8;margin:6px 0;border-radius:1px}
-.redact.s{width:62%}.redact.m{width:84%}.redact.l{width:100%}
-.sealed .peek{font-family:var(--sans);font-size:11px;color:var(--ink-3);margin-top:8px;letter-spacing:.04em}
-.sealed:hover .redact{background:#bdb5a3}
-.sealed.revealed .num{color:var(--ink-2)}
-
-footer{margin-top:26px;border-top:3px double var(--rule);padding-top:10px;font-family:var(--sans);font-size:12px;color:var(--ink-3);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-footer a{color:var(--green)}
-
-/* Artículo desplegado */
-.scrim{position:fixed;inset:0;background:rgba(27,26,23,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+/* Ficha del día */
+.scrim{position:fixed;inset:0;background:rgba(20,8,8,.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
 .scrim.on{opacity:1;pointer-events:auto}
-.article{position:fixed;left:50%;top:50%;width:min(640px,calc(100% - 24px));max-height:calc(100% - 32px);overflow:auto;background:var(--paper);border:1px solid var(--rule);box-shadow:0 24px 70px rgba(0,0,0,.35);padding:18px 22px 20px;transform:translate(-50%,-47%) rotate(-.6deg) scale(.96);opacity:0;pointer-events:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s;z-index:21;
-  background-image:radial-gradient(rgba(120,100,60,.05) 1px,transparent 1px);background-size:4px 4px}
-.article.on{transform:translate(-50%,-50%) rotate(0) scale(1);opacity:1;pointer-events:auto}
-.inframe .article{position:absolute;top:var(--sy,20px);transform:translate(-50%,8px) rotate(-.6deg) scale(.97);max-height:none}
-.inframe .article.on{transform:translate(-50%,0) rotate(0) scale(1)}
-.a-top{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--rule);padding-bottom:6px;font-family:var(--sans);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
-.a-top b{font-family:var(--display);font-size:15px;letter-spacing:0;text-transform:none}
-.close{background:none;border:1px solid var(--rule);width:30px;height:30px;font-size:18px;line-height:26px;cursor:pointer;color:var(--ink)}
-.close:focus-visible{outline:2px solid var(--green)}
-.article .hl{font-family:var(--display);font-weight:900;font-size:clamp(26px,5vw,38px);line-height:1.05;margin:10px 0 8px}
-.article .sub{font-style:italic;font-size:17px;color:var(--ink-2);margin:0 0 8px}
-.byline{font-family:var(--sans);font-size:11.5px;color:var(--ink-3);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:5px 0;margin-bottom:12px}
-.article .body p{margin:0 0 10px;font-size:16.5px}
+.sheet{position:fixed;left:50%;top:50%;width:min(540px,calc(100% - 28px));max-height:calc(100% - 36px);overflow:auto;background:var(--cream);color:var(--ink);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.4);transform:translate(-50%,-46%) scale(.96);opacity:0;pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s;z-index:21}
+.sheet.on{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.inframe .sheet{position:absolute;top:var(--sy,20px);transform:translate(-50%,10px) scale(.97);max-height:none}
+.inframe .sheet.on{transform:translate(-50%,0) scale(1)}
+.sh-top{background:var(--green);color:var(--cream);padding:18px 22px 16px;position:relative;border-radius:16px 16px 0 0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.12) 1px,transparent 1.5px);background-size:16px 16px}
+.sh-top .day{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.sh-top h2{font-family:var(--display);font-size:24px;line-height:1.15;margin:6px 40px 0 0;font-weight:900}
+.close{position:absolute;right:12px;top:12px;background:rgba(255,255,255,.14);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer;line-height:34px}
+.close:focus-visible{outline:2px solid var(--gold)}
+.sh-body{padding:16px 22px 20px}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:14px;margin:0 0 12px}
+.meta dt{color:var(--ink-3);font-weight:600}
+.meta dd{margin:0}
+.plan{font-size:15.5px;margin:0 0 14px}
+.curio{background:#fff;border:1px dashed var(--gold-2);border-radius:10px;padding:11px 13px;font-size:14.5px}
+.curio b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:3px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.btn{font-family:var(--sans);font-size:13px;font-weight:600;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:8px 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.btn.pri{background:var(--ink);color:var(--paper)}
-.btn:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-.nav{display:flex;justify-content:space-between;margin-top:12px;border-top:1px solid var(--hair);padding-top:8px}
-.nav button{background:none;border:0;font-family:var(--sans);font-weight:700;font-size:12.5px;color:var(--green);cursor:pointer;padding:4px 0}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-weight:600;font-size:13.5px;text-decoration:none;cursor:pointer;border:1px solid #d9cfb8;background:#fff;color:var(--ink);font-family:var(--sans)}
+.btn.pri{background:var(--red);color:#fff;border-color:var(--red)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;margin-top:12px}
+.nav button{background:none;border:0;color:var(--green-2);font-weight:700;cursor:pointer;font-size:13.5px;padding:6px 0;font-family:var(--sans)}
 .nav button:disabled{opacity:.3;cursor:default}
 
-.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:11px 13px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-family:var(--sans);font-size:13.5px;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .25s;z-index:30;max-width:calc(100% - 24px)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,18px);background:var(--green);color:var(--cream);border:1px solid var(--gold);border-radius:14px;padding:11px 13px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:all .25s;z-index:30;max-width:calc(100% - 24px)}
 .toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .inframe .toast{position:absolute;top:var(--ty,20px);bottom:auto}
-.toast button{border:0;padding:7px 10px;font-weight:700;cursor:pointer;font-size:12.5px;font-family:var(--sans)}
+.toast button{border:0;border-radius:999px;padding:7px 12px;font-weight:700;cursor:pointer;font-size:13px;font-family:var(--sans)}
 .toast .y{background:var(--gold);color:#1b1407}
-.toast .n2{background:transparent;color:#cfc8b8}
-@media (prefers-reduced-motion:reduce){.article,.toast,.scrim{transition:none}}
+.toast .n2{background:transparent;color:#cfe0d6}
 </style>
 </head>
 <body>
-<div class="page">
-  <div class="ears">
-    <div class="ear">Edición especial<br><b>Navidad 2026</b></div>
-    <div class="ear" style="text-align:right">Precio: gratis<br>Un plan al día</div>
-  </div>
-  <header class="mast">
-    <div class="pre">Majadahonda · del 1 al 24 de diciembre</div>
-    <h1>El Adviento <i>de</i> Enpapel</h1>
+<div class="wrap">
+  <header>
+    <div class="pre">Enpapel · Navidad 2026</div>
+    <h1>Calendario de Adviento<small>Majadahonda</small></h1>
+    <p class="sub">Una puerta cada día con un plan en el pueblo y una curiosidad navideña. Las de hoy y días pasados ya están abiertas; el resto, si no aguantas, también se pueden abrir.</p>
+    <div class="count" aria-live="polite"><b id="falta">–</b><span id="faltaTxt">días para Nochebuena</span></div>
   </header>
-  <div class="dateline" aria-live="polite">
-    <span id="dlFecha">–</span>
-    <span id="dlEd">–</span>
-    <span class="bar" aria-hidden="true"><i id="barra" style="width:0"></i></span>
-    <span id="dlFalta">–</span>
+
+  <div class="frame">
+    <div class="board" id="board">
+      <canvas id="snow" aria-hidden="true"></canvas>
+      <div class="grid" id="grid" role="list"></div>
+    </div>
   </div>
 
-  <section class="front">
-    <article class="lead" id="lead"></article>
-    <aside class="side"><h3>Ediciones anteriores</h3><div id="side"></div></aside>
-  </section>
-
-  <section class="section" id="secArchivo" hidden>
-    <h2>Hemeroteca <span>todas las ediciones publicadas</span></h2>
-    <div class="cols" id="archivo"></div>
-  </section>
-
-  <section class="section">
-    <h2>Próximas ediciones <span>aún en imprenta · puedes adelantarte</span></h2>
-    <div class="cols6" id="futuras"></div>
-  </section>
-
-  <footer>
-    <span>Fuentes: programa de Navidad 2026-2027 del <a href="https://www.majadahonda.org/" target="_blank" rel="noopener">Ayuntamiento de Majadahonda</a> y nota de prensa de Gran Plaza 2. Si un horario o lugar no se ha publicado, lo indicamos. Comprueba antes de ir.</span>
-    <span>© <a href="https://enpapel.es" target="_blank" rel="noopener">Enpapel</a> · Redacción</span>
-  </footer>
+  <div class="legend"><span>✨ Pulsa una puerta para abrirla</span><span>🟡 La de hoy brilla</span></div>
+  <footer>Fuentes: programa de Navidad 2026-2027 del <a href="https://www.majadahonda.org/" target="_blank" rel="noopener">Ayuntamiento de Majadahonda</a> y nota de prensa de Gran Plaza 2. Si un horario o lugar no se ha publicado, lo indicamos: comprueba antes de ir. · <a href="https://enpapel.es" target="_blank" rel="noopener">enpapel.es</a></footer>
 </div>
 
 <div class="scrim" id="scrim"></div>
-<div class="article" id="art" role="dialog" aria-modal="true" aria-labelledby="aHl">
-  <div class="a-top"><b>El Adviento de Enpapel</b><span id="aEd"></span><button class="close" id="aClose" aria-label="Cerrar">×</button></div>
-  <div class="kick" id="aKick" style="margin-top:12px"></div>
-  <h2 class="hl" id="aHl"></h2>
-  <p class="sub" id="aSub"></p>
-  <div class="byline" id="aBy"></div>
-  <div class="body"><p class="drop" id="aPlan"></p></div>
-  <div class="facts" id="aFacts"></div>
-  <div class="breve"><span class="kick">Breve · ¿Sabías que…?</span><span id="aCurio"></span></div>
-  <div class="acts" id="aActs"></div>
-  <div class="nav"><button id="prev">← Edición anterior</button><button id="next">Edición siguiente →</button></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="sh-top"><div class="day" id="shDay"></div><h2 id="shTitle"></h2><button class="close" id="shClose" aria-label="Cerrar">×</button></div>
+  <div class="sh-body">
+    <dl class="meta" id="shMeta"></dl>
+    <p class="plan" id="shPlan"></p>
+    <div class="curio"><b>🎁 ¿Sabías que…?</b><span id="shCurio"></span></div>
+    <div class="acts" id="shActs"></div>
+    <div class="nav"><button id="prev">← Día anterior</button><button id="next">Día siguiente →</button></div>
+  </div>
 </div>
-
 <div class="toast" id="toast" role="alertdialog" aria-live="assertive">
-  <span id="toastTxt"></span>
-  <button class="y" id="toastYes">Leerla ya</button>
-  <button class="n2" id="toastNo">Esperaré</button>
+  <span id="toastTxt"></span><button class="y" id="toastYes">Abrir igualmente</button><button class="n2" id="toastNo">Mejor espero</button>
 </div>
 
 <script>
@@ -221,131 +169,131 @@ const DIAS=[
 {h:'El Tren de la Navidad echa a andar hasta Reyes',e:'🚂',t:'Arranca el Tren de la Navidad',cuando:'Miércoles 23 de diciembre (hasta el 5 de enero)',donde:'Lugar por confirmar en el programa municipal',plan:'Se pone en marcha el Tren de la Navidad, que funcionará hasta el día de Reyes. Ideal para que los pequeños gasten energía la víspera de Nochebuena.',c:'El primer tren de la península unió Barcelona y Mataró en 1848. Este de Majadahonda va algo más despacio.',ics:['all']},
 {h:'Nochebuena: últimas compras, despedida de Papá Noel y a casa',e:'🌙',t:'Nochebuena',cuando:'Jueves 24 de diciembre',donde:'En casa (y en Gran Plaza 2, por la mañana)',plan:'Último día para despedir a Papá Noel en Gran Plaza 2 y para las compras de última hora. Luego, a casa: la mejor cena del año. ¡Feliz Navidad desde Enpapel!',c:'La misa de medianoche se llama «del Gallo» porque, según la tradición, un gallo fue el primero en anunciar el nacimiento de Jesús.',ics:null}
 ];
-const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const KEY='enpapel-adviento-2026';
-const abiertas=new Set(ls.get(KEY)||[]);
-function hoyMadrid(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return{y:g('year'),m:g('month'),d:g('day')};}
-const H=hoyMadrid();
-const diaHoy=(H.y===2026&&H.m===12)?H.d:((H.y>2026||(H.y===2026&&H.m>12))?99:0);
-const ultimo=Math.min(24,diaHoy); // última edición publicada
-const visible=n=>n<=diaHoy||abiertas.has(n);
-const enIframe=(()=>{try{return window.self!==window.top}catch(e){return true}})();
-if(enIframe) document.documentElement.classList.add('inframe');
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const fechaLarga=n=>new Date(2026,11,n).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
-const corta=n=>new Date(2026,11,n).toLocaleDateString('es-ES',{weekday:'short',day:'numeric'}).replace('.','');
-
-// Cabecera
-(function(){
-  const hoyTxt=new Date(H.y,H.m-1,H.d).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-  document.getElementById('dlFecha').textContent=hoyTxt;
-  document.getElementById('dlEd').innerHTML= diaHoy<1?'Primera edición: <b>1 de diciembre</b>': diaHoy>24?'Edición completa · <b>24 de 24</b>':`Edición nº <b>${diaHoy}</b> de 24`;
-  const q=24-diaHoy;
-  document.getElementById('dlFalta').innerHTML= diaHoy<1?'Muy pronto': q>1?`Faltan <b>${q}</b> días para Nochebuena`: q===1?'<b>Mañana</b> es Nochebuena': q===0?'<b>Hoy es Nochebuena</b>':'<b>¡Feliz Navidad!</b>';
-  requestAnimationFrame(()=>document.getElementById('barra').style.width=Math.min(100,Math.max(0,diaHoy)/24*100)+'%');
+// Escena nevada (se recorta en cada puerta)
+const SCENE=(()=>{
+  let s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice">'+
+  '<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1830"/><stop offset=".6" stop-color="#16345a"/><stop offset="1" stop-color="#2c5079"/></linearGradient>'+
+  '<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8dc"/><stop offset="1" stop-color="#f3e3a6"/></radialGradient>'+
+  '<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4" stop-opacity=".35"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient></defs>'+
+  '<rect width="1000" height="700" fill="url(#sky)"/>';
+  let seed=7; const r=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
+  for(let i=0;i<120;i++){const x=r()*1000,y=r()*380,z=r()*1.6+.4;s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${z.toFixed(2)}" fill="#fff" opacity="${(.4+r()*.6).toFixed(2)}"/>`;}
+  s+='<circle cx="820" cy="110" r="120" fill="url(#glow)"/><circle cx="820" cy="110" r="46" fill="url(#moon)"/>';
+  s+='<path d="M0 470 Q160 400 330 450 T660 430 T1000 450 V700 H0Z" fill="#c9d9ea"/>';
+  s+='<path d="M0 520 Q200 470 420 515 T820 500 T1000 520 V700 H0Z" fill="#e3edf6"/>';
+  const tree=(x,y,k,c)=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-6" y="0" width="12" height="18" fill="#4a3424"/><path d="M0 -110 L38 -40 L22 -40 L50 0 L-50 0 L-22 -40 L-38 -40Z" fill="${c}"/><path d="M0 -110 L30 -56 L-30 -56Z" fill="#fff" opacity=".85"/><path d="M-36 -2 Q0 -14 36 -2" stroke="#fff" stroke-width="5" fill="none" opacity=".8"/></g>`;
+  [[60,500,1.1],[150,470,.8],[930,490,1.2],[860,470,.75],[300,505,.7],[700,480,.9]].forEach((t,i)=>s+=tree(t[0],t[1],t[2],i%2?'#1d5c3e':'#174a33'));
+  const house=(x,y,w,h,c)=>{let g=`<g transform="translate(${x} ${y})"><rect x="0" y="${-h}" width="${w}" height="${h}" fill="${c}"/><path d="M-8 ${-h} L${w/2} ${-h-w*.45} L${w+8} ${-h}Z" fill="#7a2a22"/><path d="M-8 ${-h} L${w/2} ${-h-w*.45} L${w+8} ${-h} L${w+8} ${-h+6} L${w/2} ${-h-w*.45+6} L-8 ${-h+6}Z" fill="#fff"/>`;
+    for(let i=0;i<Math.floor(w/26);i++) g+=`<rect x="${10+i*26}" y="${-h+14}" width="12" height="14" fill="#ffd36b"/>`;
+    g+=`<rect x="${w/2-8}" y="-24" width="16" height="24" fill="#5b3a26"/></g>`; return g;};
+  s+=house(380,560,110,70,'#e6d2b5')+house(520,575,90,60,'#d9b99a')+house(230,590,80,55,'#e9dcc6')+house(640,590,120,75,'#e0c7a8');
+  // abeto grande con luces (Parque de Colón)
+  s+='<g transform="translate(800 640)"><rect x="-10" y="0" width="20" height="26" fill="#4a3424"/><path d="M0 -260 L70 -150 L40 -150 L95 -60 L55 -60 L115 0 L-115 0 L-55 -60 L-95 -60 L-40 -150 L-70 -150Z" fill="#1f6b45"/>';
+  for(let i=0;i<34;i++){const yy=-240+r()*235,w=(yy+260)/260*100;const xx=(r()*2-1)*w*.9;s+=`<circle cx="${xx.toFixed(1)}" cy="${yy.toFixed(1)}" r="4" fill="${['#ffd36b','#ff6b6b','#ffffff','#7fd3ff'][i%4]}"/>`;}
+  s+='<path d="M0 -282 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z" fill="#ffd36b"/></g>';
+  s+='<path d="M0 620 Q250 600 500 625 T1000 615 V700 H0Z" fill="#f4f8fc"/></svg>';
+  return 'url("data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s)+'")';
 })();
 
-function pintar(){
-  // Noticia principal
-  const lead=document.getElementById('lead');
-  if(ultimo>=1){
-    const n=ultimo,x=DIAS[n-1];
-    lead.innerHTML=`<button class="story" data-n="${n}">
-      <div class="kick">${diaHoy>24?'Última edición':'Hoy'} · Día ${n} · ${esc(fechaLarga(n))}</div>
-      <h2 class="hl">${esc(x.h)}</h2>
-      <p class="sub">${esc(x.cuando)} · ${esc(x.donde)}</p>
-      <div class="photo" aria-hidden="true"><span class="em">${x.e}</span><span class="num">${n}</span></div>
-      <div class="cap">Plan del día ${n} del Adviento de Enpapel</div>
-      <div class="body"><p class="drop">${esc(x.plan)}</p>
-        <div class="breve"><span class="kick">Breve · ¿Sabías que…?</span>${esc(x.c)}</div></div>
-      <span class="more">Leer la edición completa →</span></button>`;
-  } else {
-    lead.innerHTML=`<div class="kick">Muy pronto</div><h2 class="hl">El 1 de diciembre sale la primera edición</h2><p class="sub">24 planes en Majadahonda, uno al día, con una curiosidad navideña en cada uno.</p>`;
-  }
-  // Columna lateral: las dos anteriores
-  const side=document.getElementById('side'); side.innerHTML='';
-  const prevs=[]; for(let n=ultimo-1;n>=1&&prevs.length<3;n--) prevs.push(n);
-  if(!prevs.length) side.innerHTML='<p class="tx" style="font-size:14px;color:var(--ink-2)">Aquí irán apareciendo las ediciones de días anteriores.</p>';
-  prevs.forEach(n=>{const x=DIAS[n-1];side.insertAdjacentHTML('beforeend',`<button class="story mini" data-n="${n}"><div class="kick g">Día ${n} · ${esc(corta(n))}</div><h4 class="hl">${esc(x.h)}</h4><p class="tx">${esc(x.plan)}</p></button>`);});
-  // Hemeroteca: resto de pasados
-  const arch=document.getElementById('archivo'); arch.innerHTML='';
-  const resto=[]; for(let n=ultimo-1-prevs.length;n>=1;n--) resto.push(n);
-  document.getElementById('secArchivo').hidden=!resto.length;
-  resto.forEach(n=>{const x=DIAS[n-1];arch.insertAdjacentHTML('beforeend',`<button class="story" data-n="${n}"><div class="kick g">Día ${n} · ${esc(corta(n))}</div><h4 class="hl">${esc(x.h)}</h4><p class="tx">${esc(x.plan)}</p></button>`);});
-  // Próximas
-  const fut=document.getElementById('futuras'); fut.innerHTML='';
-  for(let n=Math.max(1,ultimo+1);n<=24;n++){
-    const x=DIAS[n-1];
-    if(abiertas.has(n)){
-      fut.insertAdjacentHTML('beforeend',`<button class="story sealed revealed" data-n="${n}"><div class="kick">Adelanto · ${esc(corta(n))}</div><div class="num">${n}</div><h4 class="hl">${esc(x.h)}</h4></button>`);
-    } else {
-      fut.insertAdjacentHTML('beforeend',`<button class="sealed" data-n="${n}" aria-label="Edición del día ${n}, aún por salir"><div class="kick">${esc(corta(n))} · en imprenta</div><div class="num">${n}</div><span class="redact l"></span><span class="redact m"></span><span class="redact s"></span><div class="peek">Pulsa para leerla antes de tiempo</div></button>`);
-    }
-  }
-  document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>pulsar(+b.dataset.n,b));
-  avisarAltura();
+// Orden y tamaños de las puertas, como en los calendarios de chocolate
+const ORDEN=[14,3,22,9,17,1,6,11,24,19,4,13,20,8,2,16,10,23,5,21,18,12,7,15];
+const TAM={24:'w2 h2',3:'w2',9:'h2',17:'h2',1:'w2',6:'h2',20:'w2',18:'h2',12:'w2',15:'w2'};
+
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const KEY='enpapel-adviento-2026'; const abiertas=new Set(ls.get(KEY)||[]);
+function hoyMadrid(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return{y:g('year'),m:g('month'),d:g('day')};}
+const H=hoyMadrid(); const diaHoy=(H.y===2026&&H.m===12)?H.d:((H.y>2026||(H.y===2026&&H.m>12))?99:0);
+const pasado=n=>n<=diaHoy;
+const enIframe=(()=>{try{return window.self!==window.top}catch(e){return true}})(); if(enIframe) document.documentElement.classList.add('inframe');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const board=document.getElementById('board'), grid=document.getElementById('grid');
+board.style.backgroundImage=SCENE; board.style.backgroundSize='100% 100%';
+ORDEN.forEach(n=>{
+  const x=DIAS[n-1], b=document.createElement('button');
+  b.className='door '+(TAM[n]||'')+(n===diaHoy?' today':''); b.dataset.n=n; b.setAttribute('role','listitem');
+  b.innerHTML=`<div class="inside"><span class="dn">${n}</span><span class="em" aria-hidden="true">${x.e}</span><span class="tt">${esc(x.t)}</span></div>
+    <div class="leaf"><div class="fr"><span class="n">${n}</span></div><div class="bk"></div></div>`;
+  if(pasado(n)||abiertas.has(n)) b.classList.add('open');
+  etiqueta(b,n); b.addEventListener('click',()=>pulsar(n,b)); grid.appendChild(b);
+});
+function etiqueta(b,n){b.setAttribute('aria-label',`Día ${n}${n===diaHoy?', hoy':''}: ${b.classList.contains('open')?DIAS[n-1].t:'puerta cerrada'}`);}
+
+// Recorta la escena en cada puerta
+function recortar(){
+  const br=board.getBoundingClientRect();
+  grid.querySelectorAll('.door').forEach(d=>{const r=d.getBoundingClientRect(),fr=d.querySelector('.fr');
+    fr.style.backgroundImage=SCENE; fr.style.backgroundSize=`${br.width}px ${br.height}px`; fr.style.backgroundPosition=`${br.left-r.left}px ${br.top-r.top}px`;});
 }
+
+// Nieve
+(function(){
+  const c=document.getElementById('snow'),x=c.getContext('2d');let W,H2,f=[];
+  function size(){W=c.width=board.clientWidth;H2=c.height=board.clientHeight;f=Array.from({length:Math.round(W*H2/9000)},()=>({x:Math.random()*W,y:Math.random()*H2,r:Math.random()*2+.6,s:Math.random()*.6+.25,d:Math.random()*Math.PI*2}));draw();}
+  function draw(){x.clearRect(0,0,W,H2);x.fillStyle='rgba(255,255,255,.85)';f.forEach(p=>{x.beginPath();x.arc(p.x,p.y,p.r,0,Math.PI*2);x.fill();});}
+  function tick(){f.forEach(p=>{p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.3;if(p.y>H2+3){p.y=-3;p.x=Math.random()*W;}});draw();requestAnimationFrame(tick);}
+  size(); addEventListener('resize',()=>{size();recortar();}); if(!reduce) requestAnimationFrame(tick);
+})();
+
+// Contador
+(function(){const f=document.getElementById('falta'),t=document.getElementById('faltaTxt');
+  if(diaHoy<1){f.textContent='24';t.textContent='puertas por abrir';}
+  else if(diaHoy>24){f.textContent='🎄';t.textContent='¡Feliz Navidad!';}
+  else{const q=24-diaHoy;f.textContent=q===0?'🎄':q;t.textContent=q===0?'¡Hoy es Nochebuena!':(q===1?'día para Nochebuena':'días para Nochebuena');}})();
 
 let pendiente=null; const toast=document.getElementById('toast');
-function anclar(el,v){ if(!enIframe||!el) return; const r=el.getBoundingClientRect(); document.documentElement.style.setProperty(v,Math.max(12,r.top+window.scrollY-40)+'px'); }
-function pulsar(n,el){
-  if(visible(n)){abrirArt(n,el);return;}
-  pendiente={n,el}; anclar(el,'--ty');
-  const q=n-diaHoy;
-  document.getElementById('toastTxt').textContent= diaHoy<1?'Esta edición aún está en imprenta 🗞️':`La edición del día ${n} sale ${q===1?'mañana':'dentro de '+q+' días'} 🗞️`;
+function anclar(el,v){if(!enIframe||!el)return;const r=el.getBoundingClientRect();document.documentElement.style.setProperty(v,Math.max(12,r.top+window.scrollY-50)+'px');}
+function pulsar(n,b){
+  if(b.classList.contains('open')){abrirFicha(n,b);return;}
+  if(pasado(n)){abrir(n,b);return;}
+  pendiente={n,b}; anclar(b,'--ty'); const q=n-diaHoy;
+  document.getElementById('toastTxt').textContent=diaHoy<1?'¡Aún no ha empezado diciembre! 👀':`¡Ey! A la puerta ${n} ${q===1?'le falta 1 día':'le faltan '+q+' días'} 👀`;
   toast.classList.add('on'); document.getElementById('toastYes').focus({preventScroll:true});
 }
-document.getElementById('toastYes').onclick=()=>{toast.classList.remove('on'); if(pendiente){const {n,el}=pendiente;pendiente=null;abiertas.add(n);ls.set(KEY,[...abiertas]);abrirArt(n,el);pintar();}};
-document.getElementById('toastNo').onclick=()=>{toast.classList.remove('on'); if(pendiente){pendiente.el.focus();pendiente=null;}};
+document.getElementById('toastYes').onclick=()=>{toast.classList.remove('on');if(pendiente){abrir(pendiente.n,pendiente.b);pendiente=null;}};
+document.getElementById('toastNo').onclick=()=>{toast.classList.remove('on');if(pendiente){pendiente.b.focus();pendiente=null;}};
+function abrir(n,b){b.classList.add('open');abiertas.add(n);ls.set(KEY,[...abiertas]);etiqueta(b,n);setTimeout(()=>abrirFicha(n,b),reduce?0:800);}
 
-const scrim=document.getElementById('scrim'),art=document.getElementById('art');
-let actual=1,ultimoFoco=null;
-function abrirArt(n,el){
-  actual=n; const x=DIAS[n-1];
-  if(!art.classList.contains('on')){ultimoFoco=el||document.activeElement; anclar(el,'--sy');}
-  document.getElementById('aEd').textContent=`Nº ${n} · ${corta(n)} dic`;
-  document.getElementById('aKick').textContent=`Plan del día · ${fechaLarga(n)}`;
-  document.getElementById('aHl').textContent=x.h;
-  document.getElementById('aSub').textContent=`${x.e} ${x.t}`;
-  document.getElementById('aBy').textContent=`Redacción Enpapel · MAJADAHONDA`;
-  document.getElementById('aPlan').textContent=x.plan;
-  document.getElementById('aFacts').innerHTML=`<div><b>Cuándo</b><span>${esc(x.cuando)}</span></div><div><b>Dónde</b><span>${esc(x.donde)}</span></div>`;
-  document.getElementById('aCurio').textContent=' '+x.c;
-  const acts=document.getElementById('aActs'); acts.innerHTML='';
-  if(x.ics){const a=document.createElement('button');a.className='btn pri';a.textContent='📅 Añadir a mi calendario';a.onclick=()=>ics(n);acts.appendChild(a);}
-  const p=document.createElement('a');p.className='btn';p.href=PROG;p.target='_blank';p.rel='noopener';p.textContent='Programa oficial';acts.appendChild(p);
-  const sh=document.createElement('button');sh.className='btn';sh.textContent='Compartir';sh.onclick=e=>compartir(n,e.currentTarget);acts.appendChild(sh);
-  document.getElementById('prev').disabled=n===1; document.getElementById('next').disabled=n===24;
-  scrim.classList.add('on'); art.classList.add('on'); art.scrollTop=0; document.getElementById('aClose').focus({preventScroll:enIframe});
-  avisarAltura();
+const scrim=document.getElementById('scrim'),sheet=document.getElementById('sheet');let actual=1,ultimoFoco=null;
+function abrirFicha(n,b){
+  actual=n;const x=DIAS[n-1];
+  if(!sheet.classList.contains('on')){ultimoFoco=b||document.activeElement;anclar(b||grid.querySelector(`[data-n="${n}"]`),'--sy');}
+  const fecha=new Date(2026,11,n).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('shDay').textContent=`${x.e}  Día ${n} · ${fecha}`;
+  document.getElementById('shTitle').textContent=x.h;
+  document.getElementById('shMeta').innerHTML=`<dt>Cuándo</dt><dd>${esc(x.cuando)}</dd><dt>Dónde</dt><dd>${esc(x.donde)}</dd>`;
+  document.getElementById('shPlan').textContent=x.plan; document.getElementById('shCurio').textContent=x.c;
+  const a=document.getElementById('shActs');a.innerHTML='';
+  if(x.ics){const k=document.createElement('button');k.className='btn pri';k.textContent='📅 Añadir a mi calendario';k.onclick=()=>ics(n);a.appendChild(k);}
+  const p=document.createElement('a');p.className='btn';p.href=PROG;p.target='_blank';p.rel='noopener';p.textContent='Programa oficial';a.appendChild(p);
+  const s=document.createElement('button');s.className='btn';s.textContent='Compartir';s.onclick=e=>compartir(n,e.currentTarget);a.appendChild(s);
+  document.getElementById('prev').disabled=n===1;document.getElementById('next').disabled=n===24;
+  scrim.classList.add('on');sheet.classList.add('on');sheet.scrollTop=0;document.getElementById('shClose').focus({preventScroll:enIframe});avisarAltura();
 }
-function cerrar(){scrim.classList.remove('on');art.classList.remove('on'); if(ultimoFoco&&ultimoFoco.focus) ultimoFoco.focus({preventScroll:true}); avisarAltura();}
-document.getElementById('aClose').onclick=cerrar; scrim.onclick=cerrar;
+function cerrar(){scrim.classList.remove('on');sheet.classList.remove('on');if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus({preventScroll:true});avisarAltura();}
+document.getElementById('shClose').onclick=cerrar;scrim.onclick=cerrar;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(toast.classList.contains('on'))document.getElementById('toastNo').click();else cerrar();}});
-function irA(n){ if(visible(n)) abrirArt(n); else {cerrar(); const el=document.querySelector(`[data-n="${n}"]`); pulsar(n,el);} }
-document.getElementById('prev').onclick=()=>irA(actual-1);
-document.getElementById('next').onclick=()=>irA(actual+1);
+function irA(n){const b=grid.querySelector(`[data-n="${n}"]`);if(b.classList.contains('open'))abrirFicha(n,b);else{cerrar();pulsar(n,b);}}
+document.getElementById('prev').onclick=()=>irA(actual-1);document.getElementById('next').onclick=()=>irA(actual+1);
 
 function ics(n){
   const x=DIAS[n-1],[ini,dur]=x.ics,pad=v=>String(v).padStart(2,'0'),d=`202612${pad(n)}`;let ev;
   if(ini==='all'){ev=`DTSTART;VALUE=DATE:${d}\r\nDTEND;VALUE=DATE:202612${pad(n+1)}`;}
   else{const [h,m]=ini.split(':').map(Number);const e=new Date(2026,11,n,h,m+dur);ev=`DTSTART;TZID=Europe/Madrid:${d}T${pad(h)}${pad(m)}00\r\nDTEND;TZID=Europe/Madrid:${d}T${pad(e.getHours())}${pad(e.getMinutes())}00`;}
   const q=s=>s.replace(/([,;])/g,'\\$1');
-  const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Enpapel//Adviento 2026//ES','BEGIN:VEVENT',`UID:adviento-${n}-2026@enpapel.es`,'DTSTAMP:20261205T000000Z',ev,`SUMMARY:${q(x.t)}`,`LOCATION:${q(x.donde)} (Majadahonda)`,`DESCRIPTION:${q(x.plan)} — El Adviento de Enpapel`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Enpapel//Adviento 2026//ES','BEGIN:VEVENT',`UID:adviento-${n}-2026@enpapel.es`,'DTSTAMP:20261205T000000Z',ev,`SUMMARY:${q(x.t)}`,`LOCATION:${q(x.donde)} (Majadahonda)`,`DESCRIPTION:${q(x.plan)} — Calendario de Adviento de Enpapel`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download=`adviento-majadahonda-dia-${n}.ics`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
 }
-function compartir(n,b){
-  const x=DIAS[n-1],url='https://enpapel.es/calendario-adviento-majadahonda/',text=`El Adviento de Enpapel, día ${n}: ${x.h}`;
-  if(navigator.share){navigator.share({title:'El Adviento de Enpapel',text,url}).catch(()=>{});}
-  else{try{navigator.clipboard.writeText(`${text} ${url}`);}catch(e){} b.textContent='¡Enlace copiado!';setTimeout(()=>b.textContent='Compartir',1800);}
-}
-function avisarAltura(){try{const h=Math.max(document.body.scrollHeight,art.classList.contains('on')?art.offsetTop+art.offsetHeight+20:0);window.parent.postMessage({adviento:true,height:h},'*');}catch(e){}}
-addEventListener('load',avisarAltura);addEventListener('resize',avisarAltura);setTimeout(avisarAltura,900);
-if('ResizeObserver' in window) new ResizeObserver(avisarAltura).observe(document.body);
-
-pintar();
-if(location.hash==='#hoy'&&ultimo>=1) setTimeout(()=>abrirArt(ultimo,document.querySelector('.lead .story')),400);
+function compartir(n,b){const x=DIAS[n-1],url='https://enpapel.es/calendario-adviento-majadahonda/',text=`Calendario de Adviento de Majadahonda, día ${n}: ${x.h}`;
+  if(navigator.share){navigator.share({title:'Calendario de Adviento · Enpapel',text,url}).catch(()=>{});}
+  else{try{navigator.clipboard.writeText(`${text} ${url}`);}catch(e){}b.textContent='¡Enlace copiado!';setTimeout(()=>b.textContent='Compartir',1800);}}
+function avisarAltura(){try{const h=Math.max(document.body.scrollHeight,sheet.classList.contains('on')?sheet.offsetTop+sheet.offsetHeight+20:0);window.parent.postMessage({adviento:true,height:h},'*');}catch(e){}}
+addEventListener('load',()=>{recortar();avisarAltura();});addEventListener('resize',avisarAltura);
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>{recortar();avisarAltura();});
+if('ResizeObserver' in window) new ResizeObserver(()=>{recortar();avisarAltura();}).observe(board);
+recortar(); setTimeout(()=>{recortar();avisarAltura();},900);
+if(location.hash==='#hoy'&&diaHoy>=1&&diaHoy<=24) setTimeout(()=>abrirFicha(diaHoy,grid.querySelector(`[data-n="${diaHoy}"]`)),500);
 </script>
 </body>
 </html>
