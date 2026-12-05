@@ -1,0 +1,53 @@
+name: Adviento en X
+
+# Cada mañana del 1 al 24 de diciembre publica en X la puerta del día del Calendario de Adviento.
+# 8:17 UTC = 9:17 en Madrid. Se puede lanzar a mano (con un día concreto) desde la pestaña Actions.
+on:
+  schedule:
+    - cron: '17 8 1-24 12 *'
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: 'Día a publicar (vacío = hoy)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-noticia
+  cancel-in-progress: false
+
+jobs:
+  adviento:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar el post del día
+        id: cola
+        env:
+          ADVIENTO_DIA: ${{ github.event.inputs.dia }}
+        run: python3 adviento/x/cola_hoy.py
+      - name: Publicar en X
+        if: steps.cola.outputs.hay == '1'
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+          WP_URL: https://enpapel.es
+          WP_USER: ${{ secrets.WP_USER || vars.WP_USER || 'Gorka' }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: python3 noticias/publicar.py
+      - name: Guardar el resultado
+        if: always() && steps.cola.outputs.hay == '1'
+        run: |
+          git config user.name "EnPapel29N"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A noticias
+          git diff --cached --quiet || git commit -m "Adviento en X [skip ci]"
+          git pull --rebase -q || true
+          git push
