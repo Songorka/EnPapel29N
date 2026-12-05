@@ -1,0 +1,233 @@
+{
+ "pages": {
+  "id": 14282,
+  "date": "2026-12-05T18:41:39",
+  "date_gmt": "2026-12-05T17:41:39",
+  "guid": {
+   "rendered": "https://enpapel.es/calendario-adviento-majadahonda/",
+   "raw": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  "modified": "2026-12-05T18:41:39",
+  "modified_gmt": "2026-12-05T17:41:39",
+  "password": "",
+  "slug": "calendario-adviento-majadahonda",
+  "status": "publish",
+  "type": "page",
+  "link": "https://enpapel.es/calendario-adviento-majadahonda/",
+  "title": {
+   "raw": "Calendario de Adviento de Majadahonda",
+   "rendered": "Calendario de Adviento de Majadahonda"
+  },
+  "content": {
+   "raw": "<!-- wp:html -->\n<script data-wp-block-html=\"js\">\nwindow.addEventListener('message', function (e) { if (e.origin !== 'https://songorka.github.io' || !e.data || !e.data.adviento) return; document.getElementById('enpapel-adviento').style.height = (e.data.height + 20) + 'px'; });\n</script>\n\n<iframe id=\"enpapel-adviento\" src=\"https://songorka.github.io/EnPapel29N/adviento/\" title=\"Calendario de Adviento de Majadahonda 2026 · Enpapel\" loading=\"lazy\" style=\"width:100%;height:1700px;border:0;display:block\" scrolling=\"no\"></iframe>\n<!-- /wp:html -->",
+   "rendered": "\n<script data-wp-block-html=\"js\">\nwindow.addEventListener('message', function (e) { if (e.origin !== 'https://songorka.github.io' || !e.data || !e.data.adviento) return; document.getElementById('enpapel-adviento').style.height = (e.data.height + 20) + 'px'; });\n</script>\n\n<iframe id=\"enpapel-adviento\" src=\"https://songorka.github.io/EnPapel29N/adviento/\" title=\"Calendario de Adviento de Majadahonda 2026 · Enpapel\" loading=\"lazy\" style=\"width:100%;height:1700px;border:0;display:block\" scrolling=\"no\"></iframe>\n",
+   "protected": false,
+   "block_version": 1
+  },
+  "excerpt": {
+   "raw": "24 ventanas, 24 planes en Majadahonda del 1 al 24 de diciembre, cada uno con una curiosidad navideña.",
+   "rendered": "<p>24 ventanas, 24 planes en Majadahonda del 1 al 24 de diciembre, cada uno con una curiosidad navideña.</p>\n",
+   "protected": false
+  },
+  "author": 4,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "jnews_page_loop": [],
+   "jnews_single_page": [],
+   "jnews_social_meta": [],
+   "footnotes": ""
+  },
+  "permalink_template": "https://enpapel.es/%pagename%/",
+  "generated_slug": "calendario-de-adviento-de-majadahonda",
+  "class_list": [
+   "post-14282",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda</title>\n<!-- Aviso solo para el Administrador: esta página no muestra una meta description porque no la tiene. Haz una de estas dos cosas: escribe una específicamente para esta página o ve al menú [Yoast SEO - Ajustes] y configura una plantilla. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://enpapel.es/calendario-adviento-majadahonda/\" />\n<meta property=\"og:locale\" content=\"es_ES\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda\" />\n<meta property=\"og:description\" content=\"24 ventanas, 24 planes en Majadahonda del 1 al 24 de diciembre, cada uno con una curiosidad navideña.\" />\n<meta property=\"og:url\" content=\"https://enpapel.es/calendario-adviento-majadahonda/\" />\n<meta property=\"og:site_name\" content=\"Enpapel - Tu periódico en Majadahonda\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/enpapel.es\\/calendario-adviento-majadahonda\\/\",\"url\":\"https:\\/\\/enpapel.es\\/calendario-adviento-majadahonda\\/\",\"name\":\"Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda\",\"isPartOf\":{\"@id\":\"https:\\/\\/enpapel.es\\/#website\"},\"datePublished\":\"2026-12-05T17:41:39+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/enpapel.es\\/calendario-adviento-majadahonda\\/#breadcrumb\"},\"inLanguage\":\"es\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/enpapel.es\\/calendario-adviento-majadahonda\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/enpapel.es\\/calendario-adviento-majadahonda\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Portada\",\"item\":\"https:\\/\\/enpapel.es\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calendario de Adviento de Majadahonda\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/enpapel.es\\/#website\",\"url\":\"https:\\/\\/enpapel.es\\/\",\"name\":\"Enpapel - Tu periódico en Majadahonda\",\"description\":\"Tu periódico en Majadahonda\",\"publisher\":{\"@id\":\"https:\\/\\/enpapel.es\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/enpapel.es\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"es\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/enpapel.es\\/#organization\",\"name\":\"En Papel\",\"url\":\"https:\\/\\/enpapel.es\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"es\",\"@id\":\"https:\\/\\/enpapel.es\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/enpapel.es\\/wp-content\\/uploads\\/2022\\/03\\/logo-vista-movil@2x.png\",\"contentUrl\":\"https:\\/\\/enpapel.es\\/wp-content\\/uploads\\/2022\\/03\\/logo-vista-movil@2x.png\",\"width\":886,\"height\":256,\"caption\":\"En Papel\"},\"image\":{\"@id\":\"https:\\/\\/enpapel.es\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://enpapel.es/calendario-adviento-majadahonda/",
+   "og_locale": "es_ES",
+   "og_type": "article",
+   "og_title": "Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "og_description": "24 ventanas, 24 planes en Majadahonda del 1 al 24 de diciembre, cada uno con una curiosidad navideña.",
+   "og_url": "https://enpapel.es/calendario-adviento-majadahonda/",
+   "og_site_name": "Enpapel - Tu periódico en Majadahonda",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://enpapel.es/calendario-adviento-majadahonda/",
+      "url": "https://enpapel.es/calendario-adviento-majadahonda/",
+      "name": "Calendario de Adviento de Majadahonda - Enpapel - Tu periódico en Majadahonda",
+      "isPartOf": {
+       "@id": "https://enpapel.es/#website"
+      },
+      "datePublished": "2026-12-05T17:41:39+00:00",
+      "breadcrumb": {
+       "@id": "https://enpapel.es/calendario-adviento-majadahonda/#breadcrumb"
+      },
+      "inLanguage": "es",
+      "potentialAction": [
+       {
+        "@type": "ReadAction",
+        "target": [
+         "https://enpapel.es/calendario-adviento-majadahonda/"
+        ]
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://enpapel.es/calendario-adviento-majadahonda/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Portada",
+        "item": "https://enpapel.es/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Calendario de Adviento de Majadahonda"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://enpapel.es/#website",
+      "url": "https://enpapel.es/",
+      "name": "Enpapel - Tu periódico en Majadahonda",
+      "description": "Tu periódico en Majadahonda",
+      "publisher": {
+       "@id": "https://enpapel.es/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://enpapel.es/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "es"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://enpapel.es/#organization",
+      "name": "En Papel",
+      "url": "https://enpapel.es/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "es",
+       "@id": "https://enpapel.es/#/schema/logo/image/",
+       "url": "https://enpapel.es/wp-content/uploads/2022/03/logo-vista-movil@2x.png",
+       "contentUrl": "https://enpapel.es/wp-content/uploads/2022/03/logo-vista-movil@2x.png",
+       "width": 886,
+       "height": 256,
+       "caption": "En Papel"
+      },
+      "image": {
+       "@id": "https://enpapel.es/#/schema/logo/image/"
+      }
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/pages/14282",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://enpapel.es/wp-json/wp/v2/users/4"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://enpapel.es/wp-json/wp/v2/comments?post=14282"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://enpapel.es/wp-json/wp/v2/pages/14282/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/media?parent=14282"
+    }
+   ],
+   "wp:action-publish": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/pages/14282"
+    }
+   ],
+   "wp:action-unfiltered-html": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/pages/14282"
+    }
+   ],
+   "wp:action-assign-author": [
+    {
+     "href": "https://enpapel.es/wp-json/wp/v2/pages/14282"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+}
