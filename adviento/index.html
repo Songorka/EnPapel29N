@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario de Adviento · Majadahonda 2026 · Enpapel</title>
+<meta name="description" content="24 ventanas, 24 planes en Majadahonda del 1 al 24 de diciembre de 2026, cada uno con una curiosidad navideña. Por Enpapel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#ffffff; --ink:#18201b; --ink-2:#4b544e; --ink-3:#848b86;
+  --line:#e4e0d6; --green:#11512a; --green-2:#2b6a31; --green-soft:#e3eee2;
+  --purple:#4f3f93; --red:#b3261e; --gold:#b8892d; --gold-soft:#f5ecd9;
+  --shadow:0 1px 2px rgba(20,30,20,.06),0 6px 18px rgba(20,30,20,.07);
+  --r:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 36px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-2);display:flex;align-items:center;gap:8px}
+.kicker img{height:18px;width:auto;display:block}
+h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.05;margin:8px 0 6px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--green)}
+.sub{color:var(--ink-2);margin:0;max-width:52ch;font-size:15px}
+.count{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow);min-width:190px}
+.count b{font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1;color:var(--green);display:block}
+.count span{font-size:13px;color:var(--ink-2)}
+.bar{height:6px;background:var(--green-soft);border-radius:9px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green-2),var(--gold));border-radius:9px;transition:width .8s ease}
+
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+@media (max-width:820px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:460px){.grid{grid-template-columns:repeat(3,1fr);gap:10px}}
+
+.door{position:relative;aspect-ratio:1/1.08;perspective:900px;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.door:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:var(--r)}
+.face{position:absolute;inset:0;border-radius:var(--r);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .7s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow:hidden}
+.front{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);align-items:center;justify-content:center}
+.front .n{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(30px,5.4vw,46px);color:var(--ink);line-height:1}
+.front .d{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-top:6px}
+.front::after{content:"";position:absolute;inset:7px;border:1px dashed var(--line);border-radius:10px;pointer-events:none}
+.back{transform:rotateY(180deg);background:var(--green);color:#fff;padding:10px 10px 9px;justify-content:space-between;box-shadow:var(--shadow)}
+.back .bn{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:15px;opacity:.75}
+.back .em{font-size:clamp(22px,4vw,30px);line-height:1}
+.back .bt{font-size:12px;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.door.open .front{transform:rotateY(-180deg)}
+.door.open .back{transform:rotateY(0)}
+.door.today .front{border:2px solid var(--gold);background:var(--gold-soft)}
+.door.today .front .d{color:var(--gold);font-weight:700}
+.door.today:not(.open) .front{animation:pulse 2.4s ease-in-out infinite}
+.door.today .back{background:linear-gradient(160deg,var(--green) 0%,#1d6a3c 100%);box-shadow:0 0 0 2px var(--gold),var(--shadow)}
+.door.future .front .n{color:var(--ink-2)}
+.door:hover:not(.open) .front{transform:rotateY(-14deg)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(184,137,45,.35),var(--shadow)}50%{box-shadow:0 0 0 8px rgba(184,137,45,0),var(--shadow)}}
+@media (prefers-reduced-motion:reduce){.face{transition:none}.door.today:not(.open) .front{animation:none}.door:hover:not(.open) .front{transform:none}}
+
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:16px 2px 0;font-size:12.5px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:4px;display:inline-block;border:1px solid var(--line);background:var(--paper)}
+.legend i.o{background:var(--green);border-color:var(--green)}
+.legend i.t{background:var(--gold-soft);border:2px solid var(--gold)}
+
+/* Panel de detalle */
+.scrim{position:fixed;inset:0;background:rgba(15,22,17,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;top:50%;width:min(560px,calc(100% - 32px));max-height:calc(100% - 40px);overflow:auto;background:var(--paper);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.25);transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s;z-index:21}
+.sheet.on{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.sh-top{background:var(--green);color:#fff;padding:20px 22px 18px;position:relative}
+.sh-top .day{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;font-weight:600}
+.sh-top h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:6px 0 0;font-weight:700}
+.sh-top .big{position:absolute;right:20px;top:14px;font-size:40px}
+.close{position:absolute;right:12px;top:10px;background:rgba(255,255,255,.15);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer;line-height:34px}
+.close:focus-visible{outline:2px solid #fff}
+.sh-body{padding:18px 22px 22px}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:14px;margin:0 0 14px}
+.meta dt{color:var(--ink-3);font-weight:600}
+.meta dd{margin:0}
+.plan{font-size:15.5px;margin:0 0 16px}
+.curio{background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.curio b{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:9px 14px;font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.btn.pri{background:var(--green);color:#fff;border-color:var(--green)}
+.btn:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;margin-top:14px}
+.nav button{background:none;border:0;color:var(--green-2);font-weight:600;cursor:pointer;font-size:14px;padding:6px 0}
+.nav button:disabled{opacity:.3;cursor:default}
+
+.inframe .sheet{position:absolute;top:var(--sy,20px);transform:translate(-50%,10px) scale(.97);max-height:none}
+.inframe .sheet.on{transform:translate(-50%,0) scale(1)}
+.inframe .toast{position:absolute;top:var(--ty,20px);bottom:auto}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:#fff;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .25s;z-index:30;width:max-content;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{border:0;border-radius:8px;padding:7px 11px;font-weight:600;cursor:pointer;font-size:13px}
+.toast .y{background:var(--gold);color:#1b1407}
+.toast .n2{background:transparent;color:#ccc}
+
+footer{margin-top:26px;font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:14px}
+footer a{color:var(--green-2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="kicker"><img src="../logo-mini.png" alt="" onerror="this.remove()">Enpapel · Navidad 2026</div>
+      <h1>Calendario de Adviento de <em>Majadahonda</em></h1>
+      <p class="sub">Una ventana al día: un plan en el pueblo y una curiosidad navideña. Las de hoy y días pasados ya están abiertas; las demás puedes abrirlas cuando quieras… si no aguantas la intriga.</p>
+    </div>
+    <div class="count" aria-live="polite">
+      <b id="falta">–</b><span id="faltaTxt">días para Nochebuena</span>
+      <div class="bar"><i id="barra" style="width:0"></i></div>
+    </div>
+  </header>
+
+  <div class="grid" id="grid" role="list"></div>
+
+  <div class="legend">
+    <span><i></i>Por abrir</span>
+    <span><i class="t"></i>Hoy</span>
+    <span><i class="o"></i>Abierta</span>
+  </div>
+
+  <footer>
+    Fuentes: programa de Navidad 2026-2027 del <a href="https://www.majadahonda.org/" target="_blank" rel="noopener">Ayuntamiento de Majadahonda</a> y nota de prensa de Gran Plaza 2. Cuando un horario o un lugar no se ha publicado todavía, lo indicamos. Comprueba los detalles antes de ir: los programas cambian. · <a href="https://enpapel.es" target="_blank" rel="noopener">enpapel.es</a>
+  </footer>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="sh-top">
+    <div class="day" id="shDay"></div>
+    <h2 id="shTitle"></h2>
+    <button class="close" id="shClose" aria-label="Cerrar">×</button>
+  </div>
+  <div class="sh-body">
+    <dl class="meta" id="shMeta"></dl>
+    <p class="plan" id="shPlan"></p>
+    <div class="curio"><b>¿Sabías que…?</b><span id="shCurio"></span></div>
+    <div class="acts" id="shActs"></div>
+    <div class="nav"><button id="prev">← Día anterior</button><button id="next">Día siguiente →</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="alertdialog" aria-live="assertive">
+  <span id="toastTxt"></span>
+  <button class="y" id="toastYes">Abrir igualmente</button>
+  <button class="n2" id="toastNo">Mejor espero</button>
+</div>
+
+<script>
+const PROG='https://www.majadahonda.org/';
+// t: título · e: emoji · cuando · donde · plan · c: curiosidad · ics: [inicio "HH:MM" o null, duración en min]
+const DIAS=[
+{e:'✨',t:'Paseo de luces por el centro',cuando:'Todas las tardes',donde:'Plaza y Parque de Colón',plan:'Arranca diciembre y Majadahonda ya está encendida desde el 26 de noviembre. Primer plan, el más fácil: un paseo al caer la tarde para ver el abeto gigante del Parque de Colón y el nuevo belén luminoso de 360º de la Plaza de Colón.',c:'Este año el pueblo luce más de 881.000 luces LED. Solo el abeto de acero del Parque de Colón, de unos 17 metros, lleva 32.000. Que alguien avise a la factura de la luz.',ics:null},
+{e:'🎁',t:'Mercadillo artesanal en Gran Plaza 2',cuando:'Hasta el 10 de enero',donde:'C.C. Gran Plaza 2',plan:'El centro comercial ha llenado varios de sus espacios con casetas de productos artesanos y navideños. Buen momento para adelantar regalos sin las colas de la última semana.',c:'El primer belén de la historia lo montó San Francisco de Asís en 1223, en la localidad italiana de Greccio. Era un belén viviente, con buey y mula de verdad.',ics:null},
+{e:'🌟',t:'El Árbol de los Deseos',cuando:'Desde el 27 de noviembre',donde:'Centro de Mayores «Reina Sofía» (C/ Del Mayor)',plan:'Los mayores del centro decoraron un árbol muy especial, lleno de deseos. Una visita tranquila y con mucho cariño para empezar el mes con buen pie.',c:'La costumbre del árbol de Navidad llegó a España desde el centro de Europa en el siglo XIX. La versión más repetida dice que el primero se instaló en Madrid hacia 1870.',ics:null},
+{e:'🎪',t:'Abre la Villa de la Navidad',cuando:'Viernes 4 de diciembre (hasta el 5 de enero)',donde:'Parque de Colón',plan:'Castillos hinchables, tren, mercado navideño, jumper y una mega pista americana. La Villa de la Navidad vuelve al Parque de Colón y ya no se va hasta Reyes (cierra el 25 de diciembre y el 1 de enero).',c:'Papá Noel viene de San Nicolás de Bari, un obispo del siglo IV famoso por hacer regalos en secreto. Lo de vivir en el Polo Norte vino bastante después.',ics:['all']},
+{e:'🎅',t:'Papá Noel, en Gran Plaza 2',cuando:'Fines de semana de diciembre y hasta el 24',donde:'C.C. Gran Plaza 2',plan:'Primer fin de semana con Papá Noel recogiendo cartas en Gran Plaza 2. Consejo de la casa: llevad la carta escrita de casa, que improvisarla en la cola nunca ha salido bien.',c:'El Papá Noel rojo y blanco existía antes, pero lo hicieron famoso en todo el mundo los anuncios de Coca-Cola dibujados por Haddon Sundblom a partir de 1931.',ics:['all']},
+{e:'📜',t:'Domingo en la Villa de la Navidad',cuando:'Domingo 6 de diciembre',donde:'Parque de Colón',plan:'Día festivo y plan sin complicaciones: hinchables y tren para los pequeños, mercado navideño para los mayores. Todo en el Parque de Colón.',c:'Hoy se celebra el Día de la Constitución: el 6 de diciembre de 1978 los españoles la aprobaron en referéndum. Y sí, por eso tenemos el famoso puente.',ics:['all']},
+{e:'🛍️',t:'Compras con ludoteca',cuando:'Durante todas las fiestas',donde:'C.C. Gran Plaza 2 · Ludoteca Welcome to the Jungle',plan:'Lunes de puente y compras pendientes. En Gran Plaza 2, la ludoteca Welcome to the Jungle entretiene a los niños mientras los mayores avanzan con la lista de regalos.',c:'El turrón de Jijona y el turrón de Alicante tienen Indicación Geográfica Protegida: no puede llamarse así cualquier turrón. El blando es Jijona; el duro, Alicante.',ics:null},
+{e:'🏛️',t:'El Gran Belén Ninot',cuando:'Durante las fiestas',donde:'C.C. Gran Plaza 2 (zona de restauración)',plan:'Festivo de la Inmaculada: buen día para ver el Gran Belén Ninot que se ha instalado en la zona de restauración de Gran Plaza 2.',c:'«Ninot» es una palabra valenciana que significa muñeco. Es la misma que se usa para las figuras de las Fallas, aunque estas no se queman, tranquilos.',ics:null},
+{e:'🌠',t:'El belén gigante de 360º',cuando:'Durante las fiestas',donde:'Plaza de Colón',plan:'Novedad de este año: un belén luminoso que se puede rodear entero. Las figuras de la Virgen, San José y el Niño miden 3 metros, 4 metros y metro y medio.',c:'Este belén se ilumina con unas 3.000 bombillas LED de colores. Selfie obligatorio, pero sin trepar al buey.',ics:null},
+{e:'☕',t:'Inauguración del Belén Municipal',cuando:'Jueves 10 de diciembre, 18:00',donde:'Sala «Ángeles Conde», Casa de la Cultura «Carmen Conde» (Plaza de Colón)',plan:'Se abre el Belén Municipal con chocolate y roscón para los asistentes. Plan redondo para una tarde de jueves.',c:'El roscón tiene antecedentes en las Saturnales romanas, cuando se escondía un haba en un dulce para elegir al «rey» de la fiesta. Hoy al que le toca el haba, paga.',ics:['18:00',90]},
+{e:'⭐',t:'Visita al Belén Municipal',cuando:'Desde el 10 de diciembre',donde:'Casa de la Cultura «Carmen Conde» (Plaza de Colón)',plan:'Si ayer no llegaste a la inauguración, hoy es buen día para visitar con calma el Belén Municipal. Consulta el horario de visita en la web del Ayuntamiento.',c:'La palabra villancico viene de «villano», que en la Edad Media era el habitante de una villa. Eran canciones populares de la gente del pueblo.',ics:null},
+{e:'🎶',t:'Concierto del Coro Tajamar',cuando:'Sábado 12 de diciembre, 18:00',donde:'Parroquia de Santa Genoveva (C/ Las Bodas de Fígaro, 26)',plan:'Primer gran concierto navideño en las iglesias de Majadahonda. El Coro Tajamar abre el ciclo de coros de estas fiestas.',c:'«Noche de paz», probablemente el villancico más famoso del mundo, se cantó por primera vez en 1818 en un pueblo de Austria. Y con guitarra: según la tradición, el órgano de la iglesia estaba estropeado.',ics:['18:00',75]},
+{e:'🕯️',t:'Domingo de Papá Noel',cuando:'Domingo 13 de diciembre',donde:'C.C. Gran Plaza 2 y Parque de Colón',plan:'Segundo domingo con Papá Noel en Gran Plaza 2. Si ya le has entregado la carta, la Villa de la Navidad del Parque de Colón sigue abierta.',c:'Hoy es Santa Lucía. El refrán «Por Santa Lucía mengua la noche y crece el día» es de cuando se usaba el calendario antiguo. Hoy el día más corto llega con el solsticio, unos días después.',ics:['all']},
+{e:'🍀',t:'La Lotería de Navidad, en el horizonte',cuando:'Sorteo el 22 de diciembre',donde:'Administraciones de lotería de Majadahonda',plan:'Quedan ocho días para el Gordo. Plan castizo: comprar el décimo en el pueblo y discutir con la familia qué número tiene más pinta.',c:'El primer sorteo de la Lotería de Navidad se celebró en 1812, en Cádiz, en plena Guerra de la Independencia.',ics:null},
+{e:'🍲',t:'Venta solidaria de migas',cuando:'Martes 15 de diciembre, 11:00 a 14:00',donde:'Plaza Mayor, frente al Ayuntamiento',plan:'Migas, postres y dulces navideños a beneficio de familias que lo necesitan. Comer bien y ayudar a la vez: pocos planes lo superan.',c:'Las migas son un plato de pastores: se hacían con el pan del día anterior para no tirar nada. Comida de aprovechamiento, mucho antes de que estuviera de moda.',ics:['11:00',180]},
+{e:'🎼',t:'XXXIV Encuentro Coral Navideño',cuando:'Miércoles 16 de diciembre',donde:'Teatro de la Casa de la Cultura',plan:'La Coral Polifónica «Enrique Granados» celebra su encuentro coral navideño. Ese mismo día, la rondalla «Voces de Otoño» actúa en el Centro Municipal de Mayores.',c:'Esta es la edición número 34 del encuentro: lleva más de tres décadas sonando cada Navidad en Majadahonda.',ics:['all']},
+{e:'🎠',t:'Tarde en el mercado de la Villa',cuando:'Jueves 17 de diciembre',donde:'Parque de Colón',plan:'Última tarde tranquila antes del gran fin de semana: paseo por el mercado navideño de la Villa de la Navidad. Mañana abre la pista de hielo.',c:'La flor de Pascua, la planta roja de estas fechas, es originaria de México, donde la llaman «flor de Nochebuena».',ics:null},
+{e:'⛸️',t:'Abre la pista de hielo',cuando:'Viernes 18 de diciembre (hasta el 5 de enero)',donde:'Plaza de los Jardinillos',plan:'Llega la pista de hielo. Además, a las 17:30, la Escolanía de la Santa Cruz canta en la Iglesia de Santa María (Avenida de España, 47).',c:'Se puede patinar gratis haciendo compras en los comercios adheridos del pueblo. Patinar y apoyar al comercio local: doble salto con tirabuzón.',ics:['17:30',60]},
+{e:'🎄',t:'Sábado de coros y ajedrez',cuando:'Sábado 19 de diciembre, 18:00 y 19:30',donde:'Parroquia Beato Manuel Domingo y Sol (C/ Pablo Picasso, 4) e Iglesia de Santa Catalina Mártir',plan:'A las 18:00 canta la Escolanía Nuestra Señora del Recuerdo y hacia las 19:30, el Coro Garoé. Ese día hay también un torneo de ajedrez intergeneracional en el Centro de Mayores.',c:'El ajedrez intergeneracional junta en el mismo tablero a nietos y abuelos. Spoiler: los abuelos suelen ganar.',ics:['18:00',150]},
+{e:'🎭',t:'Musical «Christmas Dreams»',cuando:'Domingo 20 de diciembre (hora por confirmar)',donde:'Lugar por confirmar en el programa municipal',plan:'Musical familiar recomendado a partir de 3 años. Consulta hora y lugar en el programa del Ayuntamiento antes de ir.',c:'«White Christmas», de Irving Berlin, se estrenó en el cine en 1942, y la versión de Bing Crosby está considerada el sencillo más vendido de la historia.',ics:['all']},
+{e:'❄️',t:'Llega el invierno sobre hielo',cuando:'Lunes 21 de diciembre',donde:'Plaza de los Jardinillos',plan:'Arranca el invierno y la pista de hielo es el plan perfecto para celebrarlo. Guantes obligatorios, dignidad opcional.',c:'Hoy es el solsticio de invierno: el día más corto del año. A partir de mañana, cada día un poquito más de luz.',ics:null},
+{e:'🎉',t:'Gordo y llegada de Santa Claus',cuando:'Martes 22 de diciembre, desde las 17:00',donde:'Lugar por confirmar en el programa municipal',plan:'Por la mañana, el sorteo de la Lotería. Por la tarde, a las 17:00, llega Santa Claus a Majadahonda. Si toca el Gordo, el que trae los regalos eres tú.',c:'Los números del sorteo los cantan los niños del Colegio de San Ildefonso de Madrid, una tradición con más de dos siglos.',ics:['17:00',90]},
+{e:'🚂',t:'Arranca el Tren de la Navidad',cuando:'Miércoles 23 de diciembre (hasta el 5 de enero)',donde:'Lugar por confirmar en el programa municipal',plan:'Se pone en marcha el Tren de la Navidad, que funcionará hasta el día de Reyes. Ideal para que los pequeños gasten energía la víspera de Nochebuena.',c:'El primer tren de la península unió Barcelona y Mataró en 1848. Este de Majadahonda va algo más despacio.',ics:['all']},
+{e:'🌙',t:'Nochebuena',cuando:'Jueves 24 de diciembre',donde:'En casa (y en Gran Plaza 2, por la mañana)',plan:'Último día para despedir a Papá Noel en Gran Plaza 2 y para las compras de última hora. Luego, a casa: la mejor cena del año. ¡Feliz Navidad desde Enpapel!',c:'La misa de medianoche se llama «del Gallo» porque, según la tradición, un gallo fue el primero en anunciar el nacimiento de Jesús.',ics:null}
+];
+
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const KEY='enpapel-adviento-2026';
+const abiertas=new Set(ls.get(KEY)||[]);
+
+function hoyMadrid(){
+  const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const g=t=>+p.find(x=>x.type===t).value; return {y:g('year'),m:g('month'),d:g('day')};
+}
+const H=hoyMadrid();
+const diaHoy = (H.y===2026&&H.m===12)?H.d : ((H.y>2026||(H.y===2026&&H.m>12))?99:0);
+const esPasado=n=>n<=diaHoy;
+
+const grid=document.getElementById('grid');
+const dname=['dom','lun','mar','mié','jue','vie','sáb'];
+DIAS.forEach((x,i)=>{
+  const n=i+1, dow=dname[new Date(2026,11,n).getDay()];
+  const b=document.createElement('button');
+  b.className='door'+(n===diaHoy?' today':'')+(n>diaHoy?' future':'');
+  b.setAttribute('role','listitem'); b.dataset.n=n;
+  b.setAttribute('aria-label',`Día ${n}${n===diaHoy?' (hoy)':''}: ${esPasado(n)||abiertas.has(n)?x.t:'por abrir'}`);
+  b.innerHTML=`<div class="face front"><div class="n">${n}</div><div class="d">${n===diaHoy?'hoy':dow}</div></div>
+  <div class="face back"><div class="bn">${n}</div><div class="em" aria-hidden="true">${x.e}</div><div class="bt">${x.t}</div></div>`;
+  if(esPasado(n)||abiertas.has(n)) b.classList.add('open');
+  b.addEventListener('click',()=>pulsar(n,b));
+  grid.appendChild(b);
+});
+
+// contador
+(function(){
+  const f=document.getElementById('falta'),t=document.getElementById('faltaTxt'),bar=document.getElementById('barra');
+  if(diaHoy===0){f.textContent='24';t.textContent='ventanas por estrenar';}
+  else if(diaHoy>24){f.textContent='🎄';t.textContent='¡Feliz Navidad!';}
+  else{const q=24-diaHoy;f.textContent=q===0?'¡Hoy!':q;t.textContent=q===0?'es Nochebuena':(q===1?'día para Nochebuena':'días para Nochebuena');}
+  requestAnimationFrame(()=>bar.style.width=Math.min(100,Math.max(0,diaHoy)/24*100)+'%');
+})();
+
+let pendiente=null;
+const toast=document.getElementById('toast');
+function pulsar(n,b){
+  if(b.classList.contains('open')){abrirPanel(n);return;}
+  if(esPasado(n)){abrir(n,b);return;}
+  pendiente={n,b}; anclar(n,'--ty');
+  const q=n-diaHoy;
+  document.getElementById('toastTxt').textContent= diaHoy===0?`Aún no ha empezado diciembre 👀`:`Al día ${n} le ${q===1?'falta 1 día':'faltan '+q+' días'} 👀`;
+  toast.classList.add('on'); document.getElementById('toastYes').focus();
+}
+document.getElementById('toastYes').onclick=()=>{toast.classList.remove('on'); if(pendiente){abrir(pendiente.n,pendiente.b);pendiente=null;}};
+document.getElementById('toastNo').onclick=()=>{toast.classList.remove('on'); if(pendiente){pendiente.b.focus();pendiente=null;}};
+
+function abrir(n,b){
+  b.classList.add('open'); abiertas.add(n); ls.set(KEY,[...abiertas]);
+  b.setAttribute('aria-label',`Día ${n}: ${DIAS[n-1].t}`);
+  setTimeout(()=>abrirPanel(n),reduce?0:650);
+}
+const enIframe=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+if(enIframe) document.documentElement.classList.add('inframe');
+function anclar(el,varname){ if(!enIframe) return; const b=grid.querySelector(`[data-n="${el}"]`)||grid; const r=b.getBoundingClientRect(); const y=Math.max(12, r.top+window.scrollY-60); document.documentElement.style.setProperty(varname,y+'px'); }
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// panel
+const scrim=document.getElementById('scrim'),sheet=document.getElementById('sheet');
+let actual=1,ultimoFoco=null;
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function abrirPanel(n){
+  actual=n; const x=DIAS[n-1];
+  if(!sheet.classList.contains('on')){ ultimoFoco=document.activeElement; anclar(n,'--sy'); }
+  const fecha=new Date(2026,11,n).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('shDay').textContent=`Día ${n} · ${fecha}`;
+  document.getElementById('shTitle').textContent=`${x.e}  ${x.t}`;
+  document.getElementById('shMeta').innerHTML=`<dt>Cuándo</dt><dd>${esc(x.cuando)}</dd><dt>Dónde</dt><dd>${esc(x.donde)}</dd>`;
+  document.getElementById('shPlan').textContent=x.plan;
+  document.getElementById('shCurio').textContent=x.c;
+  const acts=document.getElementById('shActs'); acts.innerHTML='';
+  if(x.ics){const a=document.createElement('button');a.className='btn pri';a.textContent='📅 Añadir a mi calendario';a.onclick=()=>ics(n);acts.appendChild(a);}
+  const p=document.createElement('a');p.className='btn';p.href=PROG;p.target='_blank';p.rel='noopener';p.textContent='Programa oficial';acts.appendChild(p);
+  const sh=document.createElement('button');sh.className='btn';sh.textContent='Compartir';sh.onclick=()=>compartir(n);acts.appendChild(sh);
+  document.getElementById('prev').disabled=n===1; document.getElementById('next').disabled=n===24;
+  scrim.classList.add('on'); sheet.classList.add('on'); document.getElementById('shClose').focus({preventScroll:enIframe});
+  avisarAltura();
+}
+function cerrar(){scrim.classList.remove('on');sheet.classList.remove('on'); if(ultimoFoco) ultimoFoco.focus();}
+document.getElementById('shClose').onclick=cerrar; scrim.onclick=cerrar;
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(toast.classList.contains('on')) document.getElementById('toastNo').click(); else cerrar(); }});
+function irA(n){ const b=grid.querySelector(`[data-n="${n}"]`); if(b.classList.contains('open')) abrirPanel(n); else {cerrar(); pulsar(n,b);} }
+document.getElementById('prev').onclick=()=>irA(actual-1);
+document.getElementById('next').onclick=()=>irA(actual+1);
+
+function ics(n){
+  const x=DIAS[n-1],[ini,dur]=x.ics, pad=v=>String(v).padStart(2,'0'), d=`202612${pad(n)}`;
+  let ev;
+  if(ini==='all'){ev=`DTSTART;VALUE=DATE:${d}\nDTEND;VALUE=DATE:202612${pad(n+1)}`;}
+  else{const [h,m]=ini.split(':').map(Number);const e=new Date(2026,11,n,h,m+dur);ev=`DTSTART;TZID=Europe/Madrid:${d}T${pad(h)}${pad(m)}00\nDTEND;TZID=Europe/Madrid:${d}T${pad(e.getHours())}${pad(e.getMinutes())}00`;}
+  const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Enpapel//Adviento 2026//ES','BEGIN:VEVENT',`UID:adviento-${n}-2026@enpapel.es`,`DTSTAMP:20261205T000000Z`,ev,`SUMMARY:${x.t}`,`LOCATION:${x.donde.replace(/,/g,'\\,')} (Majadahonda)`,`DESCRIPTION:${x.plan.replace(/,/g,'\\,')} — Calendario de Adviento de Enpapel`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download=`adviento-majadahonda-dia-${n}.ics`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+}
+function compartir(n){
+  const x=DIAS[n-1],url='https://enpapel.es/calendario-adviento-majadahonda/',text=`Día ${n} del calendario de Adviento de Majadahonda: ${x.t}`;
+  if(navigator.share){navigator.share({title:'Calendario de Adviento · Enpapel',text,url}).catch(()=>{});}
+  else{ try{navigator.clipboard.writeText(`${text} ${url}`);}catch(e){} const b=event.target;b.textContent='¡Enlace copiado!';setTimeout(()=>b.textContent='Compartir',1800);}
+}
+
+// altura para el iframe de Enpapel
+function avisarAltura(){ try{ const h=Math.max(document.body.scrollHeight, sheet.classList.contains('on')?sheet.offsetTop+sheet.offsetHeight+20:0); window.parent.postMessage({adviento:true,height:h},'*'); }catch(e){} }
+addEventListener('load',avisarAltura); addEventListener('resize',avisarAltura); setTimeout(avisarAltura,800);
+if('ResizeObserver' in window) new ResizeObserver(avisarAltura).observe(document.body);
+
+// abrir el panel de hoy si se entra con #hoy
+if(location.hash==='#hoy' && diaHoy>=1 && diaHoy<=24) setTimeout(()=>abrirPanel(diaHoy),400);
+</script>
+</body>
+</html>
