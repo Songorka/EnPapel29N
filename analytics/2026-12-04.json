@@ -1,0 +1,117 @@
+{
+ "fecha": "2026-12-04",
+ "generado": "2026-12-05T05:47+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 98,
+   "sessions": 100,
+   "screenPageViews": 103
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 174,
+   "sessions": 182,
+   "screenPageViews": 195
+  },
+  "media_7_dias": {
+   "activeUsers": 228,
+   "sessions": 237,
+   "screenPageViews": 259
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 65,
+   "screenPageViews": 77
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta CIS: el PSOE gana y PP y Vox no suman en el 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-cis-psoe-gana-pp-vox-sin-mayoria-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 2.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8437,
+   "screenPageViews": 10767
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "Elfo travieso: origen, reglas e ideas de la tradición navideña - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/",
+   "screenPageViews": 7.0
+  },
+  {
+   "pageTitle": "Cifrado poscuántico, IA y NSA: qué ha pasado, explicado fácil - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/ia-nsa-tecnologicas-cifrado-poscuantico-explicado/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "P vs NP: cientos de IA intentan resolverlo en directo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/p-vs-np-inteligencia-artificial-consecuencias/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/paradoja-de-fermi",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "El Instituto de Emprendimiento Avanzado entra en la Tienda de los Deseos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/el-instituto-de-emprendimiento-avanzado-entra-en-la-tienda-de-los-deseos/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 78.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 17.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 4.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 89.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 9.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 4,
+  "activeUsers": 4
+ }
+}
