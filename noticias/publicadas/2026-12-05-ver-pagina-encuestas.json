@@ -1,0 +1,24 @@
+{
+ "pages?slug=encuestas-29n&context=edit&_fields=id,title,content,template,meta": [
+  {
+   "id": 13270,
+   "title": {
+    "raw": "Encuestas 29N",
+    "rendered": "Encuestas 29N"
+   },
+   "content": {
+    "raw": "<!-- wp:html -->\n<script data-wp-block-html=\"js\">\nwindow.addEventListener('message', function (e) { if (e.origin !== 'https://songorka.github.io' || !e.data || !e.data.pulso29n) return; document.getElementById('enpapel29n').style.height = (e.data.height + 20) + 'px'; });\n</script>\n\n<iframe id=\"enpapel29n\" src=\"https://songorka.github.io/EnPapel29N/\" title=\"EnPapel29N · encuestas de las elecciones generales del 29N\" loading=\"lazy\" style=\"width:100%;height:2600px;border:0;display:block\" scrolling=\"no\"></iframe>\n<!-- /wp:html -->",
+    "rendered": "\n<script data-wp-block-html=\"js\">\nwindow.addEventListener('message', function (e) { if (e.origin !== 'https://songorka.github.io' || !e.data || !e.data.pulso29n) return; document.getElementById('enpapel29n').style.height = (e.data.height + 20) + 'px'; });\n</script>\n\n<iframe id=\"enpapel29n\" src=\"https://songorka.github.io/EnPapel29N/\" title=\"EnPapel29N · encuestas de las elecciones generales del 29N\" loading=\"lazy\" style=\"width:100%;height:2600px;border:0;display:block\" scrolling=\"no\"></iframe>\n",
+    "protected": false,
+    "block_version": 1
+   },
+   "template": "",
+   "meta": {
+    "jnews_page_loop": [],
+    "jnews_single_page": [],
+    "jnews_social_meta": [],
+    "footnotes": ""
+   }
+  }
+ ]
+}
