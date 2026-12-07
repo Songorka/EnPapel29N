@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-12-06",
+ "generado": "2026-12-07T16:53+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 96,
+   "sessions": 103,
+   "screenPageViews": 101
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 453,
+   "sessions": 486,
+   "screenPageViews": 534
+  },
+  "media_7_dias": {
+   "activeUsers": 144,
+   "sessions": 150,
+   "screenPageViews": 155
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 3
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 271,
+   "screenPageViews": 320
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta 40dB: PP y Vox mantienen la mayoría para el 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-40db-pp-vox-mayoria-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   },
+   {
+    "pageTitle": "Encuestas 2023: cuánto fallaron antes del 23J - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 0.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 2.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8442,
+   "screenPageViews": 10774
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "OpenAI y Anthropic: la IA encuentra grietas en el cifrado de internet - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/openai-anthropic-ia-grietas-cifrado-internet-explicado/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "Majadahonda abre el plazo de inscripción del Programa de Actividades Educativas para Adultos 2024-2025 - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/majadahonda-abre-el-plazo-de-inscripcion-del-programa-de-actividades-educativas-para-adultos-2024-2025/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Navidad en Las Rozas 2026: encendido de luces y programación - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/navidad-las-rozas-2026-encendido-luces-programacion/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/concierto-hakuna/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/entradas-hakuna/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 83.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 18.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 84.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 12.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
