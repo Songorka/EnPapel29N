@@ -1,10 +1,10 @@
 name: Adviento en X
 
 # Cada mañana del 1 al 24 de diciembre publica en X la puerta del día del Calendario de Adviento.
-# 8:17 UTC = 9:17 en Madrid. Se puede lanzar a mano (con un día concreto) desde la pestaña Actions.
+# 6:41 UTC = 7:41 en Madrid (GitHub a veces se retrasa horas; además una tarea programada de Claude lo lanza a las 7:56; no se repite porque cola_hoy.py comprueba si ya salió). Se puede lanzar a mano (con un día concreto) desde la pestaña Actions.
 on:
   schedule:
-    - cron: '17 8 1-24 12 *'
+    - cron: '41 6 1-24 12 *'
   workflow_dispatch:
     inputs:
       dia:
