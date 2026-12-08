@@ -1,0 +1,117 @@
+{
+ "fecha": "2026-12-07",
+ "generado": "2026-12-08T16:35+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 74,
+   "sessions": 78,
+   "screenPageViews": 78
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 166,
+   "sessions": 176,
+   "screenPageViews": 185
+  },
+  "media_7_dias": {
+   "activeUsers": 130,
+   "sessions": 136,
+   "screenPageViews": 140
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 20,
+   "screenPageViews": 27
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta DYM: PP y Vox mantienen la mayoría para el 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-dym-pp-vox-mayoria-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8442,
+   "screenPageViews": 10775
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 12.0
+  },
+  {
+   "pageTitle": "OpenAI y Anthropic: la IA encuentra grietas en el cifrado de internet - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/openai-anthropic-ia-grietas-cifrado-internet-explicado/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Elecciones 29N en Majadahonda: resultados en directo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/directo-elecciones-29n-majadahonda-resultados/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Cifrado poscuántico, IA y NSA: qué ha pasado, explicado fácil - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/ia-nsa-tecnologicas-cifrado-poscuantico-explicado/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "El renovado parque Manuel de Falla abre sus puertas: estas son las novedades - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/el-renovado-parque-manuel-de-falla-abre-sus-puertas-estas-son-las-novedades/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/avenida-de-la-victoria/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 63.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 12.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 66.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 8.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
