@@ -1,0 +1,109 @@
+{
+ "fecha": "2026-12-08",
+ "generado": "2026-12-09T18:51+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 49,
+   "sessions": 50,
+   "screenPageViews": 50
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 113,
+   "sessions": 115,
+   "screenPageViews": 123
+  },
+  "media_7_dias": {
+   "activeUsers": 121,
+   "sessions": 127,
+   "screenPageViews": 130
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 12,
+   "screenPageViews": 13
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta SW Demoscopia: el PSOE sigue primero a 18 días - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-pp-vox-178-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "google",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8444,
+   "screenPageViews": 10776
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "Gafas de realidad virtual para recuperar la movilidad - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/gafas-de-realidad-virtual-para-recuperar-la-movilidad/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "P vs NP: cientos de IA intentan resolverlo en directo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/p-vs-np-inteligencia-artificial-consecuencias/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/adviento",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/gaza/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/oriente-medio/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 42.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 8.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 43.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 6.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
