@@ -1,0 +1,117 @@
+{
+ "fecha": "2026-12-10",
+ "generado": "2026-12-11T21:53+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 80,
+   "sessions": 82,
+   "screenPageViews": 79
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 116,
+   "sessions": 124,
+   "screenPageViews": 125
+  },
+  "media_7_dias": {
+   "activeUsers": 84,
+   "sessions": 89,
+   "screenPageViews": 90
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta 40dB: PP y Vox mantienen la mayoría para el 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-40db-pp-vox-mayoria-29n/",
+    "screenPageViews": 0.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   },
+   {
+    "sessionSource": "(not set)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8447,
+   "screenPageViews": 10778
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 7.0
+  },
+  {
+   "pageTitle": "Majadahonda archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/deportes/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "La Torre de los Lodones se ilumina de naranja por los pacien - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/la-torre-de-los-lodones-se-ilumina-de-naranja-por-los-pacientes-con-sindrome-de-dolor-regional-complejo/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Plan de seguridad de Navidad en Majadahonda y Cabalgata de Reyes 2027 - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/majadahonda-plan-seguridad-navidad-2026-cabalgata-reyes/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 72.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 7.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 3.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 66.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 14.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
