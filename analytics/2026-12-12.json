@@ -1,0 +1,109 @@
+{
+ "fecha": "2026-12-12",
+ "generado": "2026-12-13T19:52+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 241,
+   "sessions": 245,
+   "screenPageViews": 246
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 122,
+   "sessions": 132,
+   "screenPageViews": 140
+  },
+  "media_7_dias": {
+   "activeUsers": 108,
+   "sessions": 111,
+   "screenPageViews": 112
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 4,
+   "screenPageViews": 4
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta Sondaxe: el PP aventaja al PSOE en 2,3 puntos - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-sondaxe-pp-psoe-ventaja-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8449,
+   "screenPageViews": 10784
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Cines Zoco Majadahonda celebra su XIII aniversario con un concierto de jazz - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/cines-zoco-majadahonda-xiii-aniversario-concierto-jazz/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 7.0
+  },
+  {
+   "pageTitle": "La Comunidad de Madrid prorroga para 2027 los descuentos del - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/la-comunidad-de-madrid-prorroga-para-2027-los-descuentos-del-transporte-publico-y-fija-en-150-euros-el-billete-sencillo-de-metro-en-zona-a/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/2-de-marzo",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/atrabpapola-ejecuctoro/labucobrs-aivass-entego-nosis/zm <} videovigi Gonio-ma            <div class=",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/author/lorealt='Loreto Ocv>023</a>h3</</a>p <div class=",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 234.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 11.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 228.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 13.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
