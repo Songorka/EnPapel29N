@@ -10,7 +10,8 @@ posts = json.load(open(os.path.join(RAIZ, 'adviento', 'x', 'posts.json'), encodi
 if str(dia) not in posts:
     print(f'Hoy ({hoy}) no toca post de Adviento'); sys.exit(0)
 clave = f'2026-12-{dia:02d}-adviento-x'
-if os.path.exists(os.path.join(RAIZ, 'noticias', 'publicadas', f'{clave}-x.json')):
+_res = os.path.join(RAIZ, 'noticias', 'publicadas', f'{clave}-x.json')
+if os.path.exists(_res) and json.load(open(_res, encoding='utf-8')).get('x_enlace'):
     print(f'El post del día {dia} ya se publicó'); sys.exit(0)
 n = dict(fecha=clave, solo_x=True, enlace='https://enpapel.es/calendario-adviento-majadahonda/',
          x_texto=posts[str(dia)], imagen=f'adviento/x/dia-{dia:02d}.jpg',
