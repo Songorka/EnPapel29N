@@ -1,0 +1,113 @@
+{
+ "fecha": "2026-12-14",
+ "generado": "2026-12-14T22:23+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 187,
+   "sessions": 196,
+   "screenPageViews": 198
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 74,
+   "sessions": 78,
+   "screenPageViews": 78
+  },
+  "media_7_dias": {
+   "activeUsers": 144,
+   "sessions": 148,
+   "screenPageViews": 148
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8449,
+   "screenPageViews": 10784
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "El museo de la selección española deja Las Rozas y se muda a - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/el-museo-de-la-seleccion-espanola-deja-las-rozas-y-se-muda-a-un-edificio-municipal-de-moncloa/",
+   "screenPageViews": 42.0
+  },
+  {
+   "pageTitle": "Los médicos de Madrid vuelven a la huelga 72 horas desde est - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/los-medicos-de-madrid-en-huelga-hasta-el-sabado-asi-afecta-a-majadahonda-y-al-puerta-de-hierro/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "Al menos 11 muertos y más de 1.700 heridos por una cadena de - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/al-menos-11-muertos-y-mas-de-1-700-heridos-por-una-cadena-de-explosiones-en-una-fabrica-de-municion-cerca-de-belgrado/",
+   "screenPageViews": 7.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "Las Rozas inicia las obras de climatización de sus polidepor - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/las-rozas-inicia-las-obras-de-climatizacion-de-sus-polideportivos-con-una-inversion-total-de-44-millones/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "La Audiencia Nacional suspende cautelarmente el procedimient - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/la-audiencia-nacional-suspende-cautelarmente-el-procedimiento-de-cultura-para-instar-la-extincion-de-la-fundacion-franco/",
+   "screenPageViews": 5.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 122.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 70.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 135.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 51.0
+  },
+  {
+   "deviceCategory": "tablet",
+   "activeUsers": 1.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 2,
+  "activeUsers": 2
+ }
+}
