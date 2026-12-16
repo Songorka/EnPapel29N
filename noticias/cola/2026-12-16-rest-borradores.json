@@ -1,1 +1,0 @@
-{"fecha":"2026-12-16-rest-borradores","rest_get":["posts?status=draft&per_page=50&context=edit&_fields=id,title,date,modified,featured_media,categories,content,excerpt"]}
