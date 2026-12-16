@@ -1,11 +1,11 @@
 {
  "fecha": "2026-12-15",
- "generado": "2026-12-16T01:04+00:00",
+ "generado": "2026-12-16T15:55+00:00",
  "web": {
   "ayer": {
-   "activeUsers": 175,
-   "sessions": 182,
-   "screenPageViews": 186
+   "activeUsers": 176,
+   "sessions": 185,
+   "screenPageViews": 189
   },
   "mismo_dia_semana_pasada": {
    "activeUsers": 49,
@@ -14,7 +14,7 @@
   },
   "media_7_dias": {
    "activeUsers": 166,
-   "sessions": 171,
+   "sessions": 172,
    "screenPageViews": 172
   }
  },
@@ -59,7 +59,7 @@
   {
    "pageTitle": "Campus de Puertas Abiertas de la Policía Local de Las Rozas: 30 de diciembre - Enpapel - Tu periódico en Majadahonda",
    "pagePath": "/zona-noroeste/campus-puertas-abiertas-policia-local-las-rozas-30-diciembre/",
-   "screenPageViews": 13.0
+   "screenPageViews": 14.0
   },
   {
    "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
@@ -85,11 +85,11 @@
  "fuentes_web": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 105.0
+   "sessions": 107.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 68.0
+   "sessions": 69.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Social",
@@ -111,7 +111,7 @@
   },
   {
    "deviceCategory": "mobile",
-   "activeUsers": 56.0
+   "activeUsers": 57.0
   },
   {
    "deviceCategory": "tablet",
