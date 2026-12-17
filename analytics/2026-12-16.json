@@ -1,0 +1,117 @@
+{
+ "fecha": "2026-12-16",
+ "generado": "2026-12-17T11:37+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 172,
+   "sessions": 175,
+   "screenPageViews": 176
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 75,
+   "sessions": 77,
+   "screenPageViews": 80
+  },
+  "media_7_dias": {
+   "activeUsers": 180,
+   "sessions": 186,
+   "screenPageViews": 186
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta Sigma Dos: el PSOE sube siete veces seguidas - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-sigma-dos-psoe-siete-subidas-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "google",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8450,
+   "screenPageViews": 10786
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 36.0
+  },
+  {
+   "pageTitle": "¿Qué está pasando con tantos ciberataques en España? - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/oleada-ciberataques-espana-que-esta-pasando/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "Alfredo Timermans entra con fuerza en las quinielas para relevar a Álvarez Ustarroz - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/alfredo-timermans-entra-con-fuerza-en-las-quinielas-para-relevar-a-alvarez-ustarroz/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "Ciberataque a Redsys: 500.000 tarjetas afectadas y qué hacer - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/redsys-ciberataque-black-friday-tarjetas-que-hacer/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "Campus de Puertas Abiertas de la Policía Local de Las Rozas: 30 de diciembre - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/campus-puertas-abiertas-policia-local-las-rozas-30-diciembre/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 3.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 137.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 35.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 112.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 60.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 3,
+  "activeUsers": 3
+ }
+}
