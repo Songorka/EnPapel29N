@@ -130,7 +130,7 @@ def subir_video(ruta):
     raise RuntimeError('No se pudo subir el vídeo a X: ' + ' | '.join(errores))
 
 
-def publicar_en_x(texto, ruta_imagen=None, alt='', ruta_video=None):
+def publicar_en_x(texto, ruta_imagen=None, alt='', ruta_video=None, responder_a=None):
     if not configurado():
         raise RuntimeError('Faltan los secretos de X en GitHub.')
     datos = {'text': texto}; con_video = False
@@ -144,6 +144,8 @@ def publicar_en_x(texto, ruta_imagen=None, alt='', ruta_video=None):
             datos['media'] = {'media_ids': [subir_imagen(ruta_imagen, alt)]}
         except RuntimeError as e:
             print('Aviso: se publica sin imagen.', e, file=sys.stderr)
+    if responder_a:  # para hilos: este post responde al anterior
+        datos['reply'] = {'in_reply_to_tweet_id': str(responder_a)}
     r = _peticion('POST', 'https://api.x.com/2/tweets', json.dumps(datos).encode(), 'application/json')
     tid = r['data']['id']
     return {'id': tid, 'enlace': f'https://x.com/i/status/{tid}', 'con_imagen': 'media' in datos, 'con_video': con_video}

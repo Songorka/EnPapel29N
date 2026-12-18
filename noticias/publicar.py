@@ -207,6 +207,16 @@ def publicar(ruta):
         # x_etiquetas / x_campana: otros usos de la cola (p. ej. el bot de tendencias) sin los hashtags del 29N
         res = dict(fecha=fecha, enlace=n['enlace'], **a_x(n['x_texto'], n['enlace'], n.get('imagen'), n.get('imagen_alt', ''), n.get('x_video'),
                                                           n.get('x_etiquetas', ('#29N', '#Encuestas')), n.get('x_campana', '29n')))
+        if n.get('x_hilo') and res.get('x_enlace'):  # hilo: respuestas encadenadas al post principal
+            import x_publicar as X
+            anterior = res['x_enlace'].rsplit('/', 1)[-1]; res['x_hilo'] = []
+            for parte in n['x_hilo']:
+                try:
+                    im = os.path.join(RAIZ, parte['imagen']) if parte.get('imagen') else None
+                    r2 = X.publicar_en_x(parte['texto'], im, parte.get('alt', ''), responder_a=anterior)
+                    anterior = r2['id']; res['x_hilo'].append(r2['enlace'])
+                except Exception as e:
+                    res['x_hilo'].append('error: ' + str(e)[:300]); break
         json.dump(res, open(os.path.join(RAIZ, 'noticias', 'publicadas', f'{fecha}-x.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         os.remove(ruta); print(json.dumps(res, ensure_ascii=False)); return
     if n.get('seccion'):  # crear (o completar) una categoría y ponerla la primera en los menús de la cabecera
