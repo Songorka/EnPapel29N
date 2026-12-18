@@ -1,0 +1,20 @@
+{
+ "media?include=14385,14382&_fields=id,source_url,alt_text,caption": [
+  {
+   "id": 14385,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Mesa de oficina con ordenador portátil y una taza de café junto a una ventana luminosa.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-17-tendencias-reserva139.png"
+  },
+  {
+   "id": 14382,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Autobuses interurbanos estacionados en las dársenas del intercambiador de Príncipe Pío, en Madrid.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-17-tendencias.png"
+  }
+ ]
+}
