@@ -122,8 +122,77 @@ def meta_seo(n):
     return {k: v for k, v in m.items() if v}
 
 
-def a_x(texto_base, enlace, imagen_rel, alt, video_rel=None, etiquetas=('#29N', '#Encuestas'), campana='29n'):
-    """Publica en X si están los secretos. Nunca hace fallar la publicación en WordPress."""
+# ---------- Control de repetidos (noticias y posts de X) ----------
+# El bot de tendencias y las publicaciones a mano pasan por aquí, así que el control vale para los dos.
+_VACIAS = set('para pero como este esta estos estas desde hasta sobre entre tras ante bajo cada todo toda todos todas '
+              'otro otra otros otras sus del los las una unos unas que con por sin hay mas más muy ser son era fue han '
+              'nueva nuevo nuevas nuevos primera primer madrid comunidad'.split())
+
+
+def _slug(url):
+    return [x for x in urllib.parse.urlparse(url or '').path.split('/') if x][-1:] or ['']
+
+
+def ya_en_x(enlace):
+    """Devuelve el post de X ya publicado para esa noticia (misma dirección, aunque cambie la sección), o None."""
+    s = _slug(enlace)[0]
+    if not s:
+        return None
+    for f in glob.glob(os.path.join(RAIZ, 'noticias', 'publicadas', '*.json')):
+        try:
+            d = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get('x_enlace') and _slug(d.get('enlace'))[0] == s:
+            return d['x_enlace']
+    return None
+
+
+def _palabras(t):
+    t = re.sub(r'<[^>]+>', ' ', t or '').lower()
+    t = t.translate(str.maketrans('áéíóúüñ', 'aeiouun'))
+    return {w for w in re.findall(r'[a-z0-9]+', t) if len(w) > 3 and w not in _VACIAS}
+
+
+def parecido(a, b):
+    """0..1: cuántas palabras con contenido comparten dos titulares (sobre el más corto)."""
+    A, B = _palabras(a), _palabras(b)
+    if len(A) < 3 or len(B) < 3:
+        return 0.0
+    na, nb = set(re.findall(r'\d+', a or '')), set(re.findall(r'\d+', b or ''))
+    if na and nb and na != nb:  # series con cifras o fechas distintas (encuestas, agenda semanal...): no son repetidas
+        return 0.0
+    comunes = A & B
+    return len(comunes) / min(len(A), len(B)) if len(comunes) >= 4 else 0.0
+
+
+def noticia_parecida(titulo, dias=21, umbral=0.6):
+    """Busca en WordPress (publicadas, borradores y programadas de las últimas semanas) un titular muy parecido."""
+    desde = time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime(time.time() - dias * 86400))
+    mejor = None
+    for pag in (1, 2, 3):
+        try:
+            lote = api('GET', f'posts?status=publish,draft,future,pending&per_page=100&page={pag}&after={desde}'
+                              '&context=edit&_fields=id,title,link,status', intentos=1)
+        except BaseException:
+            break
+        for p in lote or []:
+            t = (p.get('title') or {}).get('raw') or ''
+            r = parecido(titulo, t)
+            if r >= umbral and (not mejor or r > mejor['parecido']):
+                mejor = {'id': p['id'], 'titulo': t, 'enlace': p.get('link'), 'estado': p.get('status'), 'parecido': round(r, 2)}
+        if not lote or len(lote) < 100:
+            break
+    return mejor
+
+
+def a_x(texto_base, enlace, imagen_rel, alt, video_rel=None, etiquetas=('#29N', '#Encuestas'), campana='29n', forzar=False):
+    """Publica en X si están los secretos. Nunca hace fallar la publicación en WordPress.
+    No repite: si esa noticia ya tiene post en X, no publica otro (salvo forzar=True)."""
+    previo = None if forzar else ya_en_x(enlace)
+    if previo:
+        print(f'X: esta noticia ya estaba en X ({previo}); no se repite.')
+        return {'x_enlace': previo, 'x_duplicado': True}  # el bot lo da por hecho y no reintenta
     sys.path.insert(0, os.path.join(RAIZ, 'noticias'))
     import x_publicar as X
     if not X.configurado():
@@ -206,7 +275,8 @@ def publicar(ruta):
             os.remove(ruta); print(f'{fecha}: ya está en X; no se repite.'); return  # p. ej. lanzado a mano antes que el bot
         # x_etiquetas / x_campana: otros usos de la cola (p. ej. el bot de tendencias) sin los hashtags del 29N
         res = dict(fecha=fecha, enlace=n['enlace'], **a_x(n['x_texto'], n['enlace'], n.get('imagen'), n.get('imagen_alt', ''), n.get('x_video'),
-                                                          n.get('x_etiquetas', ('#29N', '#Encuestas')), n.get('x_campana', '29n')))
+                                                          n.get('x_etiquetas', ('#29N', '#Encuestas')), n.get('x_campana', '29n'),
+                                                          forzar=bool(n.get('x_forzar') or n.get('x_borrar'))))
         if n.get('x_hilo') and res.get('x_enlace'):  # hilo: respuestas encadenadas al post principal
             import x_publicar as X
             anterior = res['x_enlace'].rsplit('/', 1)[-1]; res['x_hilo'] = []
@@ -331,6 +401,14 @@ def publicar(ruta):
     for campo in ('titulo', 'contenido', 'categorias', 'imagen'):
         if not n.get(campo):
             raise SystemExit(f'{ruta}: falta el campo {campo}')
+    if not n.get('permitir_duplicado'):  # no crear otra vez una noticia que ya está (publicada o en borrador)
+        igual = noticia_parecida(n['titulo'])
+        if igual:
+            aviso = {'fecha': fecha, 'titulo': n['titulo'], 'no_creada': 'parece repetida', 'parecida_a': igual}
+            json.dump(aviso, open(os.path.join(RAIZ, 'noticias', 'publicadas', f'{fecha}-duplicado.json'), 'w', encoding='utf-8'),
+                      ensure_ascii=False, indent=1)
+            print(f"{fecha}: NO se crea, se parece a «{igual['titulo']}» ({igual['enlace']})")
+            os.remove(ruta); return
     tags = [etiqueta_id(t) for t in n.get('etiquetas', [])]
     media = subir_imagen(n)
     if n.get('video'):  # vídeo de la semana: se sube a la mediateca y se inserta donde ponga {{VIDEO_URL}}
