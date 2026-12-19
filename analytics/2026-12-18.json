@@ -1,0 +1,105 @@
+{
+ "fecha": "2026-12-18",
+ "generado": "2026-12-19T10:41+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 84,
+   "sessions": 86,
+   "screenPageViews": 88
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 141,
+   "sessions": 145,
+   "screenPageViews": 149
+  },
+  "media_7_dias": {
+   "activeUsers": 171,
+   "sessions": 177,
+   "screenPageViews": 178
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 3,
+   "screenPageViews": 5
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8455,
+   "screenPageViews": 10791
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "¿Qué está pasando con tantos ciberataques en España? - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/oleada-ciberataques-espana-que-esta-pasando/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "Alfredo Timermans entra con fuerza en las quinielas para relevar a Álvarez Ustarroz - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/alfredo-timermans-entra-con-fuerza-en-las-quinielas-para-relevar-a-alvarez-ustarroz/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "El intercambiador de Príncipe Pío recupera el 23 de diciembr - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/slider/28-lineas-de-autobus-interurbano-del-suroeste-vuelven-el-23-de-diciembre-al-intercambiador-de-principe-pio/",
+   "screenPageViews": 5.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 5.0
+  },
+  {
+   "pageTitle": "Gafas de realidad virtual para recuperar la movilidad - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/gafas-de-realidad-virtual-para-recuperar-la-movilidad/",
+   "screenPageViews": 3.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 68.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 16.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 70.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 14.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
