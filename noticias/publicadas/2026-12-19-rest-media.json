@@ -1,0 +1,20 @@
+{
+ "media?include=14411,14408,14405,14402&_fields=id,source_url": [
+  {
+   "id": 14411,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-19-tendencias-reserva146.png"
+  },
+  {
+   "id": 14408,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-19-tendencias-reserva145.png"
+  },
+  {
+   "id": 14405,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-19-tendencias.png"
+  },
+  {
+   "id": 14402,
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-18-tendencias-reserva143-scaled.png"
+  }
+ ]
+}
