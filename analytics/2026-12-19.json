@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-12-19",
+ "generado": "2026-12-20T10:45+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 105,
+   "sessions": 108,
+   "screenPageViews": 104
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 241,
+   "sessions": 245,
+   "screenPageViews": 246
+  },
+  "media_7_dias": {
+   "activeUsers": 152,
+   "sessions": 157,
+   "screenPageViews": 158
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta Data10: PP y Vox suman 202 escaños - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-data10-pp-vox-202-escanos-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 2.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8457,
+   "screenPageViews": 10793
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "¿Qué está pasando con tantos ciberataques en España? - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/oleada-ciberataques-espana-que-esta-pasando/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "Arranca la operación especial de tráfico de Navidad con rete - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/arranca-la-operacion-especial-de-trafico-de-navidad-con-retenciones-en-la-a-6-y-la-m-50-a-su-paso-por-majadahonda/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Daniel Gallardo, protagonista del gol del Rayo Majadahonda a - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/daniel-gallardo-protagonista-del-gol-del-rayo-majadahonda-ante-osasuna-las-noches-de-copa-son-de-las-que-todo-futbolista-quiere-vivir/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Pozuelo de Alarcón aprueba su nueva ordenanza de mascotas, c - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/pozuelo-de-alarcon-aprueba-su-nueva-ordenanza-de-mascotas-con-un-sistema-de-adn-para-sancionar-los-excrementos-caninos/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "Pozuelo de Alarcón culmina su presupuesto de 2027 con una nu - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/pozuelo-de-alarcon-culmina-su-presupuesto-de-2027-con-una-nueva-bajada-del-ibi-y-mas-inversion-en-infraestructuras/",
+   "screenPageViews": 3.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 88.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 13.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 5.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 94.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 11.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 3,
+  "activeUsers": 1
+ }
+}
