@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-12-20",
+ "generado": "2026-12-21T12:53+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 87,
+   "sessions": 88,
+   "screenPageViews": 83
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 236,
+   "sessions": 239,
+   "screenPageViews": 234
+  },
+  "media_7_dias": {
+   "activeUsers": 130,
+   "sessions": 136,
+   "screenPageViews": 136
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 3,
+   "screenPageViews": 2
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta Winston: el PSOE cae al 24,9 % y PP y Vox suman 204 - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-winston-psoe-pp-vox-29n/",
+    "screenPageViews": 1.0,
+    "activeUsers": 2.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 2.0
+   },
+   {
+    "sessionSource": "(not set)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8459,
+   "screenPageViews": 10795
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 29.0
+  },
+  {
+   "pageTitle": "Zona Noroeste archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 7.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ayudas-boadilla/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ayudas-manutencion/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/explosion",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 79.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 5.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 3.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 83.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 4.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 1,
+  "activeUsers": 1
+ }
+}
