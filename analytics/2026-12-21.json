@@ -1,0 +1,105 @@
+{
+ "fecha": "2026-12-21",
+ "generado": "2026-12-22T12:36+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 103,
+   "sessions": 106,
+   "screenPageViews": 110
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 217,
+   "sessions": 226,
+   "screenPageViews": 229
+  },
+  "media_7_dias": {
+   "activeUsers": 114,
+   "sessions": 118,
+   "screenPageViews": 119
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8459,
+   "screenPageViews": 10795
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 38.0
+  },
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 12.0
+  },
+  {
+   "pageTitle": "Sociedad archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/sociedad/",
+   "screenPageViews": 12.0
+  },
+  {
+   "pageTitle": "I Premios Conexxia Mujer Emprendedora: las ganadoras - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/",
+   "screenPageViews": 9.0
+  },
+  {
+   "pageTitle": "Zona Noroeste archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 5.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 94.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 11.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 99.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 3.0
+  },
+  {
+   "deviceCategory": "tablet",
+   "activeUsers": 1.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
