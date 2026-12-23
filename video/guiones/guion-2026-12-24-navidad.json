@@ -1,0 +1,16 @@
+{
+ "entrada": 1.2, "pausa": 0.45, "salida": 2.6,
+ "clips": [
+  {"audio": "n00.wav", "pose": ["presenta", "neutral"], "texto": "Buenas noches. Como cada año, me dirijo a los vecinos de Majadahonda y del noroeste. El sillón me queda grande; el cariño, no."},
+  {"audio": "n01.wav", "pose": ["explica"], "texto": "Este año, más de cincuenta mil personas han leído Enpapel. Algunas, incluso hasta el final.", "dato": ["+50.000", "lectores en 2026"]},
+  {"audio": "n02.wav", "pose": ["piensa", "sorpresa", "explica"], "texto": "¿Y qué ha leído Majadahonda? Encuestas. Muchas encuestas. La de GAD3 la abrieron más de dos mil personas.", "dato": ["N.º 1", "Encuesta GAD3 del 29N"]},
+  {"audio": "n03.wav", "pose": ["encoge", "pulgar"], "texto": "Acertaron a medias: se pasaron con Vox. Pero Majadahonda cumplió: votó un 86,8 %. Eso sí que es participación.", "dato": ["86,8 %", "votó en Majadahonda"]},
+  {"audio": "n04.wav", "pose": ["sorpresa", "ojo"], "texto": "Lo más leído del pueblo: cómo saber si te tocaba mesa electoral. El miedo mueve más que el amor.", "dato": ["N.º 1", "en Majadahonda: la mesa electoral"]},
+  {"audio": "n05.wav", "pose": ["ojo", "encoge"], "texto": "Y en X, lo más compartido del año: la climatización de los polideportivos de Las Rozas. Tres veces. Vamos a nuestro ritmo.", "dato": ["3 veces", "lo más compartido en X"]},
+  {"audio": "n06.wav", "pose": ["brazos", "pulgar"], "texto": "El Rayo Majadahonda, en octavos de Copa por primera vez. En enero viene el Atlético al Cerro del Espino. Ahí es nada.", "dato": ["Octavos", "de Copa, por primera vez"]},
+  {"audio": "n07.wav", "pose": ["explica", "senala"], "texto": "Más búhos nocturnos, y en Pozuelo, ADN para las cacas de perro. Hasta la ciencia vela por nuestras aceras."},
+  {"audio": "n08.wav", "pose": ["presenta", "pulgar"], "texto": "Gracias a quienes nos leéis, nos escribís y nos corregís. En 2027, más Majadahonda y más noroeste."},
+  {"audio": "n09.wav", "pose": ["adios", "presenta"], "texto": "Feliz Navidad. Eguberri on. Bon Nadal. Boas festas. Y en la cena, discrepad con cariño."},
+  {"audio": "n10.wav", "pose": ["piensa", "67", "brazos", "adios"], "texto": "¿Y cuánto vamos a crecer en 2027? Six seven. Tremendo aura, Majadahonda. Papiro, fuera."}
+ ]
+}
