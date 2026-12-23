@@ -1,0 +1,3786 @@
+{
+ "generado": "2026-12-23",
+ "ga_total": [
+  {
+   "screenPageViews": 58549,
+   "activeUsers": 53028
+  }
+ ],
+ "ga_paginas": [
+  {
+   "pagePath": "/elecciones-29n/encuesta-gad3-sigma-dos-pp-vox-29n/",
+   "pageTitle": "Encuesta GAD3: PP y Vox suman 198 escaños a 48 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 2282,
+   "activeUsers": 2006
+  },
+  {
+   "pagePath": "/",
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 2186,
+   "activeUsers": 1719
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-pp-vox-178-29n/",
+   "pageTitle": "Encuesta SW Demoscopia: el PSOE sigue primero a 18 días - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 1049,
+   "activeUsers": 900
+  },
+  {
+   "pagePath": "/majadahonda/mesa-electoral-29n-majadahonda-sorteo/",
+   "pageTitle": "Mesa electoral 29N: cuándo sabrás si te toca en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 861,
+   "activeUsers": 703
+  },
+  {
+   "pagePath": "/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/",
+   "pageTitle": "Encuestas 2023: cuánto fallaron antes del 23J - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 686,
+   "activeUsers": 599
+  },
+  {
+   "pagePath": "/encuestas-29n/",
+   "pageTitle": "Encuestas 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 535,
+   "activeUsers": 313
+  },
+  {
+   "pagePath": "/majadahonda/alfredo-timermans-entra-con-fuerza-en-las-quinielas-para-relevar-a-alvarez-ustarroz/",
+   "pageTitle": "Alfredo Timermans entra con fuerza en las quinielas para relevar a Álvarez Ustarroz - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 491,
+   "activeUsers": 439
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-dos-puntos-pp-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE, a dos puntos del PP en el 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 366,
+   "activeUsers": 307
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sigma-dos-psoe-siete-subidas-29n/",
+   "pageTitle": "Encuesta Sigma Dos: el PSOE sube siete veces seguidas - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 337,
+   "activeUsers": 299
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-pp-vox-mayoria-29n/",
+   "pageTitle": "Encuesta 40dB: PP y Vox mantienen la mayoría para el 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 307,
+   "activeUsers": 249
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-gad3-psoe-recorta-pp-29n/",
+   "pageTitle": "Encuesta GAD3: el PSOE se acerca a 2,7 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 280,
+   "activeUsers": 247
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sw-demoscopia-pp-vox-174-29n/",
+   "pageTitle": "Encuesta SW Demoscopia: PP y Vox se quedan en 174 escaños - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 277,
+   "activeUsers": 244
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-recorta-pp-29n-2/",
+   "pageTitle": "Encuesta 40dB: el PSOE recorta y se queda a 1,3 del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 271,
+   "activeUsers": 239
+  },
+  {
+   "pagePath": "/majadahonda/que-ha-sido-de-tradiciones-peruanas-un-restaurante-en-el-que-las-raciones-y-las-discusiones-se-servian-en-tamano-familiar/",
+   "pageTitle": "¿Qué ha sido de Tradiciones Peruanas?: Un restaurante en el que las raciones y las discusiones se servían en tamaño familiar - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 266,
+   "activeUsers": 240
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-29n/",
+   "pageTitle": "Encuesta SW Demoscopia: el PSOE, primero por siete décimas - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 253,
+   "activeUsers": 237
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sigma-dos-vox-pp-mayoria-29n/",
+   "pageTitle": "Encuesta Sigma Dos: Vox sube al 19,5 % y PP y Vox suman mayoría - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 239,
+   "activeUsers": 208
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sigma-dos-psoe-peor-dato-29n/",
+   "pageTitle": "Encuesta Sigma Dos: el PSOE cae al 24,6 % a 26 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 237,
+   "activeUsers": 216
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-imop-psoe-recorta-pp-29n/",
+   "pageTitle": "Encuesta IMOP: el PSOE se acerca al PP a 37 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 224,
+   "activeUsers": 184
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-siete-decimas-pp-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE se queda a 0,7 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 214,
+   "activeUsers": 192
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sociometrica-pp-vox-203-escanos-29n/",
+   "pageTitle": "Encuesta SocioMétrica: PP y Vox suman 203 escaños - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 210,
+   "activeUsers": 183
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-imop-psoe-106-pp-126-29n/",
+   "pageTitle": "Encuesta IMOP: el PSOE baja a 106 escaños y el PP sube a 126 - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 208,
+   "activeUsers": 183
+  },
+  {
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 200,
+   "activeUsers": 152
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-ipsos-psoe-medio-punto-pp-29n/",
+   "pageTitle": "Encuesta Ipsos: el PSOE, a medio punto del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 190,
+   "activeUsers": 166
+  },
+  {
+   "pagePath": "/economia/",
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 186,
+   "activeUsers": 197
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sigma-dos-psoe-recorta-29n/",
+   "pageTitle": "Encuesta Sigma Dos: el PSOE recorta y se queda a 4,5 puntos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 184,
+   "activeUsers": 157
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-cis-psoe-ventaja-pp-29n/",
+   "pageTitle": "Encuesta CIS: el PSOE saca 11,8 puntos al PP para el 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 182,
+   "activeUsers": 160
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-pp-vox-sin-mayoria-29n/",
+   "pageTitle": "Encuesta SW Demoscopia: el PSOE sigue primero a 15 días - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 176,
+   "activeUsers": 153
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-gesop-pp-psoe-distancia-29n/",
+   "pageTitle": "Encuesta GESOP: el PP, solo 2,6 puntos por delante del PSOE - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 171,
+   "activeUsers": 156
+  },
+  {
+   "pagePath": "/economia/empresarios/el-catedratico-gabriel-garcia-becedas-el-sistema-actual-de-pensiones-no-es-sostenible/",
+   "pageTitle": "El Catedrático Gabriel García Becedas : “El sistema actual de pensiones no es sostenible” - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 169,
+   "activeUsers": 143
+  },
+  {
+   "pagePath": "/majadahonda/jaime-amaya-malapote-cb-majadahonda-real-madrid/",
+   "pageTitle": "Jaime Amaya Malapote: del CB Majadahonda al Real Madrid",
+   "screenPageViews": 156,
+   "activeUsers": 114
+  },
+  {
+   "pagePath": "/author/loreto/",
+   "pageTitle": "Loreto Ochando, autor en Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 152,
+   "activeUsers": 146
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-30-pp-vox-192-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE pasa del 30 % y PP y Vox suman 192 - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 151,
+   "activeUsers": 137
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-sondaxe-pp-psoe-ventaja-29n/",
+   "pageTitle": "Encuesta Sondaxe: el PP aventaja al PSOE en 2,3 puntos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 150,
+   "activeUsers": 135
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-target-point-pp-vox-mayoria-29n/",
+   "pageTitle": "Encuesta Target Point: PP y Vox, mayoría a 49 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 134,
+   "activeUsers": 121
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-recorta-pp-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE recorta y se queda a 2 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 133,
+   "activeUsers": 123
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-data10-pp-vox-196-escanos-29n/",
+   "pageTitle": "Encuesta Data10: PP y Vox suman 196 escaños en el 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 133,
+   "activeUsers": 121
+  },
+  {
+   "pagePath": "/anunciantes/",
+   "pageTitle": "Formulario para anunciantes - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 127,
+   "activeUsers": 129
+  },
+  {
+   "pagePath": "/elecciones-29n/papiro-encuestas-semana-18-octubre-29n/",
+   "pageTitle": "Encuestas de la semana: PP y Vox, por encima de la mayoría - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 114,
+   "activeUsers": 96
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-winston-psoe-pp-vox-29n/",
+   "pageTitle": "Encuesta Winston: el PSOE cae al 24,9 % y PP y Vox suman 204 - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 110,
+   "activeUsers": 101
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-celeste-tel-pp-vox-204-escanos-29n/",
+   "pageTitle": "Encuesta Celeste-Tel: PP y Vox suman 204 escaños - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 107,
+   "activeUsers": 93
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-vox-baja-pp-vox-191-29n/",
+   "pageTitle": "Encuesta 40dB: Vox baja a 58 escaños a 12 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 106,
+   "activeUsers": 96
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-tres-decimas-pp-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE, a tres décimas del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 103,
+   "activeUsers": 87
+  },
+  {
+   "pagePath": "/zona-noroeste/",
+   "pageTitle": "Zona Noroeste archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 99,
+   "activeUsers": 95
+  },
+  {
+   "pagePath": "/majadahonda/",
+   "pageTitle": "Majadahonda archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 95,
+   "activeUsers": 83
+  },
+  {
+   "pagePath": "/zona-noroeste/sushi-fest-las-rozas/",
+   "pageTitle": "Sushi Fest Las Rozas: fechas, horarios y restaurantes - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 94,
+   "activeUsers": 82
+  },
+  {
+   "pagePath": "/formulario-de-contacto/",
+   "pageTitle": "Formulario de Contacto - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 93,
+   "activeUsers": 80
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-data10-pp-vox-202-escanos-29n/",
+   "pageTitle": "Encuesta Data10: PP y Vox suman 202 escaños - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 86,
+   "activeUsers": 81
+  },
+  {
+   "pagePath": "/tendencias/oleada-ciberataques-espana-que-esta-pasando/",
+   "pageTitle": "¿Qué está pasando con tantos ciberataques en España? - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 82,
+   "activeUsers": 76
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-40db-psoe-nueve-decimas-pp-29n/",
+   "pageTitle": "Encuesta 40dB: el PSOE, a nueve décimas del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 81,
+   "activeUsers": 73
+  },
+  {
+   "pagePath": "/tendencias/cercanias-madrid-recomienda-buscar-transporte-alternativo-ante-la-huelga-de-maquinistas-de-este-jueves/",
+   "pageTitle": "Cercanías Madrid recomienda buscar transporte alternativo an - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 80,
+   "activeUsers": 78
+  },
+  {
+   "pagePath": "/tendencias/p-vs-np-inteligencia-artificial-consecuencias/",
+   "pageTitle": "P vs NP: cientos de IA intentan resolverlo en directo - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 77,
+   "activeUsers": 67
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-ateneo-del-dato-psoe-pp-29n/",
+   "pageTitle": "Encuesta Ateneo del Dato: PSOE a 3,5 puntos del PP - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 73,
+   "activeUsers": 63
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-winston-pp-psoe-distancia-29n/",
+   "pageTitle": "Encuesta Winston: el PSOE se acerca al PP a 32 días del 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 72,
+   "activeUsers": 66
+  },
+  {
+   "pagePath": "/sociedad/sergio-tubio-coordinador-de-la-unidad-de-intervencion-en-tentativas-de-suicidio-la-persona-que-se-suicida-no-desea-morir-sino-que-desea-dejar-de-sufrir/",
+   "pageTitle": "Sergio Tubío, coordinador de la unidad de intervención en tentativas de suicidio: “La persona que se suicida no desea morir, sino que desea dejar de sufrir” - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 69,
+   "activeUsers": 68
+  },
+  {
+   "pagePath": "/sociedad/",
+   "pageTitle": "Sociedad archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 67,
+   "activeUsers": 71
+  },
+  {
+   "pagePath": "/sociedad/no-se-trata-de-compasion-sino-de-como-te-gustaria-que-te-trataran-dr-miguel-yebra/",
+   "pageTitle": "“No se trata de compasión, sino de cómo te gustaría que te trataran”, Dr. Miguel Yebra - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 67,
+   "activeUsers": 55
+  },
+  {
+   "pagePath": "/majadahonda/directo-elecciones-29n-majadahonda-resultados/",
+   "pageTitle": "Elecciones 29N en Majadahonda: resultados en directo - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 66,
+   "activeUsers": 51
+  },
+  {
+   "pagePath": "/majadahonda/el-rayo-majadahonda-cae-en-el-ibercaja-estadio-ante-el-real-zaragoza-y-carlos-martinez-destaca-el-trabajo-defensivo/",
+   "pageTitle": "El Rayo Majadahonda cae en el Ibercaja Estadio ante el Real - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 61,
+   "activeUsers": 58
+  },
+  {
+   "pagePath": "/uncategorized/el-instituto-de-emprendimiento-avanzado-entra-en-las-camaras-hiperbaricas-en-un-nuevo-martes-del-emprendimiento/",
+   "pageTitle": "El Instituto de Emprendimiento Avanzado entra en las cámaras hiperbáricas en un nuevo Martes del Emprendimiento - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 61,
+   "activeUsers": 42
+  },
+  {
+   "pagePath": "/deportes/",
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 58,
+   "activeUsers": 47
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-hamalgama-psoe-98-vox-80-29n/",
+   "pageTitle": "Encuesta Hamalgama: PSOE 98 escaños y Vox 80 - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 58,
+   "activeUsers": 54
+  },
+  {
+   "pagePath": "/elecciones-29n/",
+   "pageTitle": "Elecciones 29N archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 55,
+   "activeUsers": 42
+  },
+  {
+   "pagePath": "/majadahonda/majadahonda-abre-el-plazo-de-inscripcion-del-programa-de-actividades-educativas-para-adultos-2024-2025/",
+   "pageTitle": "Majadahonda abre el plazo de inscripción del Programa de Actividades Educativas para Adultos 2024-2025 - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 54,
+   "activeUsers": 54
+  },
+  {
+   "pagePath": "/zona-noroeste/cdi-rozasbasket-revista-19-cinco-temporadas/",
+   "pageTitle": "CDI Rozasbasket: cinco temporadas y nueva revista del club - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 54,
+   "activeUsers": 42
+  },
+  {
+   "pagePath": "/deportes/jaime-amaya-estrella-junior-del-baloncesto-majariego/",
+   "pageTitle": "Jaime Amaya, estrella junior del baloncesto majariego - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 53,
+   "activeUsers": 52
+  },
+  {
+   "pagePath": "/zona-noroeste/el-museo-de-la-seleccion-espanola-deja-las-rozas-y-se-muda-a-un-edificio-municipal-de-moncloa/",
+   "pageTitle": "El museo de la selección española deja Las Rozas y se muda a - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 52,
+   "activeUsers": 50
+  },
+  {
+   "pagePath": "/ieavanzado-y-emprendimiento/el-icad-reunira-en-madrid-a-empresarios-deportistas-y-presidentes-de-clubes-el-proximo-mes-de-junio/",
+   "pageTitle": "El ICAD reunirá en Madrid a empresarios, deportistas y presidentes de clubes el próximo mes de junio - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 51,
+   "activeUsers": 41
+  },
+  {
+   "pagePath": "/elecciones-29n/papiro-encuestas-arranca-campana-29n/",
+   "pageTitle": "Encuestas 29N: así se han movido al arrancar la campaña - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 47,
+   "activeUsers": 42
+  },
+  {
+   "pagePath": "/slider/",
+   "pageTitle": "Slider archivos - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 45,
+   "activeUsers": 47
+  },
+  {
+   "pagePath": "/politica-privacidad/",
+   "pageTitle": "POLÍTICA DE PRIVACIDAD - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 44,
+   "activeUsers": 44
+  },
+  {
+   "pagePath": "/sociedad/livingmajadahonda/a-tempo-mucho-mas-que-una-escuela-de-musica-y-movimiento-en-majadahonda/",
+   "pageTitle": "A Tempo: mucho más que una escuela de música y movimiento en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 44,
+   "activeUsers": 43
+  },
+  {
+   "pagePath": "/aviso-legal-para-el-sitio-web/",
+   "pageTitle": "AVISO LEGAL PARA EL SITIO WEB - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 43,
+   "activeUsers": 42
+  },
+  {
+   "pagePath": "/elecciones-29n/encuesta-dym-pp-vox-mayoria-29n/",
+   "pageTitle": "Encuesta DYM: PP y Vox mantienen la mayoría para el 29N - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 43,
+   "activeUsers": 40
+  },
+  {
+   "pagePath": "/slider/stipendium-presenta-el-nuevo-modelo-de-gestoria-con-ia-en-un-nuevo-martes-del-emprendimiento/",
+   "pageTitle": "Stipendium presenta el nuevo modelo de gestoría con IA en un nuevo Martes del Emprendimiento - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 43,
+   "activeUsers": 33
+  },
+  {
+   "pagePath": "/tendencias/la-asamblea-de-madrid-aprueba-la-ley-del-suelo-lider-con-los-votos-de-pp-y-vox-y-las-criticas-de-la-oposicion-y-los-colectivos-vecinales/",
+   "pageTitle": "La Asamblea de Madrid aprueba la ley del suelo ‘LÍDER’ con l - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 43,
+   "activeUsers": 40
+  },
+  {
+   "pagePath": "/tendencias/un-informe-internacional-situa-a-la-peninsula-iberica-como-principal-foco-europeo-de-las-narcolanchas/",
+   "pageTitle": "Un informe internacional sitúa a la península ibérica como p - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 42,
+   "activeUsers": 41
+  },
+  {
+   "pagePath": "/economia/el-tribunal-supremo-sobre-la-tasa-de-basuras-el-que-contamina-paga/",
+   "pageTitle": "El Tribunal Supremo, sobre la tasa de basuras: “El que contamina, paga” - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 41,
+   "activeUsers": 27
+  },
+  {
+   "pagePath": "/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/",
+   "pageTitle": "Elfo travieso: origen, reglas e ideas de la tradición navideña - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 40,
+   "activeUsers": 36
+  },
+  {
+   "pagePath": "/economia/el-claxon-suena-en-la-gran-via-con-un-elegante-restaurante-que-ofrece-musica-en-directo/",
+   "pageTitle": "El Claxon suena en la Gran Vía con un elegante restaurante que ofrece música en directo - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 39,
+   "activeUsers": 36
+  },
+  {
+   "pagePath": "/ieavanzado-y-emprendimiento/lemon-tree-revoluciona-los-viajes-de-estudios/",
+   "pageTitle": "Lemon Tree revoluciona los viajes de estudios - Enpapel - Tu periódico en Majadahonda",
+   "screenPageViews": 39,
+   "activeUsers": 32
+  }
+ ],
+ "ga_meses": [
+  {
+   "yearMonth": "202603",
+   "screenPageViews": 13857,
+   "activeUsers": 13663
+  },
+  {
+   "yearMonth": "202610",
+   "screenPageViews": 11748,
+   "activeUsers": 10461
+  },
+  {
+   "yearMonth": "202611",
+   "screenPageViews": 11208,
+   "activeUsers": 9070
+  },
+  {
+   "yearMonth": "202606",
+   "screenPageViews": 4685,
+   "activeUsers": 4531
+  },
+  {
+   "yearMonth": "202607",
+   "screenPageViews": 4670,
+   "activeUsers": 4522
+  },
+  {
+   "yearMonth": "202602",
+   "screenPageViews": 3081,
+   "activeUsers": 2990
+  },
+  {
+   "yearMonth": "202612",
+   "screenPageViews": 3068,
+   "activeUsers": 2918
+  },
+  {
+   "yearMonth": "202608",
+   "screenPageViews": 1624,
+   "activeUsers": 1501
+  },
+  {
+   "yearMonth": "202609",
+   "screenPageViews": 1617,
+   "activeUsers": 1492
+  },
+  {
+   "yearMonth": "202604",
+   "screenPageViews": 1366,
+   "activeUsers": 1300
+  },
+  {
+   "yearMonth": "202605",
+   "screenPageViews": 931,
+   "activeUsers": 824
+  },
+  {
+   "yearMonth": "202601",
+   "screenPageViews": 694,
+   "activeUsers": 559
+  }
+ ],
+ "x_posts": [
+  {
+   "created_at": "2026-11-22T14:19:34.000Z",
+   "edit_history_tweet_ids": [
+    "2124508089768382631"
+   ],
+   "id": "2124508089768382631",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 103,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Medio punto. Es lo que separa al PP (30,3 %) del PSOE (29,8 %) en la encuesta de Ipsos para La Vanguardia. Aun así, PP y Vox sumarían 190 escaños. A 7 días del #29N 👇\n\nhttps://t.co/4rVHgkjHup #Encuestas https://t.co/Dlgr2TuPSU",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-ipsos-psoe-medio-punto-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:21.000Z",
+   "edit_history_tweet_ids": [
+    "2132393747254308947"
+   ],
+   "id": "2132393747254308947",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 20,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "⚖️ La Audiencia Nacional suspende cautelarmente el procedimiento de Cultura para instar la extinción de la Fundación Franco 👇\n\nhttps://t.co/zj9s91Ulte https://t.co/Gj7N3Py6aZ",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-audiencia-nacional-suspende-cautelarmente-el-procedimiento-de-cultura-para-instar-la-extincion-de-la-fundacion-franco/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:30.000Z",
+   "edit_history_tweet_ids": [
+    "2127820901542502659"
+   ],
+   "id": "2127820901542502659",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 28,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎾 Italia gana en Bolonia su cuarta Copa Davis seguida al vencer 2-1 a España en el dobles decisivo. Alcaraz cumplió; la Ensaladera, otra vez, se sirve con pasta 👇\n\nhttps://t.co/FQzvPQPmIu https://t.co/C9dDNr2dU0",
+   "enlace_noticia": "https://enpapel.es/tendencias/italia-conquista-en-bolonia-su-cuarta-copa-davis-consecutiva-y-espana-vuelve-a-quedarse-a-las-puertas/"
+  },
+  {
+   "created_at": "2026-11-05T19:57:17.000Z",
+   "edit_history_tweet_ids": [
+    "2118432482886590908"
+   ],
+   "id": "2118432482886590908",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 98,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "🏆 Una tienda a granel, un timbre inteligente y células madre dentales. Majadahonda reparte 12.000 € en los II Premios Majadahonda Emprende. Estos son todos los ganadores:\n\nhttps://t.co/rYtSjiUPUk https://t.co/sIVa8e5jPV",
+   "enlace_noticia": "https://enpapel.es/majadahonda/premios-majadahonda-emprende-2026-ganadores/"
+  },
+  {
+   "created_at": "2026-11-29T17:06:59.000Z",
+   "edit_history_tweet_ids": [
+    "2127086935462346833"
+   ],
+   "id": "2127086935462346833",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 404,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 A las 18:00 ha votado en Majadahonda el 76,7 %, casi 19 puntos más que en 2023 (58 %). En España, el 68 %. Y, como cada vez que sube la participación, todos los partidos están seguros de que es por ellos 👇\n\nhttps://t.co/gs56rU6ycs #29N #Majadahonda",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-03T09:00:38.000Z",
+   "edit_history_tweet_ids": [
+    "2117542457755762855"
+   ],
+   "id": "2117542457755762855",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "La Torre de los Lodones se viste de naranja la tarde del lunes 2 de noviembre por el Día Internacional del Síndrome de Dolor Regional Complejo. Torrelodones apoya así a la AESDRC.  #Torrelodones #SDRC\n\nhttps://t.co/0EoIr5iHg7 https://t.co/JJJ4JAx26h",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/la-torre-de-los-lodones-se-ilumina-de-naranja-por-los-pacientes-con-sindrome-de-dolor-regional-complejo/"
+  },
+  {
+   "created_at": "2026-12-18T19:01:04.000Z",
+   "edit_history_tweet_ids": [
+    "2134001016987091212"
+   ],
+   "id": "2134001016987091212",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Las nuevas generaciones ponen su bienestar por delante en el trabajo, y Madrid prepara una categoría de psiquiatría infantil y de la adolescencia en la sanidad pública.  #SaludMental\n\nhttps://t.co/HR8ajnjX4j https://t.co/UAsTHp9y6U",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-salud-mental-gana-peso-en-las-prioridades-laborales-de-las-nuevas-generaciones/"
+  },
+  {
+   "created_at": "2026-10-18T08:05:55.000Z",
+   "edit_history_tweet_ids": [
+    "2111730481611878425"
+   ],
+   "id": "2111730481611878425",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 139,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 Papiro te cuenta cómo han evolucionado las encuestas esta semana: siete sondeos nuevos y PP y Vox, por encima de la mayoría absoluta. ¿Puede darse la vuelta? 👇\n\nhttps://t.co/kXYh31LGWY #29N #Encuestas https://t.co/2sCJB7rHvc",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/papiro-encuestas-semana-18-octubre-29n/"
+  },
+  {
+   "created_at": "2026-12-08T06:57:11.000Z",
+   "edit_history_tweet_ids": [
+    "2130194967029289157"
+   ],
+   "id": "2130194967029289157",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 54,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 8: festivo de la Inmaculada y un belén «ninot» en Gran Plaza 2. Ninot significa muñeco en valenciano. Y no, este no se quema 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/eGpd1knSvT",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-26T21:19:44.000Z",
+   "edit_history_tweet_ids": [
+    "2126063378833519052"
+   ],
+   "id": "2126063378833519052",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 64,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🗳️ Majadahonda llega al #29N con 56.106 electores, 2.259 más que en 2023. Y uno de cada veinte vive fuera de España, la segunda proporción más alta del noroeste. Los datos del INE 👇\n\nhttps://t.co/ZXkkRDsSLw #Majadahonda https://t.co/ObBOLIyXx1",
+   "enlace_noticia": "https://enpapel.es/majadahonda/censo-electoral-majadahonda-29n-electores/"
+  },
+  {
+   "created_at": "2026-12-20T06:57:01.000Z",
+   "edit_history_tweet_ids": [
+    "2134543575861895360"
+   ],
+   "id": "2134543575861895360",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 37,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 20: musical familiar «Christmas Dreams», recomendado desde los 3 años. Mirad hora y lugar en el programa municipal antes de salir 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/nhn5iPIoHw",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-11T09:05:46.000Z",
+   "edit_history_tweet_ids": [
+    "2120442853570875652"
+   ],
+   "id": "2120442853570875652",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 588,
+    "like_count": 0,
+    "quote_count": 1,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📢 ¡Que no se pierdan! Quedan plazas en el taller gratuito sobre IA y desinformación para 3º de la ESO en la Biblioteca de Majadahonda: sesiones el 12, el 13 y el 26 de noviembre. Institutos interesados, contacto con Coloria aquí:\n\nhttps://t.co/wTmwJBve3R https://t.co/NdKWNV4oKz",
+   "enlace_noticia": "https://enpapel.es/majadahonda/taller-ia-desinformacion-3-eso-majadahonda-coloria/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:16.000Z",
+   "edit_history_tweet_ids": [
+    "2132393724059713983"
+   ],
+   "id": "2132393724059713983",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🍫 Las barritas de proteína ya mueven miles de millones: Hershey compra Built Brands por 2.800 millones de dólares. La merienda de gimnasio se ha hecho mayor 👇\n\nhttps://t.co/DdcyYcsWUw https://t.co/WVjY4TBDVe",
+   "enlace_noticia": "https://enpapel.es/tendencias/las-barritas-de-proteina-dan-el-salto-a-las-grandes-inversiones-en-estados-unidos-y-miran-ya-hacia-espana/"
+  },
+  {
+   "created_at": "2026-11-29T08:17:18.000Z",
+   "edit_history_tweet_ids": [
+    "2126953637796589783"
+   ],
+   "id": "2126953637796589783",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 78,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "✅ Las 61.033 mesas del #29N ya están constituidas y se vota desde las 9:00. Los presidentes de mesa superan la primera prueba del día; la segunda, encontrar un enchufe libre, va peor. Seguimos en directo 👇\n\nhttps://t.co/gs56rU60mU #Majadahonda",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-23T08:38:07.000Z",
+   "edit_history_tweet_ids": [
+    "2124784548751749630"
+   ],
+   "id": "2124784548751749630",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 56,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏍️ Marc Márquez, campeón del mundo de MotoGP por octava vez. Llegó a estar a 102 puntos del líder y con el brazo al 50 %: nadie había remontado tanto en la historia del Mundial.\n\nhttps://t.co/XDP92am8CX https://t.co/Ryi9kI2njH",
+   "enlace_noticia": "https://enpapel.es/tendencias/marc-marquez-se-proclama-campeon-de-motogp-por-octava-vez-tras-la-mayor-remontada-de-la-historia-del-mundial/"
+  },
+  {
+   "created_at": "2026-12-22T07:20:35.000Z",
+   "edit_history_tweet_ids": [
+    "2135274286042542502"
+   ],
+   "id": "2135274286042542502",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 16,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🌙 Más búhos para 2027: la Comunidad de Madrid refuerza un 44% los autobuses interurbanos nocturnos en diez rutas desde enero. Menos frío en la marquesina 👇\n\nhttps://t.co/Vwj4f8HehW #Madrid https://t.co/QhOVxhKfL3",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-comunidad-de-madrid-refuerza-un-44-los-autobuses-interurbanos-nocturnos-en-diez-lineas-a-partir-de-enero/"
+  },
+  {
+   "created_at": "2026-10-16T05:53:55.000Z",
+   "edit_history_tweet_ids": [
+    "2110972485894046027"
+   ],
+   "id": "2110972485894046027",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 83,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📉 La encuesta de Winston deja al PSOE en el 24,9 %, su dato más bajo en todo el panel. El PP marca el 31,3 % y Vox el 19,1 %: juntos, 204 escaños. Así queda el reparto a 44 días del #29N 👇\n\nhttps://t.co/S3CJsdjdZP #Encuestas https://t.co/Z5fODGQf1J",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-winston-psoe-pp-vox-29n/"
+  },
+  {
+   "created_at": "2026-11-02T05:53:10.000Z",
+   "edit_history_tweet_ids": [
+    "2117132892832952579"
+   ],
+   "id": "2117132892832952579",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 123,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📈 El PP gana dos escaños en la nueva encuesta de SocioMétrica: 139 con UPN, y con Vox sumaría 203. El PSOE baja a 106. Así queda el reparto a 27 días del #29N 👇\n\nhttps://t.co/WM35CYKyBj #Encuestas https://t.co/O7HgJS620y",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sociometrica-pp-vox-203-escanos-29n/"
+  },
+  {
+   "created_at": "2026-12-05T19:12:15.000Z",
+   "edit_history_tweet_ids": [
+    "2129292785442505083"
+   ],
+   "id": "2129292785442505083",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 36,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚨 URGENTE | OpenAI y Anthropic confirman que su IA ha encontrado grietas en parte del cifrado que protege internet. No es una amenaza inmediata y los candados nuevos aguantan. Te lo explicamos fácil 👇\n\nhttps://t.co/pueZylUYOC #Ciberseguridad #IA https://t.co/geSaNTUs9x",
+   "enlace_noticia": "https://enpapel.es/tendencias/openai-anthropic-ia-grietas-cifrado-internet-explicado/"
+  },
+  {
+   "created_at": "2026-11-21T21:24:13.000Z",
+   "edit_history_tweet_ids": [
+    "2124252565605114326"
+   ],
+   "id": "2124252565605114326",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 40,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏗️ 3.374 millones para Vivienda y Transportes en 2027: la Comunidad de Madrid sube un 2,5% el presupuesto, con la vivienda como prioridad y nuevas ampliaciones de Metro.\n\nhttps://t.co/bxPiT4w4as https://t.co/9ufj9YTIAM",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/la-comunidad-de-madrid-destinara-3-374-millones-a-vivienda-y-transportes-en-2027-un-25-mas/"
+  },
+  {
+   "created_at": "2026-12-18T19:13:53.000Z",
+   "edit_history_tweet_ids": [
+    "2134004240922063047"
+   ],
+   "id": "2134004240922063047",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 59,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "💜 68 proyectos, cuatro países y una conclusión: el talento emprendedor femenino viene pisando fuerte. Así fueron los I Premios Conexxia Mujer Emprendedora 🧵👇\n\nhttps://t.co/0lQs3svbNq #MujerEmprendedora #Emprendimiento https://t.co/FK2ZrixdpP",
+   "enlace_noticia": "https://enpapel.es/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/"
+  },
+  {
+   "created_at": "2026-12-18T19:13:54.000Z",
+   "edit_history_tweet_ids": [
+    "2134004245342892340"
+   ],
+   "id": "2134004245342892340",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 21,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "1/ 🔬 Innovación: TRI-Age, de María Benito Sánchez y su equipo. Un dispositivo portátil con ecografía para estimar la edad legal de menores, rápido y sin radiación. Podio con MALVA (¡pizzas de garbanzo!) y Kit2Help. https://t.co/hno5b8Bdpr",
+   "enlace_noticia": "https://enpapel.es/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/"
+  },
+  {
+   "created_at": "2026-12-18T19:13:55.000Z",
+   "edit_history_tweet_ids": [
+    "2134004250787168349"
+   ],
+   "id": "2134004250787168349",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 24,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "2/ 🌱 Sostenibilidad: rePhlow, de estudiantes de la Complutense. Un biorreactor que captura el fósforo del agua con bacterias y lo recupera para volver a usarlo. Donde otros ven un residuo, ellas ven un recurso. https://t.co/2X8c2jMjLP",
+   "enlace_noticia": "https://enpapel.es/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/"
+  },
+  {
+   "created_at": "2026-12-18T19:13:57.000Z",
+   "edit_history_tweet_ids": [
+    "2134004255321162075"
+   ],
+   "id": "2134004255321162075",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 12,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "3/ 🤝 Emprendimiento Social: Pequeños Grandes Héroes, de Laura Zaragoza. Acompaña a familias con bebés prematuros con sus ayudas y trámites, y ya reúne a más de 790 familias. Poco hay más necesario que esto. https://t.co/5EEAIiEWJg",
+   "enlace_noticia": "https://enpapel.es/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/"
+  },
+  {
+   "created_at": "2026-12-18T19:13:58.000Z",
+   "edit_history_tweet_ids": [
+    "2134004259930660938"
+   ],
+   "id": "2134004259930660938",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 5,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "4/ 🏆 Y además: Premio del Público para Conecta+https://t.co/SHmRgsUmWm, contra la soledad, y Premio Especial del Jurado para N-OncoBC, dietas personalizadas para pacientes de cáncer de mama. Enhorabuena a todas 👏 https://t.co/1vvjYLDgSN",
+   "enlace_noticia": "https://enpapel.es/tendencias/premios-conexxia-mujer-emprendedora-primera-edicion-ganadoras/"
+  },
+  {
+   "created_at": "2026-11-29T20:42:32.000Z",
+   "edit_history_tweet_ids": [
+    "2127141179934261688"
+   ],
+   "id": "2127141179934261688",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 173,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Con el 42 % escrutado: PP 31,3 %, PSOE 30 %, Vox 15,2 %. PP y Vox sumarían 182 escaños, seis por encima de la mayoría. Primeros votos en Majadahonda (2 %): PP 51 %. En 2023, a estas horas, también había mayorías que luego no salieron 👇\n\nhttps://t.co/gs56rU60mU #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-11T10:11:40.000Z",
+   "edit_history_tweet_ids": [
+    "2120459434493137262"
+   ],
+   "id": "2120459434493137262",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 22,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏀 De 9 jugadores a 212 en cinco temporadas. El CDI Rozasbasket, el club inclusivo de baloncesto de Las Rozas, lo celebra con el nº 19 de su revista: entrevistas, nuevas instalaciones, lotería solidaria y Bizum para becas.\n\nhttps://t.co/nJmMYAOomh https://t.co/JMu6tvRzu9",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/cdi-rozasbasket-revista-19-cinco-temporadas/"
+  },
+  {
+   "created_at": "2026-10-31T09:00:28.000Z",
+   "edit_history_tweet_ids": [
+    "2116455252727902456"
+   ],
+   "id": "2116455252727902456",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 51,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Manuel Alejandro del Rosario gana el XXXIII Premio de Poesía ‘Blas de Otero’ de Majadahonda con ‘El agua prometida’, elegida por unanimidad entre 176 originales.  #Majadahonda\n\nhttps://t.co/4Dwnn19diF https://t.co/KBUHOkBp5u",
+   "enlace_noticia": "https://enpapel.es/majadahonda/manuel-alejandro-del-rosario-gana-el-xxxiii-premio-de-poesia-blas-de-otero-de-majadahonda-con-el-agua-prometida/"
+  },
+  {
+   "created_at": "2026-11-29T07:02:35.000Z",
+   "edit_history_tweet_ids": [
+    "2126934834844938477"
+   ],
+   "id": "2126934834844938477",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 85,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Arranca el #29N. 56.106 majariegos llamados a votar; colegios de 9:00 a 20:00. Lo seguimos en directo, minuto a minuto. Recuerden: las promesas de campaña caducan hoy a las 20:00 👇\n\nhttps://t.co/gs56rU60mU #Majadahonda https://t.co/1zivjMl9an",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-28T11:18:03.000Z",
+   "edit_history_tweet_ids": [
+    "2126636737573089285"
+   ],
+   "id": "2126636737573089285",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 85,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🧩 Reto: entre 12 facturas, encuentra las que suman exactamente 919 €. Comprobarlo es facilísimo; encontrarlas, no. Eso es P vs NP. Juega contra el reloj en https://t.co/DkdpKek3hO y lee nuestra pieza sobre el fin del mundo (matemático) 👇\n\nhttps://t.co/8TFulk37WT #PvsNP https://t.co/3oBt6JeDDf",
+   "enlace_noticia": "https://enpapel.es/tendencias/p-vs-np-inteligencia-artificial-consecuencias/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:39.000Z",
+   "edit_history_tweet_ids": [
+    "2132400614269235238"
+   ],
+   "id": "2132400614269235238",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 50,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El Belén Municipal de Majadahonda, obra de la Escuela de Belenismo, se puede visitar en la Casa de la Cultura «Carmen Conde» hasta el 5 de enero. Plan navideño en familia.  #Majadahonda\n\nhttps://t.co/BlOPIIoBXa https://t.co/F2TjihuvJ4",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-belen-municipal-de-majadahonda-abre-sus-puertas-en-la-casa-de-la-cultura-hasta-el-5-de-enero/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:40.000Z",
+   "edit_history_tweet_ids": [
+    "2132400619876929605"
+   ],
+   "id": "2132400619876929605",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 38,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Al menos 11 muertos y más de 1.700 heridos por una cadena de explosiones en una fábrica de munición en Baric, cerca de Belgrado. El Gobierno serbio no descarta un sabotaje y la Fiscalía investiga.  #Serbia\n\nhttps://t.co/P1LFQ7ChPX https://t.co/r1iRdclAIe",
+   "enlace_noticia": "https://enpapel.es/tendencias/al-menos-11-muertos-y-mas-de-1-700-heridos-por-una-cadena-de-explosiones-en-una-fabrica-de-municion-cerca-de-belgrado/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:37.000Z",
+   "edit_history_tweet_ids": [
+    "2127840560119718350"
+   ],
+   "id": "2127840560119718350",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 23,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Las franquicias de gimnasios mueven cientos de millones en EE. UU.: una cadena supera los 300 locales y otra capta 800 millones en titulizaciones. En España, de momento, ni rastro. ¿Llegará a Majadahonda?  #LoQueViene\n\nhttps://t.co/fGvWmUJEFp https://t.co/yURssXpBaN",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-franquicia-de-gimnasios-el-modelo-que-mueve-cientos-de-millones-en-ee-uu-y-que-habra-que-seguir-de-cerca-en-espana/"
+  },
+  {
+   "created_at": "2026-11-26T12:31:01.000Z",
+   "edit_history_tweet_ids": [
+    "2125930324286738730"
+   ],
+   "id": "2125930324286738730",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 32,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📉 Majadahonda pierde población: un 0,4 % menos de vecinos en 2025, según el INE, mientras España sigue creciendo. ¿Qué está pasando? Vivienda, envejecimiento y otras claves 👇\n\nhttps://t.co/s5tvEqNmrq https://t.co/wAuVir8M97",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-registra-un-descenso-de-poblacion-del-04-en-2025-segun-los-datos-del-ine/"
+  },
+  {
+   "created_at": "2026-12-17T06:57:11.000Z",
+   "edit_history_tweet_ids": [
+    "2133456454975955110"
+   ],
+   "id": "2133456454975955110",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 37,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 17: última tarde tranquila en el mercado de la Villa de la Navidad. Mañana llega el hielo… y los nervios del fin de semana 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/Qhzh9iRLfm",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-29T21:15:43.000Z",
+   "edit_history_tweet_ids": [
+    "2127149531695308958"
+   ],
+   "id": "2127149531695308958",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 223,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ 74 % escrutado en España: PP 32,1 %, PSOE 29,3 %, Vox 15,8 %. En Majadahonda (39 %), Vox adelanta al PSOE por la plata por tres décimas. Más emoción que el Dépor–Barça 👇\n\nhttps://t.co/gs56rU60mU #29N #Majadahonda",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-07T05:52:47.000Z",
+   "edit_history_tweet_ids": [
+    "2118944735746506792"
+   ],
+   "id": "2118944735746506792",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 76,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Celeste-Tel da 204 escaños a PP y Vox: el PP saca 138 y el PSOE, 101. El mismo día, SW Demoscopia vuelve a poner primero al PSOE. Así está la media a 22 días del #29N 👇\n\nhttps://t.co/RIXnZwELF2 #Encuestas https://t.co/hUo9FmzFqg",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-celeste-tel-pp-vox-204-escanos-29n/"
+  },
+  {
+   "created_at": "2026-11-04T19:00:33.000Z",
+   "edit_history_tweet_ids": [
+    "2118055818025173169"
+   ],
+   "id": "2118055818025173169",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 84,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Bach también sabe bailar: el sábado 7 de noviembre llega a Las Rozas ‘Danzando con Bach’, con piano, violín, percusión y bailarines, del minué al swing.  #LasRozas #Música\n\nhttps://t.co/bWjpnqlWe4 https://t.co/4lL3BXMIDx",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-lleva-la-musica-de-bach-del-minue-al-swing-con-el-concierto-danzando-con-bach/"
+  },
+  {
+   "created_at": "2026-11-29T21:49:08.000Z",
+   "edit_history_tweet_ids": [
+    "2127157941518110761"
+   ],
+   "id": "2127157941518110761",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 143,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ 90 % escrutado: PP 132, PSOE 117, Vox 52. PP y Vox suman 184 escaños. Majadahonda (79 %): PP 55,5 %, Vox 17,2 %, PSOE 15,5 %. En todas las sedes ya explican por qué el resultado es bueno para ellos 👇\n\nhttps://t.co/gs56rU60mU #29N https://t.co/BKOIssZgjj",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-09T08:06:45.000Z",
+   "edit_history_tweet_ids": [
+    "2119703222965194996"
+   ],
+   "id": "2119703222965194996",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 44,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "🏊 Nadar 100 metros, salir del agua, hacer un ejercicio y volver a nadar. Las carreras de natación por estaciones, al estilo Hyrox, suman 25 ediciones en Francia y ya han saltado al mar en Marsella. ¿Llegarán a España?\n\nhttps://t.co/weynsqg8Zc https://t.co/pDsA21qTwr",
+   "enlace_noticia": "https://enpapel.es/tendencias/carreras-natacion-por-estaciones/"
+  },
+  {
+   "created_at": "2026-10-12T06:57:47.000Z",
+   "edit_history_tweet_ids": [
+    "2109539007755644990"
+   ],
+   "id": "2109539007755644990",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 90,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Dos encuestas más y la misma foto: GAD3 da a PP y Vox 198 escaños y Sigma Dos, 203. El PSOE no pasa del 26,4 % en ninguna. Así queda la media a 48 días del #29N 👇\n\nhttps://t.co/RKny5ttywJ #Encuestas https://t.co/0bYrmQd6rX",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-gad3-sigma-dos-pp-vox-29n/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:33.000Z",
+   "edit_history_tweet_ids": [
+    "2127840543686394195"
+   ],
+   "id": "2127840543686394195",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 8,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Dos vigilantes de una clínica de Médicos Sin Fronteras en Gaza han muerto en un ataque israelí. La ONG denuncia un ataque directo; el Ejército israelí los identifica como miembros de Hamás, sin aportar pruebas.  #Gaza\n\nhttps://t.co/DZhtvZGME5 https://t.co/bLbCYJo6Zr",
+   "enlace_noticia": "https://enpapel.es/tendencias/mueren-dos-vigilantes-de-medicos-sin-fronteras-en-un-ataque-israeli-junto-a-una-clinica-de-gaza/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:42.000Z",
+   "edit_history_tweet_ids": [
+    "2132400626331943228"
+   ],
+   "id": "2132400626331943228",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 49,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El museo de la selección española deja Las Rozas y se muda a un edificio municipal de Moncloa: la RFEF y el Ayuntamiento firmarían esta semana el convenio de cesión. Un antiguo edificio de papeleo, ahora con copas.\n\nhttps://t.co/ZSfkpJczty https://t.co/tvS7RlZZIY",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/el-museo-de-la-seleccion-espanola-deja-las-rozas-y-se-muda-a-un-edificio-municipal-de-moncloa/"
+  },
+  {
+   "created_at": "2026-10-24T06:01:31.000Z",
+   "edit_history_tweet_ids": [
+    "2113873502717485402"
+   ],
+   "id": "2113873502717485402",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 34,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El ‘fitness racing’ (carrera + ejercicios por estaciones) crece en EE. UU. y Francia, hasta en la piscina. En España casi no existe, pero encajaría en gimnasios y clubes del noroeste. Lo vemos en En Papel.  #LoQueViene\n\nhttps://t.co/VaD84umgn1 https://t.co/knQKZAC34p",
+   "enlace_noticia": "https://enpapel.es/tendencias/el-fitness-racing-la-carrera-con-ejercicios-por-estaciones-que-crece-en-ee-uu-y-francia-aun-no-ha-llegado-a-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-19T07:43:44.000Z",
+   "edit_history_tweet_ids": [
+    "2134192944961991060"
+   ],
+   "id": "2134192944961991060",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 139,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "⚡ «No me dio tiempo ni a pensar»: Dani Gallardo revive la noche histórica del Rayo ante Osasuna. Y ahora, el Atlético en el Cerro del Espino. Majadahonda no gana para emociones 👇\n\nhttps://t.co/XLKFMgyMWg #RayoMajadahonda #CopaDelRey @RMajadahonda https://t.co/hvCFiu28xo",
+   "enlace_noticia": "https://enpapel.es/majadahonda/daniel-gallardo-protagonista-del-gol-del-rayo-majadahonda-ante-osasuna-las-noches-de-copa-son-de-las-que-todo-futbolista-quiere-vivir/"
+  },
+  {
+   "created_at": "2026-11-29T21:31:57.000Z",
+   "edit_history_tweet_ids": [
+    "2127153616066658543"
+   ],
+   "id": "2127153616066658543",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 123,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Así vota Majadahonda (62 % escrutado): PP 55,6 %, Vox 17,1 % y PSOE 15,6 %, que cae al tercer puesto. La urna ya ha cumplido; ahora trabaja la ley D'Hondt 👇\n\nhttps://t.co/gs56rU60mU #29N #Majadahonda https://t.co/0Kow7tANf2",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-24T11:01:37.000Z",
+   "edit_history_tweet_ids": [
+    "2125183049058893851"
+   ],
+   "id": "2125183049058893851",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 86,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🔎 Sin encuestas hasta el domingo, miramos Google. El mayor pico de búsquedas del mes: Vox, tras la entrevista de Abascal en La Revuelta. El del PP llegó con el cara a cara. (Ojo: buscar no es votar) 👇\n\nhttps://t.co/82GwOJVfCp #29N https://t.co/esjcOfqNip",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/lo-que-busca-espana-partidos-google-campana-29n/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132393751624691878"
+   ],
+   "id": "2132393751624691878",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 21,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🫀 La Organización Nacional de Trasplantes sufrió el viernes un ciberataque. La donación y los trasplantes siguen en marcha gracias a su plan de contingencia 👇\n\nhttps://t.co/0N8mrVKYop https://t.co/11EnBIrElR",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-organizacion-nacional-de-trasplantes-sufre-un-ciberataque-con-la-actividad-de-donacion-y-trasplante-en-marcha-gracias-a-un-plan-de-contingencia/"
+  },
+  {
+   "created_at": "2026-11-24T10:57:36.000Z",
+   "edit_history_tweet_ids": [
+    "2125182039251210464"
+   ],
+   "id": "2125182039251210464",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 147,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚗 Marcha lenta de profesores en huelga: columnas de coches a 20 km/h por la A-6, la M-30 y otras autovías de acceso a Madrid. A las 12:00, concentración en Sol. Séptima semana de huelga indefinida.\n\nhttps://t.co/0HcHSVCTMn https://t.co/UMoQ3bnPBl",
+   "enlace_noticia": "https://enpapel.es/tendencias/una-marcha-lenta-de-profesores-en-huelga-complica-este-martes-los-accesos-a-madrid-tambien-por-la-a-6/"
+  },
+  {
+   "created_at": "2026-11-29T20:07:53.000Z",
+   "edit_history_tweet_ids": [
+    "2127132462799352078"
+   ],
+   "id": "2127132462799352078",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 299,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 SONDEO, no resultados. Sigma Dos (RTVE-FORTA): PP 129-134, PSOE 119-124, Vox 44-48. PP+Vox, 173-182: la mayoría (176) justo en medio. Otro sondeo pone primero al PSOE. Dos ganadores y ningún voto contado todavía 👇\n\nhttps://t.co/gs56rU6ycs #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-10-31T09:00:27.000Z",
+   "edit_history_tweet_ids": [
+    "2116455247451508943"
+   ],
+   "id": "2116455247451508943",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 32,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Muere a los 86 años Sir Patrick Stewart, el capitán Picard de ‘Star Trek’ y el profesor Xavier de ‘X-Men’. Su familia habla de una breve lucha contra el alzhéimer y la demencia con cuerpos de Lewy.\n\nhttps://t.co/SFBsYcHIMo https://t.co/cz3olWoDre",
+   "enlace_noticia": "https://enpapel.es/tendencias/muere-a-los-86-anos-el-actor-patrick-stewart-el-capitan-picard-de-star-trek-y-el-profesor-xavier-de-x-men/"
+  },
+  {
+   "created_at": "2026-12-22T06:57:51.000Z",
+   "edit_history_tweet_ids": [
+    "2135268562654933258"
+   ],
+   "id": "2135268562654933258",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 29,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 22: sorteo del Gordo por la mañana y llegada de Santa Claus a las 17:00. Si toca, el que trae los regalos eres tú 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/huYlibUvu6",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-22T14:21:13.000Z",
+   "edit_history_tweet_ids": [
+    "2124508504274694564"
+   ],
+   "id": "2124508504274694564",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 114,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 El PSOE encadena siete subidas seguidas en el tracking de Sigma Dos y llega al 28 %, su mejor dato de la campaña. Vox baja al 18,3 %. PP y Vox, aún con mayoría. A 7 días del #29N 👇\n\nhttps://t.co/CABEdTAiwB #Encuestas https://t.co/j15LikpJrY",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sigma-dos-psoe-siete-subidas-29n/"
+  },
+  {
+   "created_at": "2026-11-16T05:53:31.000Z",
+   "edit_history_tweet_ids": [
+    "2122206409077272939"
+   ],
+   "id": "2122206409077272939",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 90,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📈 El PSOE supera el 30 % en el tracking de 40dB y se queda a 1,2 puntos del PP. Aun así, PP y Vox mantienen 192 escaños. Así está el reparto a 13 días del #29N 👇\n\nhttps://t.co/faFfisSVlw #Encuestas https://t.co/XQC4IHDrA4",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-30-pp-vox-192-29n/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:37.000Z",
+   "edit_history_tweet_ids": [
+    "2132400609261162592"
+   ],
+   "id": "2132400609261162592",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 15,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "La Audiencia Nacional suspende de forma cautelar el trámite de Cultura para instar la extinción de la Fundación Franco, a la espera de resolver el recurso de la entidad.  #FundaciónFranco\n\nhttps://t.co/qWC4ZaQg7A https://t.co/Ms1NkqAtF7",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-audiencia-nacional-suspende-cautelarmente-el-procedimiento-de-cultura-para-instar-la-extincion-de-la-fundacion-franco/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:38.000Z",
+   "edit_history_tweet_ids": [
+    "2127840564091707731"
+   ],
+   "id": "2127840564091707731",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 25,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El coro góspel ‘Every Praise’ actúa en la Casa de la Cultura de Majadahonda dentro de la Semana de la Discapacidad 2026, con invitación a centros, asociaciones y profesionales.  #Majadahonda\n\nhttps://t.co/sgGd21moJC https://t.co/lX9eiuF9zA",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-coro-gospel-every-praise-actua-en-la-casa-de-la-cultura-de-majadahonda-dentro-de-la-semana-de-la-discapacidad/"
+  },
+  {
+   "created_at": "2026-11-26T12:31:32.000Z",
+   "edit_history_tweet_ids": [
+    "2125930453911642457"
+   ],
+   "id": "2125930453911642457",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 16,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "☄️ Cuatro años después de estrellar una nave contra un asteroide, ya sabemos qué dejó: la sonda europea Hera muestra un cráter «del tamaño de un estadio» en Dimorphos, una roca de 150 metros 👇\n\nhttps://t.co/ec07WPCx0O https://t.co/K0PZOy8g3w",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-sonda-hera-muestra-el-crater-del-tamano-de-un-estadio-que-dejo-la-mision-dart-en-el-asteroide-dimorphos/"
+  },
+  {
+   "created_at": "2026-12-16T07:39:22.000Z",
+   "edit_history_tweet_ids": [
+    "2133104683321270664"
+   ],
+   "id": "2133104683321270664",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🃏 En Hong Kong ya hay bares de cartas coleccionables con salón de socios y subastas. Estas tiendas crecen en Asia y EE. UU. y miran hacia España. Que vaya haciendo sitio la estantería 👇\n\nhttps://t.co/jbvidDk9OF #Tendencias https://t.co/0IGZKgzvIy",
+   "enlace_noticia": "https://enpapel.es/tendencias/las-tiendas-de-coleccionables-de-las-figuras-a-las-cartas-crecen-en-asia-y-ee-uu-y-miran-hacia-espana/"
+  },
+  {
+   "created_at": "2026-11-12T12:52:18.000Z",
+   "edit_history_tweet_ids": [
+    "2120862247815881095"
+   ],
+   "id": "2120862247815881095",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 82,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 La nueva entrega de SW Demoscopia deja a PP y Vox en 174 escaños, dos por debajo de la mayoría. El PSOE, primero con el 31,4 %, se sale de la media del resto. Así queda a 17 días del #29N 👇\n\nhttps://t.co/veSWcaEPey #Encuestas https://t.co/z3LRYB2rGy",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sw-demoscopia-pp-vox-174-29n/"
+  },
+  {
+   "created_at": "2026-11-01T20:13:08.000Z",
+   "edit_history_tweet_ids": [
+    "2116986923264737514"
+   ],
+   "id": "2116986923264737514",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 82,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🍣 Diez restaurantes, una bandeja de ocho piezas y el público como único jurado. The Sushi Fest llega a Las Rozas del 5 al 8 de noviembre, con entrada gratis. Horarios y participantes:\n\nhttps://t.co/fX2zr6X4mw https://t.co/LYRMKacROD",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/sushi-fest-las-rozas/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:20.000Z",
+   "edit_history_tweet_ids": [
+    "2132393741122179409"
+   ],
+   "id": "2132393741122179409",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 18,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "💶 Pozuelo facilita el pago de los impuestos municipales y mantiene en 2027 las bonificaciones para familias y otros colectivos. El recibo llega igual, pero con más facilidades 👇\n\nhttps://t.co/IJydSAnK9c #Pozuelo https://t.co/N8cwz1w41D",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/pozuelo-facilita-el-pago-de-los-impuestos-municipales-y-mantiene-las-bonificaciones-para-familias-y-otros-colectivos-en-2027/"
+  },
+  {
+   "created_at": "2026-11-17T05:51:23.000Z",
+   "edit_history_tweet_ids": [
+    "2122568261946474571"
+   ],
+   "id": "2122568261946474571",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 106,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📉 Vox cae al 17,5 % y a 58 escaños en el seguimiento de 40dB, su peor dato de la serie. Aun así, PP y Vox suman 191 y el PSOE se queda a 1,2 puntos del PP. Así está el reparto a 12 días del #29N 👇\n\nhttps://t.co/IBy6TffcwU #Encuestas https://t.co/VwPcGbfGsd",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-vox-baja-pp-vox-191-29n/"
+  },
+  {
+   "created_at": "2026-11-08T18:29:55.000Z",
+   "edit_history_tweet_ids": [
+    "2119497659484451306"
+   ],
+   "id": "2119497659484451306",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 59,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "💡 Un parche con extractos de plantas para aliviar el dolor menstrual y el síndrome premenstrual. Amanda Martín y Alba Rodríguez presentan FemPatch en el Martes del Emprendimiento del Instituto de Emprendimiento Avanzado #Emprendimiento\n\nhttps://t.co/e3NCSb4b5n https://t.co/cuGDpeD68e",
+   "enlace_noticia": "https://enpapel.es/ieavanzado-y-emprendimiento/fempatch-emprende-en-salud-femenina/"
+  },
+  {
+   "created_at": "2026-12-10T23:32:28.000Z",
+   "edit_history_tweet_ids": [
+    "2131170212783284235"
+   ],
+   "id": "2131170212783284235",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 11: tarde tranquila para visitar el Belén Municipal en la Casa de la Cultura. Y una curiosidad: «villancico» viene de «villano» 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/Y7SydpG15g",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-04T10:58:04.000Z",
+   "edit_history_tweet_ids": [
+    "2128806032277213347"
+   ],
+   "id": "2128806032277213347",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 94,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🔐 La NSA y ocho gigantes tecnológicos piden cambiar ya las «cerraduras» de internet por culpa de la IA. ¿Te afecta? Hoy, nada. Te lo explicamos fácil (y no, no tires el móvil) 👇\n\nhttps://t.co/rJoF8i6sbH #Ciberseguridad #IA https://t.co/kZmCJtnLMB",
+   "enlace_noticia": "https://enpapel.es/tendencias/ia-nsa-tecnologicas-cifrado-poscuantico-explicado/"
+  },
+  {
+   "created_at": "2026-11-29T20:26:16.000Z",
+   "edit_history_tweet_ids": [
+    "2127137085068873794"
+   ],
+   "id": "2127137085068873794",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 151,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Con el 23 % escrutado, el PP adelanta al PSOE por dos décimas (30,5 % y 30,3 %). PP y Vox sumarían 175 escaños: a uno de la mayoría. La distancia exacta entre el champán y el «hay que ser prudentes» 👇\n\nhttps://t.co/gs56rU60mU #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-08T05:53:03.000Z",
+   "edit_history_tweet_ids": [
+    "2119307191626973275"
+   ],
+   "id": "2119307191626973275",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 119,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📉 El PSOE pierde 7 escaños en la nueva encuesta de IMOP: 106, frente a 126 del PP. Con Vox (70), PP y Vox sumarían 196. Así queda el reparto a 21 días del #29N 👇\n\nhttps://t.co/ygfU1xv0fi #Encuestas https://t.co/NBZfLCJPOY",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-imop-psoe-106-pp-126-29n/"
+  },
+  {
+   "created_at": "2026-10-24T07:34:15.000Z",
+   "edit_history_tweet_ids": [
+    "2113896838944444737"
+   ],
+   "id": "2113896838944444737",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 61,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Este sábado, de 12 a 14 h, ‘The Jazz on Five’ recorre Gran Vía, Mercadillo, Plaza de Colón y Monte del Pilar dentro del III Festival ‘Marching Bands’ de Majadahonda. Toca salir a buscar la música.  #Majadahonda\n\nhttps://t.co/fFjNNMRVUX https://t.co/7DsQ9kO5pI",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-recibe-a-the-jazz-on-five-en-una-nueva-jornada-del-iii-festival-marching-bands/"
+  },
+  {
+   "created_at": "2026-11-14T10:48:30.000Z",
+   "edit_history_tweet_ids": [
+    "2121555868214821098"
+   ],
+   "id": "2121555868214821098",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 81,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🍢 Último finde de la Ruta de la Tapa en #LasRozas: 27 locales, tapa + bebida a 4,90 € hasta el domingo\n💃 Madrid Zumba Fest hoy en La Marazuela\n🏍️ Las Rozas Freestyle, hoy a las 19:00 en el Multiusos\n\nHorarios, precios y locales 👇\n\nhttps://t.co/c2ep5B3H1O https://t.co/RilX1UcqCf",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/planes-fin-de-semana-las-rozas-ruta-tapa-zumba-fest-freestyle/"
+  },
+  {
+   "created_at": "2026-11-29T22:22:24.000Z",
+   "edit_history_tweet_ids": [
+    "2127166314091520060"
+   ],
+   "id": "2127166314091520060",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 249,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🗳️ Recta final. España (97 %): PP 133, PSOE 115, Vox 52. Majadahonda (95 %): PP 56 %, Vox 17,2 %, PSOE 14,9 %. Las últimas mesas son como el último invitado de una boda: tardan, pero ya no cambian nada 👇\n\nhttps://t.co/gs56rU6ycs #29N https://t.co/jIPYNNkL93",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-12-09T18:25:20.000Z",
+   "edit_history_tweet_ids": [
+    "2130730531574755382"
+   ],
+   "id": "2130730531574755382",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 49,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚔 Majadahonda refuerza la seguridad en Navidad: patrullas de paisano, drones y controles de alcohol hasta Reyes. En la Cabalgata, más de 70 efectivos. Si hay cena de empresa, que conduzca otro 👇\n\nhttps://t.co/J8pIqxX2Ma #Majadahonda #Navidad https://t.co/xgix7JfX0H",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-plan-seguridad-navidad-2026-cabalgata-reyes/"
+  },
+  {
+   "created_at": "2026-11-23T05:53:42.000Z",
+   "edit_history_tweet_ids": [
+    "2124743172571975986"
+   ],
+   "id": "2124743172571975986",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 119,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 La última encuesta de 40dB antes de la veda deja al PSOE a nueve décimas del PP: 31,8 % frente a 30,9 %. Aun así, PP y Vox sumarían 187 escaños. Así queda el reparto a seis días del #29N 👇\n\nhttps://t.co/zXFuTgEyOK #Encuestas https://t.co/Fsya2NaNKi",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-nueve-decimas-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:28.000Z",
+   "edit_history_tweet_ids": [
+    "2132393775758750006"
+   ],
+   "id": "2132393775758750006",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 76,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "🎬 Los Cines Zoco cumplen 13 años: el cine que salvaron los vecinos lo celebró anoche con jazz de Oscar y cóctel navideño, y estrena butacas en sus cuatro salas 👇\n\nhttps://t.co/8Tco5tem3B #Majadahonda @cineszoco https://t.co/LkGDYFfzfy",
+   "enlace_noticia": "https://enpapel.es/majadahonda/cines-zoco-majadahonda-xiii-aniversario-concierto-jazz/"
+  },
+  {
+   "created_at": "2026-11-05T19:00:35.000Z",
+   "edit_history_tweet_ids": [
+    "2118418213385953377"
+   ],
+   "id": "2118418213385953377",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 44,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Cortar, aliñar y al horno: El Comidista propone verduras de otoño asadas con queso feta, con una bandeja que da para varias comidas. Ideal para organizar la semana.  #recetas\n\nhttps://t.co/UN4muVFM0X https://t.co/AQjMpouc3M",
+   "enlace_noticia": "https://enpapel.es/tendencias/verduras-de-otono-asadas-con-queso-feta-una-bandeja-en-el-horno-que-da-para-varias-comidas/"
+  },
+  {
+   "created_at": "2026-11-22T08:11:26.000Z",
+   "edit_history_tweet_ids": [
+    "2124415444568203612"
+   ],
+   "id": "2124415444568203612",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 98,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "🚀 Unas finanzas para jóvenes que enseñan a ahorrar e invertir y un estudio de arte y decoración a medida: los dos proyectos de alumnos de ESIC que pasaron por el Martes del Emprendimiento en INNPAR (Pozuelo).\n\nhttps://t.co/gqDicfFbXj https://t.co/cpdoLsFdaZ",
+   "enlace_noticia": "https://enpapel.es/ieavanzado-y-emprendimiento/el-instituto-del-emprendimiento-avanzado-acoge-una-nueva-sesion-del-master-de-la-vida-en-innpar/"
+  },
+  {
+   "created_at": "2026-11-19T05:50:53.000Z",
+   "edit_history_tweet_ids": [
+    "2123292909718167570"
+   ],
+   "id": "2123292909718167570",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 97,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 El PSOE se queda a dos puntos del PP en la encuesta de 40dB: 32,4 % frente a 30,4 %. Aun así, PP y Vox sumarían 192 escaños. Así está la carrera a 10 días del #29N 👇\n\nhttps://t.co/zfhi4Hqa0H #Encuestas https://t.co/UziuGvH79R",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-dos-puntos-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:34.000Z",
+   "edit_history_tweet_ids": [
+    "2127820916063154390"
+   ],
+   "id": "2127820916063154390",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 56,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Resumen del 29N: PP 132 escaños, PSOE 116 y Vox 52; PP y Vox suman mayoría. Majadahonda votó con un 86 % de participación. Ahora empieza la parte larga: las negociaciones 👇\n\nhttps://t.co/Tbwc8D3YVM #29N #Majadahonda https://t.co/zRFKz2RtTP",
+   "enlace_noticia": "https://enpapel.es/majadahonda/espana-gira-a-la-derecha-el-pp-podra-gobernar-con-vox-y-majadahonda-vota-con-una-participacion-del-86/"
+  },
+  {
+   "created_at": "2026-10-27T05:53:46.000Z",
+   "edit_history_tweet_ids": [
+    "2114958714922795232"
+   ],
+   "id": "2114958714922795232",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 86,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📉 El PP baja y el PSOE sube en las tres encuestas nuevas del día. Sigma Dos deja la distancia en 4,5 puntos: PP 30,6 %, PSOE 26,1 %, Vox 19,9 %. PP y Vox seguirían sumando mayoría a 33 días del #29N 👇\n\nhttps://t.co/qDel0zKikf #Encuestas https://t.co/0jTdZ6jXyj",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sigma-dos-psoe-recorta-29n/"
+  },
+  {
+   "created_at": "2026-11-29T13:07:35.000Z",
+   "edit_history_tweet_ids": [
+    "2127026689691799597"
+   ],
+   "id": "2127026689691799597",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 219,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 A las 14:00 ha votado en Majadahonda el 49,8 %, siete puntos más que en 2023 (42,6 %), con la mitad de las mesas aún por contar. Ya hay cuatro partidos convencidos de que la alta participación les favorece 👇\n\nhttps://t.co/gs56rU6ycs #29N #Majadahonda",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:28.000Z",
+   "edit_history_tweet_ids": [
+    "2127820892717662409"
+   ],
+   "id": "2127820892717662409",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 38,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "💃 Lucía «la Bronce», ganadora del Desplante 2026 en La Unión, bailó en el XXVI Festival Flamenco de Majadahonda. Tarantas en el noroeste: más arte que en un pleno municipal 👇\n\nhttps://t.co/KyBzDXWiMF #Majadahonda https://t.co/fImNcE6B2V",
+   "enlace_noticia": "https://enpapel.es/majadahonda/lucia-la-bronce-ganadora-del-desplante-2026-baila-en-el-xxvi-festival-flamenco-de-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-10T06:57:10.000Z",
+   "edit_history_tweet_ids": [
+    "2130919736972071241"
+   ],
+   "id": "2130919736972071241",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 37,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 10: el Belén Municipal abre hoy a las 18:00 en la Casa de la Cultura, con chocolate y roscón. Al que le toque el haba, paga 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/9j6QfXLFNy",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-18T10:14:16.000Z",
+   "edit_history_tweet_ids": [
+    "2122996803801157635"
+   ],
+   "id": "2122996803801157635",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 58,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "💡 Cerca de 250 alumnos de 6º de Primaria de seis colegios de #Majadahonda se convirtieron en emprendedores por un día en el II hackaton junior. Su reto: reinventar un parque para todas las edades 🌳\n\nhttps://t.co/RzDXO4LKtl https://t.co/GEMZusP71V",
+   "enlace_noticia": "https://enpapel.es/majadahonda/hackaton-junior-majadahonda-2026/"
+  },
+  {
+   "created_at": "2026-10-19T14:02:44.000Z",
+   "edit_history_tweet_ids": [
+    "2112182667106295841"
+   ],
+   "id": "2112182667106295841",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 131,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 Vox llega al 19,5 % en la nueva encuesta de Sigma Dos y PP y Vox sumarían entre 197 y 205 escaños. El PSOE se queda en el 25,3 %. Así está el reparto a 41 días del #29N 👇\n\nhttps://t.co/1vWmAUvCRt #Encuestas https://t.co/jGoB3mntd5",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sigma-dos-vox-pp-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-12-16T09:00:56.000Z",
+   "edit_history_tweet_ids": [
+    "2133125212472562098"
+   ],
+   "id": "2133125212472562098",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 33,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Cartas, figuras y juguetes de diseño: las tiendas de coleccionables triunfan en Hong Kong y EE. UU. y España las mira de reojo. ¿Llegarán a Majadahonda? Todo llega, aunque tarde.  #LoQueViene\n\nhttps://t.co/r49Ift22gX https://t.co/MiN7o5w4lv",
+   "enlace_noticia": "https://enpapel.es/tendencias/las-tiendas-de-coleccionables-de-las-figuras-a-las-cartas-crecen-en-asia-y-ee-uu-y-miran-hacia-espana/"
+  },
+  {
+   "created_at": "2026-12-21T06:57:18.000Z",
+   "edit_history_tweet_ids": [
+    "2134906037345890487"
+   ],
+   "id": "2134906037345890487",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 43,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 21: llega el invierno y se celebra patinando en los Jardinillos. Guantes obligatorios, dignidad opcional ⛸️👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/Xx5Mu0KvgF",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-10-28T12:58:22.000Z",
+   "edit_history_tweet_ids": [
+    "2115427958600990824"
+   ],
+   "id": "2115427958600990824",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 97,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 El PSOE recorta: la encuesta de Winston lo deja a 2,3 puntos del PP y le suma 13 escaños en un mes. Aun así, PP y Vox llegarían a 191. Así queda el reparto a 32 días del #29N 👇\n\nhttps://t.co/ADZ2MkHIma #Encuestas https://t.co/ecbF7VXWiZ",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-winston-pp-psoe-distancia-29n/"
+  },
+  {
+   "created_at": "2026-11-29T21:00:31.000Z",
+   "edit_history_tweet_ids": [
+    "2127145708369444887"
+   ],
+   "id": "2127145708369444887",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 111,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ 61 % escrutado: PP 31,8 %, PSOE 29,6 %, Vox 15,6 %. PP+Vox, 183 escaños. Majadahonda (16 %) vota casi calcado a 2023: PP 54,8 %. Tres años de campaña para mover un par de puntos 👇\n\nhttps://t.co/gs56rU6ycs #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-13T05:51:53.000Z",
+   "edit_history_tweet_ids": [
+    "2121118836501942416"
+   ],
+   "id": "2121118836501942416",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 65,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "🗳️ El CIS va por libre: da ganador al PSOE con el 33,3 % y deja a PP y Vox entre 155 y 171 escaños, sin mayoría. La media de las demás encuestas le da al PP casi seis puntos más. Así queda a 16 días del #29N 👇\n\nhttps://t.co/uQ4dZelsjY #Encuestas https://t.co/KpDQwNoW8R",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-cis-psoe-gana-pp-vox-sin-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-11-22T14:20:27.000Z",
+   "edit_history_tweet_ids": [
+    "2124508313262112991"
+   ],
+   "id": "2124508313262112991",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 100,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Hamalgama va a contracorriente: el PSOE baja a 98 escaños y Vox sube a 80. PP y Vox sumarían 210, la mayoría más amplia de estos días. A 7 días del #29N 👇\n\nhttps://t.co/9BZg1b0CFt #Encuestas https://t.co/hsddIu91U0",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-hamalgama-psoe-98-vox-80-29n/"
+  },
+  {
+   "created_at": "2026-10-30T07:10:26.000Z",
+   "edit_history_tweet_ids": [
+    "2116065172850700316"
+   ],
+   "id": "2116065172850700316",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 57,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Cercanías Madrid recomienda buscar transporte alternativo este jueves por la huelga de maquinistas: circulará entre el 75 % y el 50 % de los trenes según la franja horaria. Salir con margen será la clave.  #Cercanías\n\nhttps://t.co/veL9vkEVea https://t.co/GvQItuQ69N",
+   "enlace_noticia": "https://enpapel.es/tendencias/cercanias-madrid-recomienda-buscar-transporte-alternativo-ante-la-huelga-de-maquinistas-de-este-jueves/"
+  },
+  {
+   "created_at": "2026-12-03T07:52:59.000Z",
+   "edit_history_tweet_ids": [
+    "2128397067886149970"
+   ],
+   "id": "2128397067886149970",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🎄 Las Rozas estrena en La Marazuela un calendario de Adviento de seis metros: 24 ventanas que abren los escolares hasta Nochebuena. Este no se puede abrir entero el día 1 👇\n\nhttps://t.co/Hbl8khxKky #LasRozas https://t.co/rY58Y2LGib",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-arranca-el-adviento-con-un-gran-calendario-de-seis-metros-en-la-marazuela/"
+  },
+  {
+   "created_at": "2026-11-26T12:28:57.000Z",
+   "edit_history_tweet_ids": [
+    "2125929803131822449"
+   ],
+   "id": "2125929803131822449",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 31,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🔎 Lo que busca España (2): la vivienda es el tema que más se busca en Google en campaña, con su máximo el martes. La inmigración ha duplicado su interés desde que arrancó la campaña. (Buscar no es votar) 👇\n\nhttps://t.co/odeNgpZX5j #29N https://t.co/Ib8inVXp3y",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/lo-que-busca-espana-temas-vivienda-inmigracion-google-29n/"
+  },
+  {
+   "created_at": "2026-11-22T05:53:04.000Z",
+   "edit_history_tweet_ids": [
+    "2124380624181960897"
+   ],
+   "id": "2124380624181960897",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 131,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 El PSOE se queda a tres décimas del PP en el tracking de 40dB, la distancia más corta de su serie. Aun así, PP y Vox sumarían 185 escaños. Así está el reparto a 7 días del #29N 👇\n\nhttps://t.co/gP7YpsV6IL #Encuestas https://t.co/AG8vqiuZQa",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-tres-decimas-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:25.000Z",
+   "edit_history_tweet_ids": [
+    "2127820882278043766"
+   ],
+   "id": "2127820882278043766",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 48,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎶 El coro góspel ‘Every Praise’ actúa en la Casa de la Cultura dentro de la Semana de la Discapacidad, que también trae perros guía, drones, teatro y cine. Programa monótono, no es 👇\n\nhttps://t.co/j5WqNq12Q3 #Majadahonda https://t.co/ftomMq1uca",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-coro-gospel-every-praise-actua-en-la-casa-de-la-cultura-de-majadahonda-dentro-de-la-semana-de-la-discapacidad/"
+  },
+  {
+   "created_at": "2026-11-07T09:00:36.000Z",
+   "edit_history_tweet_ids": [
+    "2118992001266049414"
+   ],
+   "id": "2118992001266049414",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 37,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Brunete cierra el XX Certamen de cortometrajes ‘Visualia’ con una gala de premios y la proyección de los mejores cortos: sábado 14 de noviembre, 20:00 h, Centro Cultural Aniceto Marinas. Entrada libre hasta completar aforo.  #Brunete\n\nhttps://t.co/DuBsdBXYJG https://t.co/c5zzULXf57",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/brunete-clausura-el-xx-certamen-de-cortometrajes-visualia-con-una-gala-de-premios-y-proyeccion-de-los-mejores-cortos/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:27.000Z",
+   "edit_history_tweet_ids": [
+    "2132393772176818482"
+   ],
+   "id": "2132393772176818482",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 56,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "⚽ El Museo de la Selección Española deja Las Rozas y se muda a un edificio municipal de Moncloa. Las copas hacen las maletas 👇\n\nhttps://t.co/JdUvghVlwj #LasRozas https://t.co/PZGYlKt7o5",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/el-museo-de-la-seleccion-espanola-deja-las-rozas-y-se-muda-a-un-edificio-municipal-de-moncloa/"
+  },
+  {
+   "created_at": "2026-10-23T14:04:18.000Z",
+   "edit_history_tweet_ids": [
+    "2113632611038032115"
+   ],
+   "id": "2113632611038032115",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 66,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "Majadahonda tendrá skatepark y pumptrack: la Junta de Gobierno aprueba el proyecto, de 438.967 euros, junto a la avenida Rey Juan Carlos I. Obras previstas: seis meses. Los bancos de la ciudad respiran aliviados.  #Majadahonda\n\nhttps://t.co/jPB9nfjgeO https://t.co/aeJoahIdBW",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-aprueba-un-skatepark-y-un-pumptrack-de-438-967-euros-en-una-parcela-municipal-junto-a-la-avenida-rey-juan-carlos-i/"
+  },
+  {
+   "created_at": "2026-11-07T09:00:35.000Z",
+   "edit_history_tweet_ids": [
+    "2118991996090302558"
+   ],
+   "id": "2118991996090302558",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 109,
+    "like_count": 0,
+    "quote_count": 1,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "text": "Moralzarzal celebra el 19 de noviembre la XLI Jornada de Consumo: ‘El Consumidor responsable, reduce, reutiliza y recicla’. Centro Cultural, de 12:00 a 14:00 h. Las tres erres, a examen.  #Moralzarzal\n\nhttps://t.co/I2RpMM8LZM https://t.co/P8guQ0fuDj",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/moralzarzal-celebra-la-xli-jornada-de-consumo-dedicada-a-reducir-reutilizar-y-reciclar/"
+  },
+  {
+   "created_at": "2026-12-11T09:26:33.000Z",
+   "edit_history_tweet_ids": [
+    "2131319718627901778"
+   ],
+   "id": "2131319718627901778",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 58,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🅿️ Majadahonda regala 30 minutos extra en la zona azul hasta el 11 de enero, sin trámites: se aplica solo en el tique. Ahora la excusa para no ir de compras al centro tendrá que ser otra 👇\n\nhttps://t.co/2PFrsbsftE #Majadahonda https://t.co/34urAiP7yz",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-regala-30-minutos-de-aparcamiento-en-la-zona-azul-hasta-el-11-de-enero/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:17.000Z",
+   "edit_history_tweet_ids": [
+    "2132393728375767104"
+   ],
+   "id": "2132393728375767104",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 20,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🔭 La NASA enseña las primeras imágenes del telescopio Nancy Grace Roman: una panorámica de la nebulosa de Carina con 2,5 millones de estrellas. Y nosotros sin encontrar las llaves 👇\n\nhttps://t.co/KsU7JT6BKm https://t.co/QG4oxILjGT",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-nasa-presenta-las-primeras-imagenes-del-telescopio-nancy-grace-roman-con-una-panoramica-de-la-nebulosa-de-carina/"
+  },
+  {
+   "created_at": "2026-12-14T20:11:02.000Z",
+   "edit_history_tweet_ids": [
+    "2132569072160358444"
+   ],
+   "id": "2132569072160358444",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 144,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🚓 La Policía Local de Las Rozas abre sus puertas a los escolares el 30 de diciembre: karts, drones, galería de tiro y talleres. Plan de vacaciones con sirena incluida. Solicitudes, hasta el 20 👇\n\nhttps://t.co/VkA6FujOYO #LasRozas https://t.co/3crKM9RHBm",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/campus-puertas-abiertas-policia-local-las-rozas-30-diciembre/"
+  },
+  {
+   "created_at": "2026-12-19T07:43:45.000Z",
+   "edit_history_tweet_ids": [
+    "2134192951559586093"
+   ],
+   "id": "2134192951559586093",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 35,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "💶 Pozuelo cierra su presupuesto de 2027 con una nueva bajada del IBI y más inversión. Una buena noticia que llega, eso sí, antes que la letra pequeña 👇\n\nhttps://t.co/2em3uc6val #Pozuelo https://t.co/szBXQppJxY",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/pozuelo-de-alarcon-culmina-su-presupuesto-de-2027-con-una-nueva-bajada-del-ibi-y-mas-inversion-en-infraestructuras/"
+  },
+  {
+   "created_at": "2026-10-13T05:52:00.000Z",
+   "edit_history_tweet_ids": [
+    "2109884841689030947"
+   ],
+   "id": "2109884841689030947",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 139,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 La encuesta de GESOP es la que menos ventaja da al PP: 28,7 %, solo 2,6 puntos por encima del PSOE. Aun así, PP y Vox sumarían entre 189 y 197 escaños. Así queda a 47 días del #29N 👇\n\nhttps://t.co/t7gTLBem6I #Encuestas https://t.co/Qy5dYTsWct",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-gesop-pp-psoe-distancia-29n/"
+  },
+  {
+   "created_at": "2026-11-19T08:19:56.000Z",
+   "edit_history_tweet_ids": [
+    "2123330419047248234"
+   ],
+   "id": "2123330419047248234",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 29,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚕 El taxi en Madrid subirá un 4,83 % a partir del 1 de enero de 2027. La tarifa fija entre el aeropuerto de Barajas y el interior de la M-30 quedará en 34 euros\n\nhttps://t.co/sjy0EeTDDr https://t.co/oSWBrWwJRX",
+   "enlace_noticia": "https://enpapel.es/tendencias/las-tarifas-del-taxi-en-madrid-subiran-un-483-a-partir-del-1-de-enero-de-2027/"
+  },
+  {
+   "created_at": "2026-11-03T09:00:35.000Z",
+   "edit_history_tweet_ids": [
+    "2117542443516080145"
+   ],
+   "id": "2117542443516080145",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 51,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El ‘gimnasio longevidad’ asoma en EE. UU.: fuerza, movilidad y prevención para envejecer bien, a precio asequible. En España casi no existe, pero habrá que ver si llega a Majadahonda.  #LoQueViene\n\nhttps://t.co/ImLTcKLXZU https://t.co/3WbncTdJm4",
+   "enlace_noticia": "https://enpapel.es/tendencias/el-gimnasio-longevidad-la-idea-de-entrenar-hoy-para-llegar-bien-a-manana-asoma-en-estados-unidos/"
+  },
+  {
+   "created_at": "2026-10-10T21:58:04.000Z",
+   "edit_history_tweet_ids": [
+    "2109040795692957972"
+   ],
+   "id": "2109040795692957972",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 269,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 Encuesta 40dB para El País/SER: PP 31,9 % · PSOE 28,1 % · Vox 18,9 %. PP y Vox seguirían sumando mayoría absoluta a 50 días del #29N.\n\nhttps://t.co/BlvAVIYXyJ #Encuestas https://t.co/o486QfPONd",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-pp-vox-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-12-02T20:01:59.000Z",
+   "edit_history_tweet_ids": [
+    "2128218137665396739"
+   ],
+   "id": "2128218137665396739",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 55,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🐾 Muere ‘Uraclio’, el único lince ibérico asentado en la Comunidad de Madrid: apareció ahogado en una balsa de un campo de golf de Villalbilla. Había llegado solo desde Guadalajara 👇\n\nhttps://t.co/Gv5Sl1XeL7 https://t.co/uMLckWDbJT",
+   "enlace_noticia": "https://enpapel.es/tendencias/muere-uraclio-el-unico-lince-asentado-en-la-comunidad-de-madrid-ahogado-en-una-balsa-de-un-campo-de-golf-de-villalbilla/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132393754640470454"
+   ],
+   "id": "2132393754640470454",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 584,
+    "like_count": 2,
+    "quote_count": 1,
+    "reply_count": 2,
+    "retweet_count": 2
+   },
+   "text": "🏀 Las Rozas empieza a climatizar sus polideportivos con 4,4 millones de inversión. Adiós a entrenar en modo sauna en julio y en modo nevera en enero 👇\n\nhttps://t.co/YoAsRP1XjV #LasRozas https://t.co/5yjnpVMV86",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-inicia-las-obras-de-climatizacion-de-sus-polideportivos-con-una-inversion-total-de-44-millones/"
+  },
+  {
+   "created_at": "2026-12-18T19:01:06.000Z",
+   "edit_history_tweet_ids": [
+    "2134001021726732618"
+   ],
+   "id": "2134001021726732618",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 43,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Príncipe Pío recupera el 23 de diciembre la conexión directa de 28 líneas de autobús interurbano gracias a la reapertura del túnel de la A-5. Revisa si la tuya es una de ellas.  #Transporte\n\nhttps://t.co/PUteDSI9fF https://t.co/KOtCOzuODM",
+   "enlace_noticia": "https://enpapel.es/slider/28-lineas-de-autobus-interurbano-del-suroeste-vuelven-el-23-de-diciembre-al-intercambiador-de-principe-pio/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:18.000Z",
+   "edit_history_tweet_ids": [
+    "2132393731697627271"
+   ],
+   "id": "2132393731697627271",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 21,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📖 El poeta Bretones presentó en Majadahonda ‘Otra vez la poesía’, su primer libro en veinte años. Hay silencios que merecen la pena 👇\n\nhttps://t.co/Kv08bJtDs6 #Majadahonda https://t.co/I9C9zh1Fmc",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-poeta-bretones-presento-en-majadahonda-otra-vez-la-poesia-su-regreso-tras-veinte-anos-de-silencio/"
+  },
+  {
+   "created_at": "2026-12-15T02:42:46.000Z",
+   "edit_history_tweet_ids": [
+    "2132667655823986897"
+   ],
+   "id": "2132667655823986897",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 52,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 15: migas solidarias hoy de 11:00 a 14:00 en la Plaza Mayor, a beneficio de familias que lo necesitan. Comer bien y ayudar 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/sS7lkMIpZm",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-14T05:51:27.000Z",
+   "edit_history_tweet_ids": [
+    "2121481114594226216"
+   ],
+   "id": "2121481114594226216",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 92,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 SW Demoscopia vuelve a ir a contracorriente: PSOE 31,6 %, PP 28,5 % y Vox 17,1 %. PP y Vox se quedarían en 173 escaños, tres por debajo de la mayoría. La media de encuestas les da 197. A 15 días del #29N 👇\n\nhttps://t.co/P7uJCEbqiy #Encuestas https://t.co/UexSc83cXq",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-pp-vox-sin-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-11-21T21:24:39.000Z",
+   "edit_history_tweet_ids": [
+    "2124252678662619368"
+   ],
+   "id": "2124252678662619368",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 83,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🔐 Si tienes cuenta en Renfe, cambia la contraseña ya. La compañía avisa de que el ciberataque de septiembre pudo exponer también DNI o NIE e historial de viajes.\n\nhttps://t.co/FYzZBSAquz https://t.co/698wfOw1op",
+   "enlace_noticia": "https://enpapel.es/tendencias/renfe-pide-a-sus-clientes-que-cambien-cuanto-antes-la-contrasena-tras-el-ciberataque-de-septiembre/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:34.000Z",
+   "edit_history_tweet_ids": [
+    "2127840549378073085"
+   ],
+   "id": "2127840549378073085",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 72,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Italia gana su cuarta Copa Davis seguida en Bolonia: 2-1 a España, con el dobles decidiendo otra vez. Alcaraz y Granollers cayeron ante Musetti y Vavassori (6-2, 7-5).  #CopaDavis\n\nhttps://t.co/FQzvPQPUy2 https://t.co/t70mVtnaQp",
+   "enlace_noticia": "https://enpapel.es/tendencias/italia-conquista-en-bolonia-su-cuarta-copa-davis-consecutiva-y-espana-vuelve-a-quedarse-a-las-puertas/"
+  },
+  {
+   "created_at": "2026-11-27T19:00:51.000Z",
+   "edit_history_tweet_ids": [
+    "2126390813705781557"
+   ],
+   "id": "2126390813705781557",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 43,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Más de 130 personalidades de la cultura, de Almodóvar a Rosa Montero, firman un manifiesto de apoyo al profesorado madrileño en huelga. Se presenta este jueves a las 18:00 en la sede de CC.OO., en Lope de Vega 38.  #HuelgaEducativa\n\nhttps://t.co/mcvHINPvje https://t.co/FgmyeLcWr8",
+   "enlace_noticia": "https://enpapel.es/tendencias/mas-de-130-personalidades-de-la-cultura-firman-un-manifiesto-de-apoyo-al-profesorado-madrileno-en-huelga/"
+  },
+  {
+   "created_at": "2026-12-03T09:00:58.000Z",
+   "edit_history_tweet_ids": [
+    "2128414176380952809"
+   ],
+   "id": "2128414176380952809",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 48,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Muere 'Uraclio', el único lince asentado en la Comunidad de Madrid, ahogado en una balsa de un campo de golf de Villalbilla. La Guardia Civil investiga y los conservacionistas reclaman más seguridad en las balsas.  #lince\n\nhttps://t.co/Gv5Sl1XeL7 https://t.co/iIb97tRKUL",
+   "enlace_noticia": "https://enpapel.es/tendencias/muere-uraclio-el-unico-lince-asentado-en-la-comunidad-de-madrid-ahogado-en-una-balsa-de-un-campo-de-golf-de-villalbilla/"
+  },
+  {
+   "created_at": "2026-11-29T22:55:18.000Z",
+   "edit_history_tweet_ids": [
+    "2127174594234585158"
+   ],
+   "id": "2127174594234585158",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 103,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "✅ Majadahonda, al 100 %: PP 55,9 %, Vox 17,2 % y PSOE 14,9 %. Participación: 86,8 %. En España, PP 132, PSOE 116 y Vox 52. Cerramos el directo: lo único en lo que hoy coinciden todos los partidos es en irse a dormir 👇\n\nhttps://t.co/gs56rU60mU #29N #Majadahonda https://t.co/hIhC2nCZez",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-03T09:00:36.000Z",
+   "edit_history_tweet_ids": [
+    "2117542450147295373"
+   ],
+   "id": "2117542450147295373",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 47,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Muere a los 81 años el escultor Miquel Navarro, autor de la ‘Pantera Rosa’ y el ‘Parotet’ de Valencia y Premio Nacional de Artes Plásticas. Mislata decreta tres días de luto.  #MiquelNavarro\n\nhttps://t.co/vavVBfWvsf https://t.co/rMohsRBLkn",
+   "enlace_noticia": "https://enpapel.es/tendencias/muere-el-escultor-miquel-navarro-autor-de-la-pantera-rosa-y-el-parotet-a-los-81-anos/"
+  },
+  {
+   "created_at": "2026-11-11T05:51:47.000Z",
+   "edit_history_tweet_ids": [
+    "2120394034476884430"
+   ],
+   "id": "2120394034476884430",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 151,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 SW Demoscopia vuelve a poner al PSOE primero, con el 31,2 %, y es la única encuesta privada que lo hace. Aun así, PP y Vox sumarían 178 escaños, dos por encima de la mayoría. Así está el reparto a 18 días del #29N 👇\n\nhttps://t.co/rU1D3wJlCx #Encuestas https://t.co/zPiWi2pz2e",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sw-demoscopia-psoe-primero-pp-vox-178-29n/"
+  },
+  {
+   "created_at": "2026-11-05T05:53:46.000Z",
+   "edit_history_tweet_ids": [
+    "2118220207738994764"
+   ],
+   "id": "2118220207738994764",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 188,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 Sondaxe dibuja una de las carreras más ajustadas: el PP saca solo 2,3 puntos al PSOE (29,2 % frente a 26,9 %) y Vox se mantiene en el 19,2 %. Así están las encuestas a 24 días del #29N 👇\n\nhttps://t.co/UXJlgpe7FC #Encuestas https://t.co/ieohl2erNj",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-sondaxe-pp-psoe-ventaja-29n/"
+  },
+  {
+   "created_at": "2026-11-13T07:44:23.000Z",
+   "edit_history_tweet_ids": [
+    "2121147145130836157"
+   ],
+   "id": "2121147145130836157",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 121,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🗳️ Arranca la campaña. ¿Cómo se han movido las encuestas del 29N? La ventaja del PP baja de 5,6 a 4,5 puntos y PP y Vox pasan de 203 a 199 escaños. Papiro te lo cuenta en minuto y medio 👇\n\nhttps://t.co/XsKfCWfNMM #29N #Encuestas https://t.co/8DfJbwjApI",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/papiro-encuestas-arranca-campana-29n/"
+  },
+  {
+   "created_at": "2026-11-21T05:52:39.000Z",
+   "edit_history_tweet_ids": [
+    "2124018132528615586"
+   ],
+   "id": "2124018132528615586",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 169,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "📊 El PSOE se queda a siete décimas del PP en la encuesta de 40dB tras el cara a cara: 31,9 % frente a 31,2 %. Aun así, PP y Vox sumarían 189 escaños. Así están las encuestas a 8 días del #29N 👇\n\nhttps://t.co/u0yrDQaXg8 #Encuestas https://t.co/LxTIhfXTaO",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-siete-decimas-pp-29n/"
+  },
+  {
+   "created_at": "2026-11-18T22:22:17.000Z",
+   "edit_history_tweet_ids": [
+    "2123180015395430746"
+   ],
+   "id": "2123180015395430746",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🛍️ ¿Te acuerdas del «Factory»? Las Rozas The Style Outlets, el primer outlet de España, cumple 30 años con todos sus locales ocupados, 3 millones de visitas al año y una reforma recién estrenada #LasRozas\n\nhttps://t.co/t5b0s0fGXt https://t.co/UgHZUespEJ",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-the-style-outlets-30-anos/"
+  },
+  {
+   "created_at": "2026-11-29T19:03:17.000Z",
+   "edit_history_tweet_ids": [
+    "2127116205140193600"
+   ],
+   "id": "2127116205140193600",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 400,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Cierran los colegios en la península. Majadahonda llegó a las 18:00 con el 76,85 % de participación, la más alta del noroeste. Sondeos, a partir de las 21:00. En las sedes ya se enfría el cava y se calienta el argumentario 👇\n\nhttps://t.co/gs56rU6ycs #29N #Majadahonda",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-12-09T06:57:10.000Z",
+   "edit_history_tweet_ids": [
+    "2130557347613253773"
+   ],
+   "id": "2130557347613253773",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 55,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 9: un belén luminoso de 360º en la Plaza de Colón, con figuras de hasta cuatro metros. Selfie obligatorio; trepar al buey, no 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/3cKCNlUx6D",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-22T07:20:35.000Z",
+   "edit_history_tweet_ids": [
+    "2135274282259218893"
+   ],
+   "id": "2135274282259218893",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚤 Hasta 600 narcolanchas al servicio del tráfico de cocaína en Europa, y la península ibérica como principal base. Las cifras de un informe internacional 👇\n\nhttps://t.co/w53sOtL6c9 https://t.co/95A2TIQfDH",
+   "enlace_noticia": "https://enpapel.es/tendencias/un-informe-internacional-situa-a-la-peninsula-iberica-como-principal-foco-europeo-de-las-narcolanchas/"
+  },
+  {
+   "created_at": "2026-12-17T06:54:57.000Z",
+   "edit_history_tweet_ids": [
+    "2133455894553739537"
+   ],
+   "id": "2133455894553739537",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 273,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "⚡ Diciembre en Majadahonda: cae un rayo y se lleva por delante a un Primera. El Rayo tumba al Osasuna (2-1) y jugará por primera vez los octavos de Copa. Hoy se llega tarde con justificante 👇\n\nhttps://t.co/cYvLVL6Szi #RayoMajadahonda #CopaDelRey @RMajadahonda https://t.co/6Js5uJrn23",
+   "enlace_noticia": "https://enpapel.es/majadahonda/rayo-majadahonda-elimina-osasuna-octavos-copa-del-rey/"
+  },
+  {
+   "created_at": "2026-12-03T07:48:53.000Z",
+   "edit_history_tweet_ids": [
+    "2128396037442162957"
+   ],
+   "id": "2128396037442162957",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 32,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏆 Pozuelo acoge en el auditorio de ESIC los IV Premios de la Discapacidad de la Comunidad de Madrid, que reconocen a personas y entidades que trabajan por la inclusión 👇\n\nhttps://t.co/ZKK3FoXkJa https://t.co/q6X5USUKDS",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/pozuelo-acoge-los-iv-premios-de-la-discapacidad-de-la-comunidad-de-madrid-en-el-auditorio-de-esic/"
+  },
+  {
+   "created_at": "2026-11-10T12:51:31.000Z",
+   "edit_history_tweet_ids": [
+    "2120137276709859444"
+   ],
+   "id": "2120137276709859444",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 101,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 PP y Vox seguirían por encima de la mayoría: la nueva encuesta de DYM les da entre 198 y 205 escaños. PP 33,1 %, PSOE 27,3 %, Vox 18,6 %. Así está el reparto a 19 días del #29N 👇\n\nhttps://t.co/vQIPnPl3hH #Encuestas https://t.co/4HHbylKzy1",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-dym-pp-vox-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-12-03T07:53:00.000Z",
+   "edit_history_tweet_ids": [
+    "2128397071673651667"
+   ],
+   "id": "2128397071673651667",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 170,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "⚽ ¡El Rayo Majadahonda elimina al Mallorca! Óscar Mesa empató en el 117 y Fuidias paró dos penaltis (1-1, 4-3 en la tanda). Quien se fue en el minuto 90 aún no se lo cree 👇\n\nhttps://t.co/JzuwkhZSOO #Majadahonda #CopaDelRey https://t.co/NGLzloCnqb",
+   "enlace_noticia": "https://enpapel.es/majadahonda/rayo-majadahonda-elimina-mallorca-penaltis-copa-del-rey/"
+  },
+  {
+   "created_at": "2026-11-22T19:00:51.000Z",
+   "edit_history_tweet_ids": [
+    "2124578875908735461"
+   ],
+   "id": "2124578875908735461",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 29,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El Teatro Real de Madrid, mejor teatro de ópera del mundo en los International Opera Awards 2026. Segundo título, tras el de 2021. En casa ya hay sitio en la vitrina.  #TeatroReal\n\nhttps://t.co/Pg47EIZImj https://t.co/cMw13fmi7D",
+   "enlace_noticia": "https://enpapel.es/tendencias/el-teatro-real-de-madrid-elegido-mejor-teatro-de-opera-del-mundo-en-los-international-opera-awards-2026/"
+  },
+  {
+   "created_at": "2026-12-18T12:18:06.000Z",
+   "edit_history_tweet_ids": [
+    "2133899605775626327"
+   ],
+   "id": "2133899605775626327",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 23,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🧠 Las nuevas generaciones lo tienen claro: primero la salud mental, luego la empresa. Cómo cambia la forma de entender el trabajo (y por qué el «ya te contesto mañana» ha llegado para quedarse) 👇\n\nhttps://t.co/Nx8EdXTGKk #Tendencias https://t.co/7ufOogxEif",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-salud-mental-gana-peso-en-las-prioridades-laborales-de-las-nuevas-generaciones/"
+  },
+  {
+   "created_at": "2026-11-20T09:11:43.000Z",
+   "edit_history_tweet_ids": [
+    "2123705842121719840"
+   ],
+   "id": "2123705842121719840",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 27,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏗️ La Asamblea de Madrid aprueba la nueva ley del suelo, la ley ‘LÍDER’, con los votos de PP y Vox. Promete acortar los plazos urbanísticos; Más Madrid, PSOE y la FRAVM temen que abra la puerta a la especulación\n\nhttps://t.co/ssex56hbVa https://t.co/vPhCeTO2Jk",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-asamblea-de-madrid-aprueba-la-ley-del-suelo-lider-con-los-votos-de-pp-y-vox-y-las-criticas-de-la-oposicion-y-los-colectivos-vecinales/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:35.000Z",
+   "edit_history_tweet_ids": [
+    "2132400598335005111"
+   ],
+   "id": "2132400598335005111",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 111,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "La ONT sufre un ciberataque que ralentiza sus sistemas. Los trasplantes siguen adelante con un plan de contingencia y el CCN investiga el alcance.  #ONT #ciberseguridad\n\nhttps://t.co/lQ5A96Eyry https://t.co/JXoDeaAwUZ",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-organizacion-nacional-de-trasplantes-sufre-un-ciberataque-con-la-actividad-de-donacion-y-trasplante-en-marcha-gracias-a-un-plan-de-contingencia/"
+  },
+  {
+   "created_at": "2026-12-19T07:43:43.000Z",
+   "edit_history_tweet_ids": [
+    "2134192941304627472"
+   ],
+   "id": "2134192941304627472",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 30,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🐶 Pozuelo aprueba su ordenanza de mascotas con ADN para multar las cacas que nadie recoge. CSI versión acera: el que la deja, la paga 👇\n\nhttps://t.co/Dkgdf2HtSG #Pozuelo https://t.co/nIfhaPJaEI",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/pozuelo-de-alarcon-aprueba-su-nueva-ordenanza-de-mascotas-con-un-sistema-de-adn-para-sancionar-los-excrementos-caninos/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:19.000Z",
+   "edit_history_tweet_ids": [
+    "2132393735820546374"
+   ],
+   "id": "2132393735820546374",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚇 El transporte público madrileño mantiene precios en 2027: siguen los descuentos y el billete sencillo de Metro en zona A, a 1,50 euros. Por una vez, la cuesta de enero no empieza en el andén 👇\n\nhttps://t.co/L78VdRFqI2 https://t.co/s7l3b37Q20",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-comunidad-de-madrid-prorroga-para-2027-los-descuentos-del-transporte-publico-y-fija-en-150-euros-el-billete-sencillo-de-metro-en-zona-a/"
+  },
+  {
+   "created_at": "2026-12-22T07:20:36.000Z",
+   "edit_history_tweet_ids": [
+    "2135274289989337242"
+   ],
+   "id": "2135274289989337242",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 39,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🍷 Política, fútbol y el cuñado de turno: las claves de tres expertas para discrepar en la cena de Navidad sin romper la familia (ni la vajilla) 👇\n\nhttps://t.co/YPR7ySSVUT #Navidad https://t.co/bh3xJefQO6",
+   "enlace_noticia": "https://enpapel.es/tendencias/como-discrepar-en-familia-sin-romper-la-relacion-las-claves-de-tres-expertas-para-una-navidad-en-paz/"
+  },
+  {
+   "created_at": "2026-10-14T12:52:24.000Z",
+   "edit_history_tweet_ids": [
+    "2110353027630522871"
+   ],
+   "id": "2110353027630522871",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 394,
+    "like_count": 0,
+    "quote_count": 1,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 El CIS va por libre: da al PSOE el 34 % y al PP el 22,2 %, cuando el resto de encuestas pone al PP por delante. Vox, 17,1 %. Lo analizamos a 46 días del #29N 👇\n\nhttps://t.co/o4IR6WcQz4 #Encuestas https://t.co/JsU1yUNN1h",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-cis-psoe-ventaja-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-18T12:10:49.000Z",
+   "edit_history_tweet_ids": [
+    "2133897771379736693"
+   ],
+   "id": "2133897771379736693",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 65,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚌 Desde el 23 de diciembre, 28 líneas de autobús interurbano del suroeste vuelven a Príncipe Pío tras casi dos años de desvíos por las obras de la A-5. Regalo de Navidad para 116.000 viajeros 👇\n\nhttps://t.co/0ssHzMqMcu #Madrid #Transporte https://t.co/tRyV6ojIxd",
+   "enlace_noticia": "https://enpapel.es/slider/28-lineas-de-autobus-interurbano-del-suroeste-vuelven-el-23-de-diciembre-al-intercambiador-de-principe-pio/"
+  },
+  {
+   "created_at": "2026-11-21T21:25:07.000Z",
+   "edit_history_tweet_ids": [
+    "2124252796232868245"
+   ],
+   "id": "2124252796232868245",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 50,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏠 Alquilar en Majadahonda cuesta un 27,3% más que hace un año: 19,26 €/m² al mes, según Fotocasa. La mayor subida de los municipios madrileños analizados.\n\nhttps://t.co/JyScPbV1xE https://t.co/w3ZHWIW347",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-alquiler-en-majadahonda-sube-un-273-en-un-ano-la-mayor-subida-entre-los-municipios-madrilenos-analizados-por-fotocasa/"
+  },
+  {
+   "created_at": "2026-11-22T14:18:46.000Z",
+   "edit_history_tweet_ids": [
+    "2124507886173008217"
+   ],
+   "id": "2124507886173008217",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 104,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 GAD3 recorta de 6 a 2,7 puntos la ventaja del PP sobre el PSOE en dos semanas. Pero PP y Vox seguirían sumando 194 escaños, 18 por encima de la mayoría. A 7 días del #29N 👇\n\nhttps://t.co/nvxnAaJSzg #Encuestas https://t.co/F3ezaI77AW",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-gad3-psoe-recorta-pp-29n/"
+  },
+  {
+   "created_at": "2026-11-18T05:52:01.000Z",
+   "edit_history_tweet_ids": [
+    "2122930810278043662"
+   ],
+   "id": "2122930810278043662",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 119,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 Vox llega a 71 escaños en la nueva encuesta de Data10 y suma 202 con el PP. El PSOE sube, pero se queda en el 25,5 %, dos puntos bajo la media. Así queda el reparto a 11 días del #29N 👇\n\nhttps://t.co/9IFhW0svc1 #Encuestas https://t.co/QB9qc9sXGi",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-data10-pp-vox-202-escanos-29n/"
+  },
+  {
+   "created_at": "2026-11-04T19:00:34.000Z",
+   "edit_history_tweet_ids": [
+    "2118055825281253585"
+   ],
+   "id": "2118055825281253585",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 42,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Cristina Fernández Cubas, maestra del cuento fantástico, gana el Premio Cervantes 2026: séptima mujer en lograrlo desde 1976 y 125.000 euros de dotación.  #Cervantes2026\n\nhttps://t.co/Rj2P7IQh6U https://t.co/iVl0NPS2Id",
+   "enlace_noticia": "https://enpapel.es/tendencias/cristina-fernandez-cubas-maestra-del-cuento-fantastico-gana-el-premio-cervantes-2026/"
+  },
+  {
+   "created_at": "2026-11-26T12:32:03.000Z",
+   "edit_history_tweet_ids": [
+    "2125930583863759036"
+   ],
+   "id": "2125930583863759036",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 23,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "💡 ¿Cómo será Las Rozas en 2040? Más de 70 personas (empresas, universidades, estudiantes y vecinos) se juntaron en un hackathon para imaginarla y proponer ideas 👇\n\nhttps://t.co/MlXdb05wC9 https://t.co/te4v4bMu6s",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-reune-a-mas-de-70-personas-en-un-hackathon-para-imaginar-la-ciudad-de-2040/"
+  },
+  {
+   "created_at": "2026-12-19T07:43:44.000Z",
+   "edit_history_tweet_ids": [
+    "2134192948153901513"
+   ],
+   "id": "2134192948153901513",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 50,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚗 Arranca la operación de tráfico de Navidad y la A-6 y la M-50 en Majadahonda ya lo notan. Días y horas clave para salir sin pasar la Nochebuena en un atasco 👇\n\nhttps://t.co/1lA9gwsCAO #Majadahonda #DGT https://t.co/PsRFvJr15e",
+   "enlace_noticia": "https://enpapel.es/tendencias/arranca-la-operacion-especial-de-trafico-de-navidad-con-retenciones-en-la-a-6-y-la-m-50-a-su-paso-por-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:43.000Z",
+   "edit_history_tweet_ids": [
+    "2132400631969186054"
+   ],
+   "id": "2132400631969186054",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 62,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Majadahonda registra 43,38 infracciones penales por cada 1.000 habitantes, la tasa más alta del Oeste de Madrid según Interior; Pozuelo, la más baja con 21,50. Repasamos los datos de las nueve ciudades.  #Majadahonda\n\nhttps://t.co/9JYmSZNQEw https://t.co/pRRSFIvbPL",
+   "enlace_noticia": "https://enpapel.es/majadahonda/majadahonda-registra-la-tasa-de-criminalidad-mas-alta-del-oeste-de-madrid-y-pozuelo-la-mas-baja-segun-interior/"
+  },
+  {
+   "created_at": "2026-11-25T08:53:49.000Z",
+   "edit_history_tweet_ids": [
+    "2125513276469498138"
+   ],
+   "id": "2125513276469498138",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 38,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Votar también se aprende: más de 40 alumnos del colegio de Educación Especial María Corredentora han hecho un simulacro para saber qué hacer el 29N. Y en Las Rozas, Protección Civil lleva a votar a quien lo necesite (pedirlo hasta el jueves).\n\nhttps://t.co/BUXz2JbUvS #29N https://t.co/gWv5eIGeIi",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/un-colegio-de-educacion-especial-ensaya-el-29n-con-un-simulacro-de-votacion-para-mas-de-40-alumnos/"
+  },
+  {
+   "created_at": "2026-12-01T21:36:02.000Z",
+   "edit_history_tweet_ids": [
+    "2127879418378850493"
+   ],
+   "id": "2127879418378850493",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 537,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🧝 Hablamos con un elfo veterano: 11 campañas, un portal a las 23:40 y cero ganas de volver a la estantería. Además: origen, reglas y cómo sobrevivir al mes del elfo 👇\n\nhttps://t.co/gU6Jwq2Rpn #ElfoTravieso #Navidad https://t.co/tLyqwsY3Zx",
+   "enlace_noticia": "https://enpapel.es/tendencias/elfo-travieso-navidad-tradicion-origen-ideas/"
+  },
+  {
+   "created_at": "2026-12-05T19:08:14.000Z",
+   "edit_history_tweet_ids": [
+    "2129291776888328365"
+   ],
+   "id": "2129291776888328365",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 47,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Estrenamos el Calendario de Adviento de Majadahonda: una puerta al día con un plan y una curiosidad. Hoy, la 5: Papá Noel recoge cartas en Gran Plaza 2. Llevad la carta escrita 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/9MTuUl0NAU",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:32.000Z",
+   "edit_history_tweet_ids": [
+    "2127840539940884728"
+   ],
+   "id": "2127840539940884728",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 25,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Lucía la Bronce, ganadora del Desplante 2026 en el Cante de las Minas, ha pasado por el XXVI Festival Flamenco de Majadahonda con cante, guitarra y percusión.  #Majadahonda #Flamenco\n\nhttps://t.co/ZIhFFjSGxS https://t.co/RZT2SfqAoF",
+   "enlace_noticia": "https://enpapel.es/majadahonda/lucia-la-bronce-ganadora-del-desplante-2026-baila-en-el-xxvi-festival-flamenco-de-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-22T07:20:34.000Z",
+   "edit_history_tweet_ids": [
+    "2135274278643745082"
+   ],
+   "id": "2135274278643745082",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 24,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "⭐ El Belén de Santa Catalina Mártir se inaugura tras la misa del Gallo con dos figuras nuevas escondidas. Reto navideño para Majadahonda: encontrarlas antes que los peques 👇\n\nhttps://t.co/vvNKp4tfdx #Majadahonda https://t.co/p8OgyCewlj",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-belen-de-la-parroquia-de-santa-catalina-martir-se-inaugura-tras-la-misa-del-gallo-con-dos-figuras-nuevas/"
+  },
+  {
+   "created_at": "2026-10-31T10:34:29.000Z",
+   "edit_history_tweet_ids": [
+    "2116478910796107993"
+   ],
+   "id": "2116478910796107993",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 156,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ ¿Te toca mesa el 29N? Los ayuntamientos sortean hasta el 4 de noviembre y la notificación llega en mano en 3 días. Quién puede salir, cómo excusarse y cuánto se cobra en Majadahonda #29N\n\nhttps://t.co/v0wEm9ueRy https://t.co/dhrW0BJQOx",
+   "enlace_noticia": "https://enpapel.es/majadahonda/mesa-electoral-29n-majadahonda-sorteo/"
+  },
+  {
+   "created_at": "2026-11-15T05:51:59.000Z",
+   "edit_history_tweet_ids": [
+    "2121843636229083612"
+   ],
+   "id": "2121843636229083612",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 105,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "📈 El PSOE recorta y se queda a 1,3 puntos del PP en el tracking de 40dB: 31,1 % frente a 29,8 %. Vox, en el 18,5 %. PP y Vox seguirían sumando mayoría, con 189 escaños, a 14 días del #29N 👇\n\nhttps://t.co/4uRBluKCti #Encuestas https://t.co/F5OC4gXaH4",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-recorta-pp-29n-2/"
+  },
+  {
+   "created_at": "2026-10-23T13:01:06.000Z",
+   "edit_history_tweet_ids": [
+    "2113616705347809339"
+   ],
+   "id": "2113616705347809339",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 147,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "📊 La encuesta de IMOP estrecha la carrera: el PSOE (27,1 %) se queda a 1,4 puntos del PP (28,5 %). Vox llega al 20 % y PP y Vox sumarían 195 escaños. Así está a 37 días del #29N 👇\n\nhttps://t.co/rgqWWL3Wzw #Encuestas https://t.co/9O1lfHtxwt",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-imop-psoe-recorta-pp-29n/"
+  },
+  {
+   "created_at": "2026-11-28T09:00:58.000Z",
+   "edit_history_tweet_ids": [
+    "2126602235719102758"
+   ],
+   "id": "2126602235719102758",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 95,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🤔 Jornada de reflexión: Rajoy corrió con su perro, Iglesias fue a ver Star Wars, Rivera se hizo una paella en Pozuelo y Díaz iba a ver Barbie. Así han pasado los candidatos otros sábados antes de votar 👇\n\nhttps://t.co/ACj3vZMVsK #29N #JornadaDeReflexión https://t.co/u53LKbgNZV",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/jornada-de-reflexion-anecdotas-candidatos/"
+  },
+  {
+   "created_at": "2026-12-15T08:15:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132751358885536057"
+   ],
+   "id": "2132751358885536057",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 53,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🔒 Redsys reconoce un ciberataque en el Black Friday que expuso número, caducidad y CVV de unas 500.000 tarjetas. Qué se sabe y qué hacer si compraste online esos días 👇\n\nhttps://t.co/s4ZbqLBawi #Ciberseguridad https://t.co/R26sjHf4IO",
+   "enlace_noticia": "https://enpapel.es/tendencias/redsys-ciberataque-black-friday-tarjetas-que-hacer/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:31.000Z",
+   "edit_history_tweet_ids": [
+    "2127840536136675566"
+   ],
+   "id": "2127840536136675566",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 28,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El Centro de Salud Cerro de los Gamos abre este viernes en Pozuelo y atenderá a casi 18.000 vecinos de la zona norte. Está entre las calles Guadarrama y Enrique Granados.  #Pozuelo #Sanidad\n\nhttps://t.co/DtJMuTnExh https://t.co/I4NyJ2TXlp",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/el-centro-de-salud-cerro-de-los-gamos-ya-atiende-en-pozuelo-a-casi-18-000-vecinos-de-la-zona-norte/"
+  },
+  {
+   "created_at": "2026-12-04T22:48:30.000Z",
+   "edit_history_tweet_ids": [
+    "2128984822114623575"
+   ],
+   "id": "2128984822114623575",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 77,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎅 Papá Noel llega a Gran Plaza 2: fines de semana hasta el 24, Reyes Magos hasta el 5 de enero, mercadillo artesanal y belén. Escriban ya la carta, que en la cola no sale 👇\n\nhttps://t.co/VE3QqI4ZkM #Majadahonda #Navidad https://t.co/eo3GlyLFD1",
+   "enlace_noticia": "https://enpapel.es/majadahonda/navidad-gran-plaza-2-majadahonda-papa-noel-reyes-magos/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:32.000Z",
+   "edit_history_tweet_ids": [
+    "2127820909368967283"
+   ],
+   "id": "2127820909368967283",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 17,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🏋️ La franquicia de gimnasios mueve cientos de millones en EE. UU.: más de 300 locales de una cadena y 800 millones en titulizaciones. Lo que sigue sin franquiciarse es la fuerza de voluntad 👇\n\nhttps://t.co/fGvWmUJ6PR https://t.co/nfRxR9WDcA",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-franquicia-de-gimnasios-el-modelo-que-mueve-cientos-de-millones-en-ee-uu-y-que-habra-que-seguir-de-cerca-en-espana/"
+  },
+  {
+   "created_at": "2026-12-06T17:06:31.000Z",
+   "edit_history_tweet_ids": [
+    "2129623533684683052"
+   ],
+   "id": "2129623533684683052",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 60,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 6 del Calendario de Adviento: domingo de Constitución con hinchables, tren y mercado en la Villa de la Navidad (Parque de Colón). Plan sin papeleo 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/eYg6w3jg5X",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-29T20:09:24.000Z",
+   "edit_history_tweet_ids": [
+    "2127132844027711818"
+   ],
+   "id": "2127132844027711818",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 236,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ Primeros datos oficiales, con el 11 % escrutado: PSOE 30,6 %, PP 29,8 %, Vox 13,4 %. Mucho voto vasco y poco de Madrid aún. Los dos grandes ya tienen listos el discurso de victoria y el de «hay que esperar» 👇\n\nhttps://t.co/gs56rU60mU #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-29T22:06:07.000Z",
+   "edit_history_tweet_ids": [
+    "2127162216634093581"
+   ],
+   "id": "2127162216634093581",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 88,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🗳️ 95 % escrutado: PP 133, PSOE 115, Vox 52; PP+Vox, 185. Majadahonda (92 %): PP 56,2 %, Vox 17,3 %, PSOE 14,7 %. Tres años después, el PP no se mueve; solo cambia quién sale con él en la foto del podio 👇\n\nhttps://t.co/gs56rU6ycs #29N https://t.co/ARqhHrZkil",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:39.000Z",
+   "edit_history_tweet_ids": [
+    "2127840569116508220"
+   ],
+   "id": "2127840569116508220",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 53,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "La Comunidad de Madrid activa su Plan de Inclemencias Invernales: más de 6.400 efectivos y 700 vehículos hasta el 31 de marzo, con vigilancia especial en las carreteras de la Sierra Oeste afectadas por el incendio.  #Madrid\n\nhttps://t.co/IlyHfZH7mX https://t.co/H3sTDnMxnq",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-comunidad-de-madrid-despliega-mas-de-6-400-efectivos-y-700-vehiculos-en-su-plan-de-inclemencias-invernales-con-la-sierra-oeste-en-el-punto-de-mira/"
+  },
+  {
+   "created_at": "2026-10-11T20:13:48.000Z",
+   "edit_history_tweet_ids": [
+    "2109376944517038154"
+   ],
+   "id": "2109376944517038154",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 PP y Vox seguirían por encima de la mayoría: la encuesta de Target Point para El Debate les da entre 193 y 203 escaños. PP 32 % · Vox 18,7 %. Así queda el reparto a 49 días del #29N 👇\n\nhttps://t.co/mGJUDIKwko #Encuestas https://t.co/M4uqhR92HH",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-target-point-pp-vox-mayoria-29n/"
+  },
+  {
+   "created_at": "2026-12-01T19:01:36.000Z",
+   "edit_history_tweet_ids": [
+    "2127840555191439762"
+   ],
+   "id": "2127840555191439762",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 43,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "España gira a la derecha: PP y Vox suman 186 escaños y Majadahonda vota con una participación del 86%, seis puntos más que en 2023. Repasamos los datos.  #EleccionesGenerales\n\nhttps://t.co/inY1c1xv6y https://t.co/HjRsRW4IoG",
+   "enlace_noticia": "https://enpapel.es/majadahonda/espana-gira-a-la-derecha-el-pp-podra-gobernar-con-vox-y-majadahonda-vota-con-una-participacion-del-86/"
+  },
+  {
+   "created_at": "2026-12-14T09:01:36.000Z",
+   "edit_history_tweet_ids": [
+    "2132400602953011531"
+   ],
+   "id": "2132400602953011531",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 56,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "text": "Las Rozas ha empezado a renovar la climatización y calefacción de sus polideportivos con una inversión total de 4,4 millones en dos fases. Habrá cierres puntuales, avisados con antelación.  #LasRozas\n\nhttps://t.co/gfb3TsyzB2 https://t.co/VZ0ZIOwbDs",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-inicia-las-obras-de-climatizacion-de-sus-polideportivos-con-una-inversion-total-de-44-millones/"
+  },
+  {
+   "created_at": "2026-11-19T08:20:19.000Z",
+   "edit_history_tweet_ids": [
+    "2123330518854828118"
+   ],
+   "id": "2123330518854828118",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 41,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🎨 ‘Los castaños en flor’, de Van Gogh, se vende en Sotheby’s Nueva York por unos 190 millones de dólares: récord para el pintor, tras un acuerdo de última hora con los herederos que reclamaban la obra\n\nhttps://t.co/SUx7NHsQ1v https://t.co/pwzlEIT1p4",
+   "enlace_noticia": "https://enpapel.es/tendencias/los-castanos-en-flor-de-van-gogh-se-vende-por-unos-190-millones-de-dolares-y-marca-un-record-para-el-pintor/"
+  },
+  {
+   "created_at": "2026-11-23T09:04:59.000Z",
+   "edit_history_tweet_ids": [
+    "2124791308590178387"
+   ],
+   "id": "2124791308590178387",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 81,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "📊 En 2023, las últimas encuestas antes de la veda daban al PP entre 3 y 9 puntos de ventaja. Ganó por 1,4. Todas se quedaron cortas con el PSOE. Así acertó (o no) cada empresa, a 6 días del #29N 👇\n\nhttps://t.co/qQBXuesrEg #Encuestas https://t.co/JP6iv7Q1PO",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/"
+  },
+  {
+   "created_at": "2026-12-16T02:39:10.000Z",
+   "edit_history_tweet_ids": [
+    "2133029136247443963"
+   ],
+   "id": "2133029136247443963",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 30,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 16: el Encuentro Coral Navideño de la «Enrique Granados» llega a su edición 34 en la Casa de la Cultura. Más de tres décadas cantando 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/b0WIL8E911",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-07T08:22:50.000Z",
+   "edit_history_tweet_ids": [
+    "2129854130428764245"
+   ],
+   "id": "2129854130428764245",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 39,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 7: lunes de puente y regalos pendientes. En Gran Plaza 2, la ludoteca entretiene a los peques mientras tú tachas la lista 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/DIhTmWJvyN",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-14T15:39:00.000Z",
+   "edit_history_tweet_ids": [
+    "2132500612960940049"
+   ],
+   "id": "2132500612960940049",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 66,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🚓 Del 14 al 20 de diciembre, la Policía Local de Majadahonda refuerza los controles de alcohol y drogas, a cualquier hora. Si hay cena de empresa, el coche mejor que se quede en casa 👇\n\nhttps://t.co/PZOInwQNXX #Majadahonda #DGT https://t.co/XhOzSXppnZ",
+   "enlace_noticia": "https://enpapel.es/majadahonda/policia-local-majadahonda-controles-alcohol-drogas-navidad/"
+  },
+  {
+   "created_at": "2026-11-27T14:07:32.000Z",
+   "edit_history_tweet_ids": [
+    "2126317000934752701"
+   ],
+   "id": "2126317000934752701",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 47,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎬📚 Más de 130 personalidades de la cultura, entre ellas Almodóvar, Bardem, Rosa Montero o Sorogoyen, firman un manifiesto de apoyo al profesorado madrileño en huelga 👇\n\nhttps://t.co/mcvHINPvje #HuelgaEducativa #Madrid https://t.co/kCkt0V6noM",
+   "enlace_noticia": "https://enpapel.es/tendencias/mas-de-130-personalidades-de-la-cultura-firman-un-manifiesto-de-apoyo-al-profesorado-madrileno-en-huelga/"
+  },
+  {
+   "created_at": "2026-11-22T19:00:52.000Z",
+   "edit_history_tweet_ids": [
+    "2124578880191119728"
+   ],
+   "id": "2124578880191119728",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 88,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "El Rayo Majadahonda cae ante el Real Zaragoza. Carlos Martínez, según el club, destaca que el equipo fue capaz de «cerrar espacios y ponérselo difícil».  #RayoMajadahonda\n\nhttps://t.co/R4GelISygI https://t.co/kyxmZEPLWl",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-rayo-majadahonda-cae-en-el-ibercaja-estadio-ante-el-real-zaragoza-y-carlos-martinez-destaca-el-trabajo-defensivo/"
+  },
+  {
+   "created_at": "2026-11-28T10:38:28.000Z",
+   "edit_history_tweet_ids": [
+    "2126626776399135217"
+   ],
+   "id": "2126626776399135217",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 66,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🤖🌌 Cientos de IA intentan resolver en directo P vs NP, el gran enigma de las matemáticas. Si P = NP: adiós contraseñas, matemáticos al paro, todos Mozart… y quizá la respuesta a la paradoja de Fermi 👇\n\nhttps://t.co/8TFulk3FMr #PvsNP #IA https://t.co/5XLItSTYIt",
+   "enlace_noticia": "https://enpapel.es/tendencias/p-vs-np-inteligencia-artificial-consecuencias/"
+  },
+  {
+   "created_at": "2026-11-23T10:04:35.000Z",
+   "edit_history_tweet_ids": [
+    "2124806309841350919"
+   ],
+   "id": "2124806309841350919",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 169,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🗳️ Última foto antes de la veda. Papiro repasa la media final, los escenarios y qué pasaría si las encuestas fallaran como en 2023. Spoiler: aun así, PP y Vox seguirían con mayoría 👇\n\nhttps://t.co/qQBXuesrEg #29N #Encuestas https://t.co/yJdThz1rem",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuestas-2023-fallaron-psoe-23j-lecciones-29n/"
+  },
+  {
+   "created_at": "2026-11-09T05:52:45.000Z",
+   "edit_history_tweet_ids": [
+    "2119669500400603258"
+   ],
+   "id": "2119669500400603258",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 90,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 El PSOE recorta: la encuesta de 40dB lo deja a 2 puntos del PP (29,9 % frente a 31,9 %), con Vox en el 18 %. PP y Vox seguirían sumando mayoría, con 190 escaños. Así queda el reparto a 20 días del #29N 👇\n\nhttps://t.co/622OHkxWrb #Encuestas https://t.co/he6QLcGBJx",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-40db-psoe-recorta-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:25.000Z",
+   "edit_history_tweet_ids": [
+    "2132393760759992407"
+   ],
+   "id": "2132393760759992407",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 El Belén Municipal de Majadahonda ya se puede visitar en la Casa de la Cultura hasta el 5 de enero. Plan de manual para ir con los peques (y con los abuelos, que saben más de belenes) 👇\n\nhttps://t.co/lp8asSis3l #Majadahonda https://t.co/kMQ8oakQ9L",
+   "enlace_noticia": "https://enpapel.es/majadahonda/el-belen-municipal-de-majadahonda-abre-sus-puertas-en-la-casa-de-la-cultura-hasta-el-5-de-enero/"
+  },
+  {
+   "created_at": "2026-12-01T17:43:24.000Z",
+   "edit_history_tweet_ids": [
+    "2127820875642589522"
+   ],
+   "id": "2127820875642589522",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 50,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "❄️ La Comunidad activa su plan de invierno: más de 6.400 efectivos, 700 vehículos y 59 quitanieves, con la Sierra Oeste vigilada tras el incendio. La sal ya está lista; el abrigo lo pone usted 👇\n\nhttps://t.co/IlyHfZGzxp https://t.co/KjIXx8pOhI",
+   "enlace_noticia": "https://enpapel.es/tendencias/la-comunidad-de-madrid-despliega-mas-de-6-400-efectivos-y-700-vehiculos-en-su-plan-de-inclemencias-invernales-con-la-sierra-oeste-en-el-punto-de-mira/"
+  },
+  {
+   "created_at": "2026-11-26T13:20:46.000Z",
+   "edit_history_tweet_ids": [
+    "2125942844930118048"
+   ],
+   "id": "2125942844930118048",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 61,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "🔎 Lo que busca España (3): Sánchez es el candidato más buscado en Google en la campaña, con su máximo en la recta final. Abascal y Colau tuvieron su gran pico tras pasar por La Revuelta. (Buscar no es votar) 👇\n\nhttps://t.co/i3cStuMDjg #29N https://t.co/gLMh351E5P",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/lo-que-busca-espana-candidatos-google-29n/"
+  },
+  {
+   "created_at": "2026-11-29T16:01:22.000Z",
+   "edit_history_tweet_ids": [
+    "2127070422336147661"
+   ],
+   "id": "2127070422336147661",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 346,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "⚽🗳️ En plena jornada electoral, el Deportivo–Barça le saca diez a uno en Google a «cómo van las votaciones». Y miles buscan ya sondeos: hasta las 21:00, la única encuesta legal es el marcador de Riazor 👇\n\nhttps://t.co/gs56rU60mU #29N",
+   "enlace_noticia": "https://enpapel.es/majadahonda/directo-elecciones-29n-majadahonda-resultados/"
+  },
+  {
+   "created_at": "2026-11-18T21:12:27.000Z",
+   "edit_history_tweet_ids": [
+    "2123162444390359522"
+   ],
+   "id": "2123162444390359522",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 83,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "✨ #LasRozas enciende la Navidad este viernes a las 18:00 en la Plaza Mayor. Después llegan dos pistas de hielo, mercado en la calle Real, Navilandia, un Vals de la Navidad y la cabalgata inspirada en Alma 🎄\n\nhttps://t.co/ei7hvMHYCI https://t.co/UJrgtP7ZYN",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/navidad-las-rozas-2026-encendido-luces-programacion/"
+  },
+  {
+   "created_at": "2026-11-21T21:25:33.000Z",
+   "edit_history_tweet_ids": [
+    "2124252903770853555"
+   ],
+   "id": "2124252903770853555",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 22,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Las Rozas reparte 50.000 € entre asociaciones y centros comerciales para animar las compras en el comercio local esta Navidad.\n\nhttps://t.co/4Qz1WbtkeL https://t.co/6VlsxGzfeU",
+   "enlace_noticia": "https://enpapel.es/zona-noroeste/las-rozas-abona-50-000-euros-a-asociaciones-y-centros-comerciales-para-dinamizar-el-comercio-local-esta-navidad/"
+  },
+  {
+   "created_at": "2026-11-20T05:53:06.000Z",
+   "edit_history_tweet_ids": [
+    "2123655856600277494"
+   ],
+   "id": "2123655856600277494",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 231,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "📊 PP y Vox sumarían 196 escaños, según el tracking de Data10: PP 31,6 %, PSOE 26,5 %, Vox 19,4 %. Sondaxe, en cambio, deja al PP solo 0,7 puntos por delante. Así está todo a nueve días del #29N 👇\n\nhttps://t.co/TlaBVATrPi #Encuestas https://t.co/wPHbLz3nPI",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-data10-pp-vox-196-escanos-29n/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:24.000Z",
+   "edit_history_tweet_ids": [
+    "2132393757672956248"
+   ],
+   "id": "2132393757672956248",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 31,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Al menos 11 muertos y más de 1.700 heridos por una cadena de explosiones en una fábrica de munición cerca de Belgrado, en Serbia 👇\n\nhttps://t.co/S6qVFYpJOA https://t.co/8NsUK3ZYVf",
+   "enlace_noticia": "https://enpapel.es/tendencias/al-menos-11-muertos-y-mas-de-1-700-heridos-por-una-cadena-de-explosiones-en-una-fabrica-de-municion-cerca-de-belgrado/"
+  },
+  {
+   "created_at": "2026-12-19T06:57:27.000Z",
+   "edit_history_tweet_ids": [
+    "2134181297194979672"
+   ],
+   "id": "2134181297194979672",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 30,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 19: sábado de coros (18:00 y 19:30) y ajedrez entre abuelos y nietos en el Centro de Mayores. Spoiler: suelen ganar los abuelos 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/2X82pCLqUa",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-12-15T08:15:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132751362077438252"
+   ],
+   "id": "2132751362077438252",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 140,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "🔐 Endesa, Renfe, HM Hospitales, la ONT y ahora Redsys. ¿Qué está pasando con tantos ciberataques? Por qué nuestros datos valen tanto y qué podemos hacer cada uno 👇\n\nhttps://t.co/n9ztkJLMeW #Ciberseguridad https://t.co/VE8GOMOBBd",
+   "enlace_noticia": "https://enpapel.es/tendencias/oleada-ciberataques-espana-que-esta-pasando/"
+  },
+  {
+   "created_at": "2026-12-14T08:34:15.000Z",
+   "edit_history_tweet_ids": [
+    "2132393721052434502"
+   ],
+   "id": "2132393721052434502",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎄 Puerta 14: a ocho días del Gordo. Plan castizo: comprar el décimo en Majadahonda y discutir en familia qué número tiene más pinta 👇\n\nhttps://t.co/FBTsAlR9D0 #Majadahonda #Navidad https://t.co/IvyVs4DqzV",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-10-26T06:32:36.000Z",
+   "edit_history_tweet_ids": [
+    "2114606101060788380"
+   ],
+   "id": "2114606101060788380",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 119,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "📊 Ateneo del Dato deja al PSOE a 3,5 puntos del PP: 31,1 % frente a 27,6 %, con Vox en el 19,8 %. Aun así, PP y Vox pasarían de 176 escaños incluso en su peor caso. Así queda a 34 días del #29N 👇\n\nhttps://t.co/C3y3jlFKIn #Encuestas https://t.co/B8wAdzw8r9",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/encuesta-ateneo-del-dato-psoe-pp-29n/"
+  },
+  {
+   "created_at": "2026-12-18T06:57:07.000Z",
+   "edit_history_tweet_ids": [
+    "2133818826584134055"
+   ],
+   "id": "2133818826584134055",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 53,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "🎄 Puerta 18: abre la pista de hielo en los Jardinillos, gratis comprando en los comercios adheridos. A las 17:30, Escolanía en Santa María 👇\n\nhttps://t.co/FBTsAlQBNs #Majadahonda #Navidad https://t.co/dJaqdKHS9I",
+   "enlace_noticia": "https://enpapel.es/calendario-adviento-majadahonda/"
+  },
+  {
+   "created_at": "2026-11-30T07:36:25.000Z",
+   "edit_history_tweet_ids": [
+    "2127305737663885439"
+   ],
+   "id": "2127305737663885439",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 86,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🎬 Papiro analiza el 29N: gana el PP, Vox pasa de 33 a 52 escaños y las encuestas acertaron a medias. Y Majadahonda, como siempre. Todos dicen que han ganado 👇\n\nhttps://t.co/p9NAob7YBJ #29N #Majadahonda https://t.co/yzu7viZ3Tf",
+   "enlace_noticia": "https://enpapel.es/elecciones-29n/papiro-resultados-elecciones-29n-majadahonda/"
+  }
+ ],
+ "x_ids_pedidos": 199
+}
