@@ -1,0 +1,28 @@
+{
+ "media?include=14444,14441,14438&_fields=id,source_url,caption,alt_text": [
+  {
+   "id": 14444,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Cohete Starship de SpaceX sobre la plataforma de lanzamiento de Starbase, en Texas.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-23-tendencias-reserva160.png"
+  },
+  {
+   "id": 14441,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Estación de Bicimad con varias bicicletas eléctricas aparcadas en una calle de Madrid.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-23-tendencias.png"
+  },
+  {
+   "id": 14438,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Sala amplia de un gimnasio moderno con máquinas de entrenamiento y grandes ventanales.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-23-lo-que-viene.png"
+  }
+ ]
+}
