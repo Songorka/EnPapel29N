@@ -1,0 +1,118 @@
+{
+ "fecha": "2026-12-22",
+ "generado": "2026-12-23T12:13+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 179,
+   "sessions": 181,
+   "screenPageViews": 187
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 176,
+   "sessions": 185,
+   "screenPageViews": 189
+  },
+  "media_7_dias": {
+   "activeUsers": 114,
+   "sessions": 118,
+   "screenPageViews": 119
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8460,
+   "screenPageViews": 10796
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Un informe internacional sitúa a la península ibérica como p - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/un-informe-internacional-situa-a-la-peninsula-iberica-como-principal-foco-europeo-de-las-narcolanchas/",
+   "screenPageViews": 42.0
+  },
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 28.0
+  },
+  {
+   "pageTitle": "Sociedad archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/sociedad/",
+   "screenPageViews": 18.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "Cómo discrepar en familia sin romper la relación: las claves - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/como-discrepar-en-familia-sin-romper-la-relacion-las-claves-de-tres-expertas-para-una-navidad-en-paz/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "La Comunidad de Madrid refuerza un 44% los autobuses interur - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/la-comunidad-de-madrid-refuerza-un-44-los-autobuses-interurbanos-nocturnos-en-diez-lineas-a-partir-de-enero/",
+   "screenPageViews": 8.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 128.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 48.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 3.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 133.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 47.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 2,
+  "activeUsers": 2
+ }
+}
