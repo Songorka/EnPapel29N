@@ -117,7 +117,7 @@ def fotograma(i):
     x = 70 + logo.width + 30
     dr.line((x - 15, 70, x - 15, 160), fill=ORO, width=3)
     dr.text((x, 72), 'MENSAJE DE NAVIDAD', font=f_eyebrow, fill=GRANATE)
-    dr.text((x, 114), 'Papiro · 24 de diciembre de 2026', font=f_fecha, fill=TINTA)
+    dr.text((x, 114), 'Papiro · Navidad 2026', font=f_fecha, fill=TINTA)
     # dato destacado
     if c.get('dato'):
         a = ease((t - c['ini'] - 0.3) / 0.45) * (1 - ease((t - c['fin'] - 0.1) / 0.3))
