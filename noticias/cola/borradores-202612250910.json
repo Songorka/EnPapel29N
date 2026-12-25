@@ -1,0 +1,1 @@
+{"fecha":"borradores-202612250910","rest_get":["posts?status=draft,future,pending&per_page=50&context=edit&_fields=id,title,date,status,featured_media,content"]}
