@@ -1,0 +1,113 @@
+{
+ "fecha": "2026-12-24",
+ "generado": "2026-12-25T12:06+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 249,
+   "sessions": 250,
+   "screenPageViews": 254
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 73,
+   "sessions": 81,
+   "screenPageViews": 83
+  },
+  "media_7_dias": {
+   "activeUsers": 131,
+   "sessions": 134,
+   "screenPageViews": 135
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 4,
+   "screenPageViews": 5
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [
+   {
+    "pageTitle": "Encuesta Sigma Dos: el PSOE sube siete veces seguidas - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/encuesta-sigma-dos-psoe-siete-subidas-29n/",
+    "screenPageViews": 0.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(not set)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8464,
+   "screenPageViews": 10798
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 11.0
+  },
+  {
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/deportes/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "Sociedad archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/sociedad/",
+   "screenPageViews": 8.0
+  },
+  {
+   "pageTitle": "El Hospital Puerta de Hierro cuenta con unidades especializadas en el diagnóstico de enfermedades poco frecuentes - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/sociedad/el-hospital-puerta-de-hierro-cuenta-con-unidades-especializadas-en-el-diagnostico-de-enfermedades-poco-frecuentes/",
+   "screenPageViews": 6.0
+  },
+  {
+   "pageTitle": "Mensaje de Navidad de Papiro 2026 - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/mensaje-navidad-papiro-2026/",
+   "screenPageViews": 5.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 237.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 9.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 4.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 243.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 6.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
