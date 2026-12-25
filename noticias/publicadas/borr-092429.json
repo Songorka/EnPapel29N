@@ -1,0 +1,3 @@
+{
+ "posts?status=draft&per_page=20&context=edit&_fields=id,title,date": []
+}
