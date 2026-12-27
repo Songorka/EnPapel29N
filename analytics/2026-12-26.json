@@ -1,0 +1,105 @@
+{
+ "fecha": "2026-12-26",
+ "generado": "2026-12-27T11:43+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 89,
+   "sessions": 91,
+   "screenPageViews": 91
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 104,
+   "sessions": 108,
+   "screenPageViews": 104
+  },
+  "media_7_dias": {
+   "activeUsers": 130,
+   "sessions": 131,
+   "screenPageViews": 133
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8465,
+   "screenPageViews": 10799
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 14.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 5.0
+  },
+  {
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/deportes/",
+   "screenPageViews": 3.0
+  },
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Las Rozas abona 50.000 euros a asociaciones y centros comerc - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/las-rozas-abona-50-000-euros-a-asociaciones-y-centros-comerciales-para-dinamizar-el-comercio-local-esta-navidad/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Navidad en Gran Plaza 2 (Majadahonda): Papá Noel, Reyes y mercadillo - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/navidad-gran-plaza-2-majadahonda-papa-noel-reyes-magos/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 86.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 3.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 86.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 3.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 1,
+  "activeUsers": 1
+ }
+}
