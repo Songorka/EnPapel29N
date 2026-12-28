@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-12-27",
+ "generado": "2026-12-28T14:07+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 148,
+   "sessions": 149,
+   "screenPageViews": 148
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 87,
+   "sessions": 88,
+   "screenPageViews": 83
+  },
+  "media_7_dias": {
+   "activeUsers": 138,
+   "sessions": 140,
+   "screenPageViews": 143
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 3,
+   "screenPageViews": 2
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [
+   {
+    "pageTitle": "Búsquedas en Google: así se ha movido la campaña del 29N - Enpapel - Tu periódico en Majadahonda",
+    "pagePath": "/elecciones-29n/lo-que-busca-espana-partidos-google-campana-29n/",
+    "screenPageViews": 0.0,
+    "activeUsers": 1.0
+   }
+  ],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   },
+   {
+    "sessionSource": "(not set)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8467,
+   "screenPageViews": 10800
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/deportes/",
+   "screenPageViews": 25.0
+  },
+  {
+   "pageTitle": "Sociedad archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/sociedad/",
+   "screenPageViews": 19.0
+  },
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 18.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 14.0
+  },
+  {
+   "pageTitle": "¿Qué ha sido de Tradiciones Peruanas?: Un restaurante en el que las raciones y las discusiones se servían en tamaño familiar - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/majadahonda/que-ha-sido-de-tradiciones-peruanas-un-restaurante-en-el-que-las-raciones-y-las-discusiones-se-servian-en-tamano-familiar/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 4.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 130.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 15.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 3.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 133.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 15.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 1,
+  "activeUsers": 1
+ }
+}
