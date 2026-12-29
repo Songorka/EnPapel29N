@@ -1,0 +1,106 @@
+{
+ "fecha": "2026-12-28",
+ "generado": "2026-12-29T13:27+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 159,
+   "sessions": 160,
+   "screenPageViews": 159
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 103,
+   "sessions": 106,
+   "screenPageViews": 110
+  },
+  "media_7_dias": {
+   "activeUsers": 147,
+   "sessions": 147,
+   "screenPageViews": 150
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "pagina_encuestas": {
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  "noticias": [],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 2.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8469,
+   "screenPageViews": 10802
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Deportes archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/deportes/",
+   "screenPageViews": 36.0
+  },
+  {
+   "pageTitle": "Economía archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/economia/",
+   "screenPageViews": 25.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 19.0
+  },
+  {
+   "pageTitle": "IEavanzado y emprendimiento archivos - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ieavanzado-y-emprendimiento/",
+   "screenPageViews": 18.0
+  },
+  {
+   "pageTitle": "El Rayo Majadahonda necesita una directiva a la altura del club - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/opinion/editorial/el-rayo-majadahonda-necesita-una-directiva-a-la-altura-del-club/",
+   "screenPageViews": 9.0
+  },
+  {
+   "pageTitle": "AVISO LEGAL PARA EL SITIO WEB - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/aviso-legal-para-el-sitio-web/",
+   "screenPageViews": 4.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 153.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 6.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 149.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 10.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
