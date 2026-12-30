@@ -1,0 +1,61 @@
+{
+ "media?include=14492,14489,14482,14470,14464&_fields=id,source_url,caption,alt_text": [
+  {
+   "id": 14492,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Mesas y sillas de una terraza de hostelería en una plaza del centro de Madrid.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-30-tendencias-reserva183.png"
+  },
+  {
+   "id": 14489,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Carretera en el entorno de Valdemorillo, en el noroeste de la Comunidad de Madrid.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-29-tendencias-reserva178.png"
+  },
+  {
+   "id": 14482,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Fachada de un auditorio y teatro municipal en Las Rozas de Madrid, donde se celebrarán las actuaciones del trimestre cultural.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-29-tendencias-reserva179.png"
+  },
+  {
+   "id": 14470,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Tramo de la autovía A-6 con varios carriles de asfalto y vehículos circulando.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-27-tendencias.png"
+  },
+  {
+   "id": 14464,
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "Sala de consulta médica luminosa y moderna, con camilla y equipamiento de diagnóstico.",
+   "source_url": "https://enpapel.es/wp-content/uploads/2026/12/2026-12-26-lo-que-viene.png"
+  }
+ ],
+ "posts?status=draft&per_page=50&_fields=id": [
+  {
+   "id": 14493
+  },
+  {
+   "id": 14490
+  },
+  {
+   "id": 14483
+  },
+  {
+   "id": 14471
+  },
+  {
+   "id": 14465
+  }
+ ]
+}
