@@ -380,6 +380,8 @@ def publicar(ruta):
                 n['categorias'] = api('GET', f'posts/{n["corregir_id"]}?context=edit')['categories']
             cambios['meta'] = meta_seo(n)
         p = api('POST', f'posts/{n["corregir_id"]}', cambios)
+        if 'featured_media' in cambios:  # segundo guardado: Yoast rehace la vista previa (og:image) con la foto nueva
+            p = api('POST', f'posts/{p["id"]}', {'status': p['status']})
         if os.path.exists(salida):
             res = json.load(open(salida, encoding='utf-8'))
             if res.get('id') == p['id'] and n.get('titulo'):
