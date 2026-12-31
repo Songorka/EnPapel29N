@@ -1,0 +1,118 @@
+{
+ "fecha": "2026-12-30",
+ "generado": "2026-12-31T13:00+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 150,
+   "sessions": 157,
+   "screenPageViews": 162
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 114,
+   "sessions": 117,
+   "screenPageViews": 119
+  },
+  "media_7_dias": {
+   "activeUsers": 136,
+   "sessions": 139,
+   "screenPageViews": 140
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 2
+  },
+  "pagina_encuestas": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "noticias": [],
+  "fuentes": [
+   {
+    "sessionSource": "(direct)",
+    "activeUsers": 1.0
+   }
+  ],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8469,
+   "screenPageViews": 10803
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "San Silvestre de Las Rozas 2026: recorrido, dorsal y estrategia - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/san-silvestre-las-rozas-2026-guia-recorrido-estrategia/",
+   "screenPageViews": 31.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "Campus de Puertas Abiertas de la Policía Local de Las Rozas: 30 de diciembre - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/campus-puertas-abiertas-policia-local-las-rozas-30-diciembre/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "La futura Autopista Madrileña del Suroeste será la M-55 y su - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/la-futura-autopista-madrilena-del-suroeste-sera-la-m-55-y-su-primera-fase-unira-valdemorillo-con-grinon/",
+   "screenPageViews": 10.0
+  },
+  {
+   "pageTitle": "Echanove, Sacristán, Watling y Marilia llenan de teatro y mú - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/echanove-sacristan-watling-y-marilia-llenan-de-teatro-y-musica-el-primer-trimestre-cultural-de-las-rozas/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Las ‘clínicas de longevidad’, el nuevo destino del bienestar - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/las-clinicas-de-longevidad-el-nuevo-destino-del-bienestar-en-ee-uu-y-dubai-miran-ya-hacia-espana/",
+   "screenPageViews": 4.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 107.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 41.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 6.0
+  },
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 109.0
+  },
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 38.0
+  },
+  {
+   "deviceCategory": "tablet",
+   "activeUsers": 3.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 1,
+  "activeUsers": 1
+ }
+}
