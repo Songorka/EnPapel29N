@@ -1,0 +1,40 @@
+{
+ "fecha": "2027-01-01-x-propositos-2027",
+ "solo_x": true,
+ "enlace": "https://enpapel.es/zona-noroeste/propositos-2027-pais-region-majadahonda-periodico/",
+ "x_texto": "📝 Propósitos 2027 de Enpapel, de lo grande a lo pequeño: como país, como región, como Majadahonda… y como periódico. Abrimos hilo 👇",
+ "x_etiquetas": [
+  "#Majadahonda",
+  "#Propósitos2027"
+ ],
+ "x_campana": "tendencias",
+ "imagen": "noticias/imagenes/tendencias/2027-01-01-papiro-propositos.jpg",
+ "imagen_alt": "Papiro escribe su lista de propósitos junto a un cuenco de uvas",
+ "x_hilo": [
+  {
+   "texto": "🇪🇸 Como país: vivienda que un joven pueda pagar, adiós a la contraseña «1234» tras un diciembre de ciberataques y colgar sin remordimientos a «su compañía eléctrica».",
+   "imagen": "noticias/imagenes/tendencias/2027-01-01-propositos-pais.jpg",
+   "alt": "Ilustración de Papiro: pais"
+  },
+  {
+   "texto": "🚗 Como noroeste: que la M-55 pase del plano a las máquinas, que la A-6 a las 8:30 deje de ser un aparcamiento y más trenes y buses entre pueblos.",
+   "imagen": "noticias/imagenes/tendencias/2027-01-01-propositos-region.jpg",
+   "alt": "Ilustración de Papiro: region"
+  },
+  {
+   "texto": "🏘️ Como Majadahonda: hoy entra en vigor el presupuesto de 2027 (99,89 M€). Que se note en la calle, que nadie pase el año solo… y aparcar en el centro un sábado. Esto ya es fe.",
+   "imagen": "noticias/imagenes/tendencias/2027-01-01-propositos-majadahonda.jpg",
+   "alt": "Ilustración de Papiro: majadahonda"
+  },
+  {
+   "texto": "📋 El gran examen: el 23 de mayo hay municipales y autonómicas. No decimos a quién aprobar, pero sí cómo corregir: lo prometido, ¿se hizo? Propuestas con plazos y euros.",
+   "imagen": "noticias/imagenes/tendencias/2027-01-01-propositos-municipales.jpg",
+   "alt": "Ilustración de Papiro: municipales"
+  },
+  {
+   "texto": "🏋️ Y como periódico: gracias por leernos en 2026. Más Majadahonda, humor cuando toca… y Papiro promete ir al gimnasio. ¿Cuáles son vuestros propósitos?",
+   "imagen": "noticias/imagenes/tendencias/2027-01-01-propositos-periodico.jpg",
+   "alt": "Ilustración de Papiro: periodico"
+  }
+ ]
+}
