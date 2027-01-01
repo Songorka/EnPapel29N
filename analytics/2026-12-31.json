@@ -1,0 +1,105 @@
+{
+ "fecha": "2026-12-31",
+ "generado": "2027-01-01T13:34+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 70,
+   "sessions": 78,
+   "screenPageViews": 82
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 249,
+   "sessions": 250,
+   "screenPageViews": 254
+  },
+  "media_7_dias": {
+   "activeUsers": 111,
+   "sessions": 114,
+   "screenPageViews": 115
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 0
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8469,
+   "screenPageViews": 10803
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "San Silvestre de Las Rozas 2026: recorrido, dorsal y estrategia - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/san-silvestre-las-rozas-2026-guia-recorrido-estrategia/",
+   "screenPageViews": 33.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "La futura Autopista Madrileña del Suroeste será la M-55 y su - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/la-futura-autopista-madrilena-del-suroeste-sera-la-m-55-y-su-primera-fase-unira-valdemorillo-con-grinon/",
+   "screenPageViews": 13.0
+  },
+  {
+   "pageTitle": "Ganadores de la San Silvestre de Las Rozas 2026 - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/ganadores-san-silvestre-las-rozas-2026/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/luxury-gym",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Alex Cano, autor en Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/author/alex-cano/",
+   "screenPageViews": 1.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 44.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 31.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Referral",
+   "sessions": 1.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 40.0
+  },
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 30.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 2,
+  "activeUsers": 1
+ }
+}
