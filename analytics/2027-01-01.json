@@ -1,0 +1,101 @@
+{
+ "fecha": "2027-01-01",
+ "generado": "2027-01-02T12:06+00:00",
+ "web": {
+  "ayer": {
+   "activeUsers": 94,
+   "sessions": 99,
+   "screenPageViews": 104
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 89,
+   "sessions": 89,
+   "screenPageViews": 90
+  },
+  "media_7_dias": {
+   "activeUsers": 111,
+   "sessions": 116,
+   "screenPageViews": 117
+  }
+ },
+ "29n": {
+  "ayer": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "mismo_dia_semana_pasada": {
+   "activeUsers": 1,
+   "screenPageViews": 1
+  },
+  "pagina_encuestas": {
+   "activeUsers": 0,
+   "screenPageViews": 0
+  },
+  "noticias": [],
+  "fuentes": [],
+  "acumulado_desde_5_oct": {
+   "activeUsers": 8469,
+   "screenPageViews": 10803
+  }
+ },
+ "mas_leidas": [
+  {
+   "pageTitle": "Ganadores de la San Silvestre de Las Rozas 2026 - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/ganadores-san-silvestre-las-rozas-2026/",
+   "screenPageViews": 55.0
+  },
+  {
+   "pageTitle": "En Papel - Tu periódico en Majadahonda - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/",
+   "screenPageViews": 15.0
+  },
+  {
+   "pageTitle": "La futura Autopista Madrileña del Suroeste será la M-55 y su - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/la-futura-autopista-madrilena-del-suroeste-sera-la-m-55-y-su-primera-fase-unira-valdemorillo-con-grinon/",
+   "screenPageViews": 4.0
+  },
+  {
+   "pageTitle": "El jefe de IA de Meta llama «retrasados» a los humanos en un - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/tendencias/el-jefe-de-ia-de-meta-llama-retrasados-a-los-humanos-en-una-grabacion-privada-y-pide-disculpas-tras-la-polemica/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Propósitos para 2027: país, región, Majadahonda y Enpapel - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/zona-noroeste/propositos-2027-pais-region-majadahonda-periodico/",
+   "screenPageViews": 2.0
+  },
+  {
+   "pageTitle": "Página no encontrada - Enpapel - Tu periódico en Majadahonda",
+   "pagePath": "/ano-nuevo/",
+   "screenPageViews": 2.0
+  }
+ ],
+ "fuentes_web": [
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 60.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 39.0
+  }
+ ],
+ "dispositivos": [
+  {
+   "deviceCategory": "mobile",
+   "activeUsers": 47.0
+  },
+  {
+   "deviceCategory": "desktop",
+   "activeUsers": 45.0
+  },
+  {
+   "deviceCategory": "tablet",
+   "activeUsers": 2.0
+  }
+ ],
+ "desde_x": {
+  "sessions": 0,
+  "activeUsers": 0
+ }
+}
